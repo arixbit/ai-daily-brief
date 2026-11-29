@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T00:00:37.486Z",
+  "title": "2026-11-29 AI 每日简报",
+  "description": "AIHOT 日报，保留原始来源与原文链接。",
+  "items": [
+    {
+      "rank": 1,
+      "category": "paper_research",
+      "category_label": "论文研究",
+      "title": "MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件",
+      "title_cn": "MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件",
+      "summary_cn": "MiniMax 发布对内部最智能模型逆向工程能力的内部评估报告，称模型可自主编排多智能体对闭源软件做端到端功能复刻，并绕过代码混淆与虚拟化保护。",
+      "why_it_matters_cn": "MiniMax 以内部模型实测闭源软件克隆与虚拟化脱壳，给出了具体数字和能力边界，对关注软件保护体系的读者有参考价值。",
+      "tags": [
+        "论文研究"
+      ],
+      "source": "公众号：MiniMax（稀宇科技）",
+      "url": "https://mp.weixin.qq.com/s/qUleB85D-VEQx4RO_Wfjsw",
+      "published_at": "2026-11-28T12:52:31.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "j903zx9d0v80rsxi3aw7yj12s",
+      "upstream_url": "https://aihot.news/items/j903zx9d0v80rsxi3aw7yj12s",
+      "upstream_section": "论文研究",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/j903zx9d0v80rsxi3aw7yj12s"
+      },
+      "summary_origin": "report"
+    }
+  ],
+  "source_errors": [],
+  "skipped_duplicates": [],
+  "editorial_dropped_items": [],
+  "import_warnings": [],
+  "skipped_incomplete_items": [],
+  "upstream": {
+    "system": "AIHOT",
+    "report_url": "https://aihot.news/daily/2026-11-29",
+    "generated_at": "2026-11-29T00:00:37.486Z",
+    "window_start": "2026-11-28T00:00:00.000Z",
+    "window_end": "2026-11-29T00:00:00.000Z",
+    "lead": {
+      "title": "MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件",
+      "leadParagraph": "MiniMax 发布对内部最智能模型逆向工程能力的内部评估报告，称模型可自主编排多智能体对闭源软件做端到端功能复刻，并绕过代码混淆与虚拟化保护。"
+    },
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/daily/2026-11-29"
+    }
+  }
+}
