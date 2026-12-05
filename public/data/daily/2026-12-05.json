@@ -1,0 +1,591 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T00:00:13.100Z",
+  "title": "2026-12-05 AI 每日简报",
+  "description": "AIHOT 日报，保留原始来源与原文链接。",
+  "items": [
+    {
+      "rank": 1,
+      "category": "model_release",
+      "category_label": "模型发布/更新",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "title_cn": "千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
+      "summary_cn": "阿里千问团队发布 Qwen4-35B-A3B，Hugging Face 提供 day-0 支持。模型为原生多模态 MoE，约 35B 主参数、每 token 约 3.8B 激活，另有约 20.5B PLE 参数，支持文本、图像、视频输入和 1M token 上下文窗口，采用 Apache-2.0 许可。",
+      "why_it_matters_cn": "官方详解了 Qwen4-35B-A3B 的架构设计与推理用法，涵盖稀疏注意力、量化版本和微调流程，对本地部署有参考价值。",
+      "tags": [
+        "模型发布/更新"
+      ],
+      "source": "Hugging Face 官方团队博客",
+      "url": "https://huggingface.co/blog/qwen4",
+      "published_at": "2026-12-04T00:00:00.782Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "qstci8ya2akqdfr6xtc3nynqa",
+      "upstream_url": "https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa",
+      "upstream_section": "模型发布/更新",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 2,
+      "category": "model_release",
+      "category_label": "模型发布/更新",
+      "title": "实测MiniMax的2.7万亿大模型M4 - 至暗之后，终见曙光。",
+      "title_cn": "实测 MiniMax M4：2.74 万亿参数 MoE 模型在算力约束下的表现",
+      "summary_cn": "作者实测 MiniMax 新发布的旗舰大模型 M4，总参数 2.74T、激活参数 66B、上下文 100 万 Token，并将开源。其技术报告《MiniMax M4: 算力约束下的智能前沿》披露用华为昇腾 950DT 跑 2.74T 模型实现单芯片每秒 1589 Token 吞吐，依赖 MSA2 稀疏注意力和 MFlashKV 把部分显存需求转化为 SSD 存储。",
+      "why_it_matters_cn": "作者通宵实测并对比海外旗舰，读者可以了解 M4 在国产算力上的推理创新和各场景真实表现。",
+      "tags": [
+        "模型发布/更新"
+      ],
+      "source": "公众号：数字生命卡兹克",
+      "url": "https://mp.weixin.qq.com/s/qhlHNcKoivcWHxsMpLOyzA",
+      "published_at": "2026-12-03T23:54:13.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "uepa6z2ds4czrd90eom9kg1c1",
+      "upstream_url": "https://aihot.news/items/uepa6z2ds4czrd90eom9kg1c1",
+      "upstream_section": "模型发布/更新",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/uepa6z2ds4czrd90eom9kg1c1"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 3,
+      "category": "model_release",
+      "category_label": "模型发布/更新",
+      "title": "MiniMax M4 scores 47 on the Artificial Analysis Intelligence Index, matching Kimi K3.1 Pro’s intelligence at less than half the Cost per ...",
+      "title_cn": "Artificial Analysis 评测 MiniMax M4：Intelligence Index 得 47 分，追平 Kimi K3.1 Pro 且成本不到一半",
+      "summary_cn": "Artificial Analysis 评测显示 MiniMax M4 在 Intelligence Index 得 47 分，较 M3 的 19 分提升 28 分，追平 Kimi K3.1 Pro (max)，为两家中国实验室模型中的最高分。",
+      "why_it_matters_cn": "评测机构给出 MiniMax M4 的 Intelligence Index 得分、终端任务提升和每任务成本对比，可用于评估其实际性价比。",
+      "tags": [
+        "模型发布/更新"
+      ],
+      "source": "X：Artificial Analysis (@ArtificialAnlys)",
+      "url": "https://x.com/ArtificialAnlys/status/2128949346867843393",
+      "published_at": "2026-12-04T20:27:32.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "l4dyurt3s2ni3h3vszs01mw78",
+      "upstream_url": "https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78",
+      "upstream_section": "模型发布/更新",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 4,
+      "category": "product_update",
+      "category_label": "产品发布/更新",
+      "title": "Qwen4 35B-A3B can now run locally! ✨",
+      "title_cn": "Unsloth 发布 Qwen4-35B-A3B 动态 GGUF 量化，18GB 内存即可本地运行",
+      "summary_cn": "Unsloth 宣布 Qwen4-35B-A3B 可通过 Unsloth Dynamic GGUF 在 18GB 内存上本地运行，并上传了 MLX 量化，支持经 Unsloth Desktop 自动 offload。引用的 Qwen 官方内容称该模型为 35B 总参数、3B 激活的原生多模态 MoE，1M token 原生上下文，Apache 2.0 开源。图中列出 UD-IQ1_S 9.3GB 到 UD-Q8_K_XL 38.8GB 的硬件需求档位，并给出 DeepSWE v1.3 得分 61.8、Terminal Bench 4.1 得分 21.2 的对比。GGUF 与指南链接见原文。",
+      "why_it_matters_cn": "Unsloth 给出了各量化档位的实际内存需求和基准对比，读者可按硬件条件选择本地运行 Qwen4-35B-A3B 的方案。",
+      "tags": [
+        "产品发布/更新"
+      ],
+      "source": "X：Unsloth (@UnslothAI)",
+      "url": "https://x.com/UnslothAI/status/2128672937003917660",
+      "published_at": "2026-12-04T02:09:11.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "r5lkdmfkd21ij28hz1grhotyu",
+      "upstream_url": "https://aihot.news/items/r5lkdmfkd21ij28hz1grhotyu",
+      "upstream_section": "产品发布/更新",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/r5lkdmfkd21ij28hz1grhotyu"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 5,
+      "category": "product_update",
+      "category_label": "产品发布/更新",
+      "title": "Comfy Agent is now available in Desktop",
+      "title_cn": "Comfy Agent 正式登陆 ComfyUI Desktop 本地版",
+      "summary_cn": "Comfy 官方宣布 Comfy Agent 现已在本地 ComfyUI Desktop 上线，与 Comfy Cloud 使用同一智能体，可基于本地 GPU、模型和自定义节点构建并运行工作流。",
+      "why_it_matters_cn": "官方公告列出本地版 Comfy Agent 的具体新能力与硬件感知等差异点，读者可据此评估是否更新桌面版并迁移工作流。",
+      "tags": [
+        "产品发布/更新"
+      ],
+      "source": "Comfy Blog",
+      "url": "https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop",
+      "published_at": "2026-12-04T16:35:14.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "xt73x4j0koi73h7h0za1i4rah",
+      "upstream_url": "https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah",
+      "upstream_section": "产品发布/更新",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 6,
+      "category": "industry",
+      "category_label": "行业动态",
+      "title": "Nvidia CEO 黄仁勋在参议院听证会遭两党质询，信誉受挫",
+      "title_cn": "Nvidia CEO 黄仁勋在参议院听证会遭两党质询，信誉受挫",
+      "summary_cn": "Nvidia CEO 黄仁勋在参议院银行委员会接受约三小时质询，议员指责其为利润牺牲国家安全，他承认芯片走私存在但否认知情出售，并首次确认与前 Megaspeed CEO Alice Huang 的关系，后者公司因涉嫌向中国转移 AI 芯片正受联邦调查。",
+      "why_it_matters_cn": "原文完整记录参议院听证会上两党议员的质询焦点与黄仁勋的回应，可了解芯片外流争议与后续监管动向。",
+      "tags": [
+        "行业动态"
+      ],
+      "source": "TechCrunch：AI（RSS）",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "published_at": "2026-12-04T00:35:52.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "dc1hnvve5qwfme72tu6bjuwdh",
+      "upstream_url": "https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh",
+      "upstream_section": "行业动态",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 7,
+      "category": "industry",
+      "category_label": "行业动态",
+      "title": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
+      "title_cn": "据 WSJ 报道 OpenAI 年化收入 500 亿美元，较内部预测低近 20%",
+      "summary_cn": "据《华尔街日报》援引知情人士报道，OpenAI 截至 11 月底的年化收入为 500 亿美元，与两个月前基本持平，比内部季度预测低近 20%，主因 GPT-6.2 推出反响平淡，而 9 月发布的 GPT-6 反响良好。",
+      "why_it_matters_cn": "原文给出 OpenAI 收入缺口的具体数字和原因，读者可对照其 IPO 进展与 Anthropic 的竞争差距。",
+      "tags": [
+        "行业动态"
+      ],
+      "source": "The Decoder：AI News（RSS）",
+      "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+      "published_at": "2026-12-04T11:23:35.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "ba11d27bcgmgsm9xksm1x4zhm",
+      "upstream_url": "https://aihot.news/items/ba11d27bcgmgsm9xksm1x4zhm",
+      "upstream_section": "行业动态",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/ba11d27bcgmgsm9xksm1x4zhm"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 8,
+      "category": "industry",
+      "category_label": "行业动态",
+      "title": "OpenAI 布罗克曼内部发话：公司上市前要“向钱看”",
+      "title_cn": "OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标",
+      "summary_cn": "彭博社 12 月 5 日报道，OpenAI 总裁格雷格·布罗克曼本周四向员工发送备忘录，称 IPO 前将不再以用户数量为最重要指标，转而以“时间折现收入”作为“北极星”考核指标，周活跃用户数被视为间接指标。",
+      "why_it_matters_cn": "转载彭博社对 OpenAI 内部备忘录的报道，读者可以借此了解上市前考核指标转向营收的具体内容与经营数据。",
+      "tags": [
+        "行业动态"
+      ],
+      "source": "IT之家·人工智能",
+      "url": "https://www.ithome.com/1/037/328.htm",
+      "published_at": "2026-12-04T23:11:04.643Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "ykpqhx2alv7ss0vxgwg92i9ez",
+      "upstream_url": "https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez",
+      "upstream_section": "行业动态",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 9,
+      "category": "industry",
+      "category_label": "行业动态",
+      "title": "SemiAnalysis 分析美中芯片与 AI 政策升级：从 GPU 贸易数据到 RASA 与 MATCH",
+      "title_cn": "SemiAnalysis 分析美中芯片与 AI 政策升级：从 GPU 贸易数据到 RASA 与 MATCH",
+      "summary_cn": "SemiAnalysis 分析美国对华芯片政策升级，指出中美贸易统计存在巨大缺口，中国自马来西亚、印尼等地进口的服务器 ASP 高达 35-45 万美元，显示 AI 芯片经中间国家和地区流入规模可观。文章梳理 BIS 临时最终规则、RASA 与 MATCH 等政策走向及中方反制路径。",
+      "why_it_matters_cn": "SemiAnalysis 用贸易统计和 ASP 数据拆解 GPU 流通规模，并梳理 BIS IFR、RASA、MATCH 三层政策走向及中国的反制路径。",
+      "tags": [
+        "行业动态"
+      ],
+      "source": "SemiAnalysis",
+      "url": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
+      "published_at": "2026-12-04T22:19:30.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "rdickp8zooc1r408faowh23p6",
+      "upstream_url": "https://aihot.news/items/rdickp8zooc1r408faowh23p6",
+      "upstream_section": "行业动态",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/rdickp8zooc1r408faowh23p6"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 10,
+      "category": "paper_research",
+      "category_label": "论文研究",
+      "title": "AI Coding Agents Ranked by Real Usage and Cost",
+      "title_cn": "OpenRouter 按真实用量和成本排名 AI 编码智能体：Claude Code 居首，换模型比换智能体更省",
+      "summary_cn": "OpenRouter 依据 2026 年 10 月 4 日至 11 月 2 日的 token 用量排名其平台上的 CLI 编码智能体，Claude Code 以 44.69T token（占 22.3%，环比 +74%）居专用编码智能体首位，通用智能体 Hermes Agent 以 52.54T 总量最多。",
+      "why_it_matters_cn": "OpenRouter 用 30 天真实 token 用量和同模型会话成本给 CLI 编码智能体排序，数据显示换模型对成本的影响远大于换智能体。",
+      "tags": [
+        "论文研究"
+      ],
+      "source": "OpenRouter：Announcements（RSS）",
+      "url": "https://openrouter.ai/blog/insights/ai-coding-agents/",
+      "published_at": "2026-12-04T00:00:00.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "ih2qaor2jm39ytx1whcloy0cc",
+      "upstream_url": "https://aihot.news/items/ih2qaor2jm39ytx1whcloy0cc",
+      "upstream_section": "论文研究",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/ih2qaor2jm39ytx1whcloy0cc"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 11,
+      "category": "paper_research",
+      "category_label": "论文研究",
+      "title": "Hy4 开放数学研究原始思维链轨迹，让开源模型成为数学家的好助手",
+      "title_cn": "腾讯混元开放 Hy4 数学模型权重，发布 HYM140 开放问题评测并开源 HyProver",
+      "summary_cn": "腾讯混元发布 Hy4，开放模型权重，并公开 140 道数学开放问题评测集 HYM140 中 52 道解出题目的全部原始思维链轨迹，同时开源多智能体证明系统 HyProver。评测中 GPT-6.1 Sol 以 59.3% 的单次通过率和每题 1.55 美元成本领先，Hy4 通过率 26.4%、幻觉率 9.5%，并解决了 Hammer 1961 年提出的两点源定向 X 射线凸体确定问题等开放难题。",
+      "why_it_matters_cn": "腾讯混元公开 Hy4 权重、52 道题的原始思维链轨迹和 HyProver 系统，读者可以按需复现和检验其数学证明过程。",
+      "tags": [
+        "论文研究"
+      ],
+      "source": "公众号：腾讯混元",
+      "url": "https://mp.weixin.qq.com/s/mq5YPTNp-1oMskL-aufG8A",
+      "published_at": "2026-12-04T03:37:40.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "m9d6jt4ft6bvmh6x21eopef12",
+      "upstream_url": "https://aihot.news/items/m9d6jt4ft6bvmh6x21eopef12",
+      "upstream_section": "论文研究",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/m9d6jt4ft6bvmh6x21eopef12"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 12,
+      "category": "tips",
+      "category_label": "技巧与观点",
+      "title": "Agent Memory: 4 Designs Tested Across 12 Sessions",
+      "title_cn": "OpenRouter 实测 4 种 Agent 跨会话记忆设计：摘要笔记以不到 1% 的 token 追平全量历史",
+      "summary_cn": "OpenRouter 用 12 个合成会话、8 个精确问答和 Claude Haiku 5.5、GPT-6 Luna、DeepSeek V4.1 Flash 三款模型，对比全量历史、摘要笔记、检索、笔记加检索四种记忆设计。",
+      "why_it_matters_cn": "原文实测四种跨会话记忆设计，给出回忆得分、token 开销和成本对比，读者可以据此选择先落地哪种方案。",
+      "tags": [
+        "技巧与观点"
+      ],
+      "source": "OpenRouter：Announcements（RSS）",
+      "url": "https://openrouter.ai/blog/tutorials/agent-memory/",
+      "published_at": "2026-12-04T00:00:00.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "g7wvhko57mnad1e9ywaio0he8",
+      "upstream_url": "https://aihot.news/items/g7wvhko57mnad1e9ywaio0he8",
+      "upstream_section": "技巧与观点",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/g7wvhko57mnad1e9ywaio0he8"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 13,
+      "category": "tips",
+      "category_label": "技巧与观点",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "title_cn": "Anthropic 首席科学家回应 OpenAI 前沿限速提案，公开预训练损失曲线并指出损失指标的三个缺陷",
+      "summary_cn": "Anthropic 联合创始人 Jared Kaplan 回应 OpenAI 首席科学家 Jakub Pachocki 以预训练损失作为前沿限速度量的提案，并公开 Anthropic 自家的预训练损失曲线与内部 AECI 数据。",
+      "why_it_matters_cn": "Anthropic 首席科学家公开自家预训练损失曲线，逐条分析以损失作为前沿限速指标的三个缺陷，并给出多指标组合的建议。",
+      "tags": [
+        "快讯",
+        "技巧与观点"
+      ],
+      "source": "Anthropic：Research（发表成果 · 网页）",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "published_at": "2026-12-03T16:00:00.000Z",
+      "selected": false,
+      "edition_kind": "flash",
+      "upstream_id": "gy26m1p5q53urk3m8f1sef2oy",
+      "upstream_url": "https://aihot.news/items/gy26m1p5q53urk3m8f1sef2oy",
+      "upstream_section": "快讯",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/gy26m1p5q53urk3m8f1sef2oy"
+      },
+      "summary_origin": "live_item"
+    },
+    {
+      "rank": 14,
+      "category": "model_release",
+      "category_label": "模型发布/更新",
+      "title": "Amazon 发布 Chronos-3：用自然语言引导时间序列预测",
+      "title_cn": "Amazon 发布 Chronos-3：用自然语言引导时间序列预测",
+      "summary_cn": "Amazon 发布 Chronos-3 时间序列基础模型，首次支持用自然语言上下文引导预测。Chronos-3 (Large) 在 fev-bench、GIFT-Eval 和 TIME 三个基准上排名第一，Base 版在 90% 任务上比 Chronos-2 更准，提供 Tiny 到 Large 五个尺寸。",
+      "why_it_matters_cn": "原文给出自然语言引导预测的架构细节和 fev-text 评测数字，读者可据此评估这种新范式对现有预测工作流的影响。",
+      "tags": [
+        "快讯",
+        "模型发布/更新"
+      ],
+      "source": "Amazon Science（RSS）",
+      "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+      "published_at": "2026-12-04T21:43:06.000Z",
+      "selected": false,
+      "edition_kind": "flash",
+      "upstream_id": "arkg6payphdrjnlot6nq4h5bp",
+      "upstream_url": "https://aihot.news/items/arkg6payphdrjnlot6nq4h5bp",
+      "upstream_section": "快讯",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/arkg6payphdrjnlot6nq4h5bp"
+      },
+      "summary_origin": "live_item"
+    },
+    {
+      "rank": 15,
+      "category": "model_release",
+      "category_label": "模型发布/更新",
+      "title": "Introducing Mistral Crash Dynamics.",
+      "title_cn": "Mistral 发布物理基础模型 Crash Dynamics，秒级预测整车正面碰撞变形",
+      "summary_cn": "Mistral 发布首个物理基础模型 Mistral Crash Dynamics（Crashtral），可在数秒内预测车辆正面碰撞中的结构变形，模型在 8 种车型共 4 万次整车 FEA 碰撞仿真上预训练，最大版本 1.5B 参数，位移误差达毫米级，在位移和塑性应变上分别比同等算力的 8 个单车型专用模型低 2.7% 和 4.8%。",
+      "why_it_matters_cn": "",
+      "tags": [
+        "快讯",
+        "模型发布/更新"
+      ],
+      "source": "Mistral AI：News（网页）",
+      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "published_at": "2026-12-03T00:00:00.000Z",
+      "selected": false,
+      "edition_kind": "flash",
+      "upstream_id": "e280ab2r3mh0noemd07ir9izg",
+      "upstream_url": "https://aihot.news/items/e280ab2r3mh0noemd07ir9izg",
+      "upstream_section": "快讯",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/e280ab2r3mh0noemd07ir9izg"
+      },
+      "summary_origin": "live_item"
+    },
+    {
+      "rank": 16,
+      "category": "industry",
+      "category_label": "行业动态",
+      "title": "Expanding AI access for California’s public servants",
+      "title_cn": "OpenAI 与加州政府达成合作，为州和地方政府员工提供 ChatGPT Enterprise",
+      "summary_cn": "OpenAI for Government 宣布与加州州政府达成全州协议，向州和地方政府的约 4000 万居民服务机构开放 AI 工具。符合条件的机构可免每用户月度平台费使用 ChatGPT Enterprise，用量享 50% 折扣，无最低席位数或消费承诺，接入需通过加州的 OpenAI 清单提交 Form 20A；该合作属于 OneGov 2.0 计划的一部分。",
+      "why_it_matters_cn": "原文来自合作方官方公告，给出了定价条款和接入方式，读者可以据此了解政府侧的部署成本与流程。",
+      "tags": [
+        "快讯",
+        "行业动态"
+      ],
+      "source": "OpenAI 官网动态",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "published_at": "2026-12-04T16:00:00.000Z",
+      "selected": false,
+      "edition_kind": "flash",
+      "upstream_id": "o8y09hlmr0s8g7j8bce9lnqhg",
+      "upstream_url": "https://aihot.news/items/o8y09hlmr0s8g7j8bce9lnqhg",
+      "upstream_section": "快讯",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/o8y09hlmr0s8g7j8bce9lnqhg"
+      },
+      "summary_origin": "live_item"
+    },
+    {
+      "rank": 17,
+      "category": "model_release",
+      "category_label": "模型发布/更新",
+      "title": "Copilot Fusion is now #1 on the @ArtificialAnlys Agent Index, delivering the highest quality of any coding agent tested, at up to 67% low...",
+      "title_cn": "纳德拉宣布 Copilot Fusion 登顶 Artificial Analysis 编码智能体指数",
+      "summary_cn": "Satya Nadella 宣布 Copilot Fusion 登顶 Artificial Analysis 编码智能体指数，在受测编码智能体中质量最高，单任务成本最多低 67%。引用的评测显示其在 Claude Code CLI 中得分 60、每任务成本 $4.13，Token 用量 7.7M 约为 Claude Opus 5.5（max）15.9M 的一半，并通过多模型家族编排请求。",
+      "why_it_matters_cn": "作者转述第三方基准给出 Copilot Fusion 的排名、成本和 token 用量对比，读者可据此比较各编码智能体的性价比。",
+      "tags": [
+        "快讯",
+        "模型发布/更新"
+      ],
+      "source": "X：Satya Nadella (@satyanadella)",
+      "url": "https://x.com/satyanadella/status/2128913324612219128",
+      "published_at": "2026-12-04T18:04:24.000Z",
+      "selected": false,
+      "edition_kind": "flash",
+      "upstream_id": "irucqeu1dgjaxbuaz8s7hfq9c",
+      "upstream_url": "https://aihot.news/items/irucqeu1dgjaxbuaz8s7hfq9c",
+      "upstream_section": "快讯",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/irucqeu1dgjaxbuaz8s7hfq9c"
+      },
+      "summary_origin": "live_item"
+    },
+    {
+      "rank": 18,
+      "category": "paper_research",
+      "category_label": "论文研究",
+      "title": "FantasticML: Trustworthy Verification for AI-Driven Machine Learning Research",
+      "title_cn": "UC Berkeley 团队发布 FantasticML 基准，专家验证 48 项任务评测智能体 ML 研究能力",
+      "summary_cn": "Berkeley RDI 团队发布 FantasticML 基准，包含 48 个专家验证的 ML 研究任务，覆盖预训练、机器人、AI for Science 等 7 个方向，每个任务中位复现 10 个参考方法，并用独立验证器隔离评分规则以防作弊。",
+      "why_it_matters_cn": "原文给出专家验证构建 ML 研究基准的方法和七个前沿模型的实测结果，读者可以据此判断智能体做研究的真实水平与局限。",
+      "tags": [
+        "快讯",
+        "论文研究"
+      ],
+      "source": "Berkeley RDI：Blog（AI 安全与评测）",
+      "url": "https://rdi.berkeley.edu/blog/fantasticml",
+      "published_at": "2026-12-03T00:00:00.000Z",
+      "selected": false,
+      "edition_kind": "flash",
+      "upstream_id": "chy1pqqfkaza4gi6mqhzrbuaj",
+      "upstream_url": "https://aihot.news/items/chy1pqqfkaza4gi6mqhzrbuaj",
+      "upstream_section": "快讯",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/chy1pqqfkaza4gi6mqhzrbuaj"
+      },
+      "summary_origin": "live_item"
+    },
+    {
+      "rank": 19,
+      "category": "product_update",
+      "category_label": "产品发布/更新",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "title_cn": "Gemini API 推出会话中途系统指令与工具更新（预览版）",
+      "summary_cn": "Google 在 Gemini API 的 Interactions API 中以公开预览推出会话中途系统指令与工具更新，适用于全部 Gemini 4 模型（v1beta 端点）。",
+      "why_it_matters_cn": "",
+      "tags": [
+        "快讯",
+        "产品发布/更新"
+      ],
+      "source": "Google Blog：AI（RSS）",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/",
+      "published_at": "2026-12-03T18:00:00.000Z",
+      "selected": false,
+      "edition_kind": "flash",
+      "upstream_id": "posglspcr95zro6k253o2zvyy",
+      "upstream_url": "https://aihot.news/items/posglspcr95zro6k253o2zvyy",
+      "upstream_section": "快讯",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/posglspcr95zro6k253o2zvyy"
+      },
+      "summary_origin": "live_item"
+    },
+    {
+      "rank": 20,
+      "category": "tips",
+      "category_label": "技巧与观点",
+      "title": "Two lines of change: add tool_search_tool_bm25_20251119 (plain language queries) or the regex variant, then set defer_loading: true on ev...",
+      "title_cn": "Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上",
+      "summary_cn": "Ado Kukic 介绍 Claude 上下文管理的两行改动：添加 tool_search_tool_bm25_20251119（自然语言查询）或其 regex 变体，并对很少用的工具设置 defer_loading: true。",
+      "why_it_matters_cn": "原文给出两行配置的具体做法和 token 节省数字，读者可直接迁移到自己的多 server MCP 场景。",
+      "tags": [
+        "快讯",
+        "技巧与观点"
+      ],
+      "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+      "url": "https://x.com/adocomplete/status/2128985231051120656",
+      "published_at": "2026-12-04T22:50:08.000Z",
+      "selected": false,
+      "edition_kind": "flash",
+      "upstream_id": "ylb7j6indgsy8gdhk42eb28qu",
+      "upstream_url": "https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu",
+      "upstream_section": "快讯",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu"
+      },
+      "summary_origin": "live_item"
+    },
+    {
+      "rank": 21,
+      "category": "product_update",
+      "category_label": "产品发布/更新",
+      "title": "Qnow indeed! 😆 Thanks @sgl_project for the quick support. Run it locally and enjoy. 👀",
+      "title_cn": "Qwen4-35B-A3B 支持 SGLang 本地运行，RTX 5090 解码速度达 512.1 tok/s",
+      "summary_cn": "千问官方转发 SGLang 的支持公告，确认 Qwen4-35B-A3B 继承 Qwen3.8-Flash-Next 的 QSA + HC + PLE 架构，可本地运行。SGLang 在 cc=1 下实测解码速度为 RTX 5090 512.1 tok/s、RTX PRO 6000 435.7 tok/s、DGX Spark 104.1 tok/s；另通过 Paged Experts 让 16 GB NVIDIA GPU 也能运行，16 GB Blackwell 上达 102 tok/s，建议搭配 64 GB 主机内存。",
+      "why_it_matters_cn": "千问官方确认 Qwen4-35B-A3B 已可在本地运行，SGLang 团队给出多款 GPU 的实测解码速度和 16 GB 显存的运行方案。",
+      "tags": [
+        "快讯",
+        "产品发布/更新"
+      ],
+      "source": "X：通义千问 / Qwen (@Alibaba_Qwen)",
+      "url": "https://x.com/Alibaba_Qwen/status/2128684188610261276",
+      "published_at": "2026-12-04T02:53:54.000Z",
+      "selected": false,
+      "edition_kind": "flash",
+      "upstream_id": "kpfau9nz82dhl4016wab9t01u",
+      "upstream_url": "https://aihot.news/items/kpfau9nz82dhl4016wab9t01u",
+      "upstream_section": "快讯",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/kpfau9nz82dhl4016wab9t01u"
+      },
+      "summary_origin": "live_item"
+    },
+    {
+      "rank": 22,
+      "category": "tips",
+      "category_label": "技巧与观点",
+      "title": "Command hooks are great when a rule is mechanical. \"Is this command touching production data?\" is not. A prompt hook sends the hook input...",
+      "title_cn": "Anthropic 员工讲解 Claude Code prompt hook 的配置与用法",
+      "summary_cn": "Anthropic 开发者关系的 Ado 分享 Claude Code 的 prompt hook 用法：当规则不是机械判断时，hook 输入加一句描述会发给一个小型 Claude 后台模型，返回 { ok, reason }。",
+      "why_it_matters_cn": "作者以亲历用法讲清 prompt hook 与 command hook 的分工，并给出 PreToolUse 和 Stop 的具体配置思路，可迁移到自己的 Claude Code 工作流。",
+      "tags": [
+        "快讯",
+        "技巧与观点"
+      ],
+      "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+      "url": "https://x.com/adocomplete/status/2128928384361394413",
+      "published_at": "2026-12-04T19:04:15.000Z",
+      "selected": false,
+      "edition_kind": "flash",
+      "upstream_id": "lthd6hlvvmt4m5lwj248kgdrk",
+      "upstream_url": "https://aihot.news/items/lthd6hlvvmt4m5lwj248kgdrk",
+      "upstream_section": "快讯",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/lthd6hlvvmt4m5lwj248kgdrk"
+      },
+      "summary_origin": "live_item"
+    }
+  ],
+  "source_errors": [],
+  "skipped_duplicates": [],
+  "editorial_dropped_items": [],
+  "import_warnings": [
+    "推荐理由缺失：Mistral 发布物理基础模型 Crash Dynamics，秒级预测整车正面碰撞变形",
+    "推荐理由缺失：Gemini API 推出会话中途系统指令与工具更新（预览版）"
+  ],
+  "skipped_incomplete_items": [],
+  "upstream": {
+    "system": "AIHOT",
+    "report_url": "https://aihot.news/daily/2026-12-05",
+    "generated_at": "2026-12-05T00:00:13.100Z",
+    "window_start": "2026-12-04T00:00:00.000Z",
+    "window_end": "2026-12-05T00:00:00.000Z",
+    "lead": {
+      "title": "千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
+      "leadParagraph": "阿里千问团队发布 Qwen4-35B-A3B，Hugging Face 提供 day-0 支持。模型为原生多模态 MoE，约 35B 主参数、每 token 约 3.8B 激活，另有约 20.5B PLE 参数，支持文本、图像、视频输入和 1M token 上下文窗口，采用 Apache-2.0 许可。"
+    },
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/daily/2026-12-05"
+    }
+  }
+}
