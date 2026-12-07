@@ -42,6 +42,10 @@
         padding: 15px 20px; border-radius: 14px; margin: 14px 0 6px;
       }
       .btn:active { opacity: 0.85; }
+      .btn-alt {
+        background: transparent; border: 2px solid var(--frame); color: var(--text);
+      }
+      .btn-alt:active { opacity: 0.85; }
       .file { color: var(--dim); font-size: 14px; text-align: center; margin: 0 0 4px; }
       .tip {
         background: var(--panel); border: 1px solid var(--frame); border-radius: 14px;
@@ -78,6 +82,17 @@
       <a class="btn" id="btnAndroid" href="https://github.com/arixbit/xiaomu-mobile/releases/download/v0.0.2/xiaomu-0.0.2.apk">下载 Android 测试版</a>
       <p class="file" id="fileAndroid">安装包：xiaomu-0.0.2.apk（36 MB），手机浏览器打开下载，安装时允许“安装未知应用”</p>
       <p>移动端还在测试阶段，功能不全、可能有 bug，想尝鲜的可以先装着玩。iOS 版还没有，等等。</p>
+
+      <h2>大陆下载慢？用 Gitee 镜像</h2>
+      <p>同一个版本，国内下载更快。新版本发布后这里会自动跟上最新版（Gitee 镜像没有 Linux 的包）。</p>
+      <a class="btn btn-alt" id="btnGiteeWin" href="https://gitee.com/arixbit/xiaomu-desktop/releases/download/v0.11.2/xiaomu-setup-0.11.2-amd64.exe">Gitee 下载 Windows 版</a>
+      <p class="file" id="fileGiteeWin">安装包：xiaomu-setup-0.11.2-amd64.exe</p>
+      <a class="btn btn-alt" id="btnGiteeWinArm" href="https://gitee.com/arixbit/xiaomu-desktop/releases/download/v0.11.2/xiaomu-setup-0.11.2-arm64.exe">Gitee 下载 Windows 版（ARM64）</a>
+      <p class="file" id="fileGiteeWinArm">安装包：xiaomu-setup-0.11.2-arm64.exe</p>
+      <a class="btn btn-alt" id="btnGiteeMacArm" href="https://gitee.com/arixbit/xiaomu-desktop/releases/download/v0.11.2/xiaomu-0.11.2-arm64.dmg">Gitee 下载 Mac 版（苹果芯片）</a>
+      <p class="file" id="fileGiteeMacArm">安装包：xiaomu-0.11.2-arm64.dmg</p>
+      <a class="btn btn-alt" id="btnGiteeMacIntel" href="https://gitee.com/arixbit/xiaomu-desktop/releases/download/v0.11.2/xiaomu-0.11.2-amd64.dmg">Gitee 下载 Mac 版（Intel）</a>
+      <p class="file" id="fileGiteeMacIntel">安装包：xiaomu-0.11.2-amd64.dmg</p>
 
       <div class="tip">
         <p>不知道自己的 Mac 是哪种芯片：点左上角苹果图标 → 关于本机，看「芯片」那一行，写 Apple M 开头就是苹果芯片，写 Intel 就是 Intel。</p>
@@ -122,6 +137,24 @@
           document.getElementById("btnAndroid").href = apk.browser_download_url;
           document.getElementById("fileAndroid").textContent =
             "安装包：" + apk.name + "（" + Math.round(apk.size / 1048576) + " MB），手机浏览器打开下载，安装时允许“安装未知应用”";
+        })
+        .catch(() => {});
+      // Gitee mirror: same latest-release pattern as GitHub, so the mirror
+      // buttons follow new versions automatically. Gitee has no Linux assets.
+      fetch("https://gitee.com/api/v5/repos/arixbit/xiaomu-desktop/releases/latest")
+        .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+        .then((rel) => {
+          const assets = rel.assets || [];
+          const pick = (suffix) => assets.find((a) => a.name.endsWith(suffix));
+          const set = (btnId, fileId, asset) => {
+            if (!asset) return;
+            document.getElementById(btnId).href = asset.browser_download_url;
+            document.getElementById(fileId).textContent = "安装包：" + asset.name;
+          };
+          set("btnGiteeWin", "fileGiteeWin", pick("-amd64.exe"));
+          set("btnGiteeWinArm", "fileGiteeWinArm", pick("-arm64.exe"));
+          set("btnGiteeMacArm", "fileGiteeMacArm", pick("-arm64.dmg"));
+          set("btnGiteeMacIntel", "fileGiteeMacIntel", pick("-amd64.dmg"));
         })
         .catch(() => {});
     </script>
