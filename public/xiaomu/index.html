@@ -8,7 +8,7 @@
     <meta property="og:description" content="开源免费的桌面影视播放器，macOS / Windows。导入自己的 TVBox 配置和 IPTV 列表就能看。" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://ai.arixbit.me/xiaomu/" />
-    <title>小幕 Xiaomu 下载 — macOS / Windows 桌面影视播放器</title>
+    <title>小幕 Xiaomu 下载 — 桌面与 Android 测试版</title>
     <style>
       :root {
         --bg: #0a1128;
@@ -55,7 +55,7 @@
   <body>
     <main>
       <h1>小幕 Xiaomu</h1>
-      <p class="dek">开源免费的桌面影视播放器，macOS / Windows 都能装。导入自己的片源配置就能看。</p>
+      <p class="dek">开源免费的影视播放器：桌面端 macOS / Windows，手机端 Android 测试版已出。导入自己的片源配置就能看。</p>
       <p>小幕是一款原生桌面播放器：导入自己的 TVBox 配置、IPTV 直播列表，或直接打开视频链接。支持跨站搜索、播放中换源、弹幕、继续观看和追剧更新提醒，播放进度都存在本地。软件本身不提供任何内容，片源由你自己提供。</p>
 
       <h2>Windows 电脑 · x64</h2>
@@ -73,6 +73,11 @@
       <h2>Mac 电脑 · Intel 芯片</h2>
       <a class="btn" id="btnMacIntel" href="https://github.com/arixbit/xiaomu-desktop/releases/latest">下载 Mac 版（Intel）</a>
       <p class="file" id="fileMacIntel">安装包：xiaomu-版本号-amd64.dmg</p>
+
+      <h2>Android 手机 · 测试版</h2>
+      <a class="btn" id="btnAndroid" href="https://github.com/arixbit/xiaomu-mobile/releases/download/v0.0.2/xiaomu-0.0.2.apk">下载 Android 测试版</a>
+      <p class="file" id="fileAndroid">安装包：xiaomu-0.0.2.apk（36 MB），手机浏览器打开下载，安装时允许“安装未知应用”</p>
+      <p>移动端还在测试阶段，功能不全、可能有 bug，想尝鲜的可以先装着玩。iOS 版还没有，等等。</p>
 
       <div class="tip">
         <p>不知道自己的 Mac 是哪种芯片：点左上角苹果图标 → 关于本机，看「芯片」那一行，写 Apple M 开头就是苹果芯片，写 Intel 就是 Intel。</p>
@@ -103,6 +108,20 @@
           set("btnWinArm", "fileWinArm", pick("-arm64.exe"));
           set("btnMacArm", "fileMacArm", pick("-arm64.dmg"));
           set("btnMacIntel", "fileMacIntel", pick("-amd64.dmg"));
+        })
+        .catch(() => {});
+      // Mobile test builds are prereleases, so releases/latest won't find
+      // them; take the newest release (including prereleases) instead.
+      fetch("https://api.github.com/repos/arixbit/xiaomu-mobile/releases")
+        .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+        .then((rels) => {
+          const rel = (rels || [])[0];
+          if (!rel) return;
+          const apk = (rel.assets || []).find((a) => a.name.endsWith(".apk"));
+          if (!apk) return;
+          document.getElementById("btnAndroid").href = apk.browser_download_url;
+          document.getElementById("fileAndroid").textContent =
+            "安装包：" + apk.name + "（" + Math.round(apk.size / 1048576) + " MB），手机浏览器打开下载，安装时允许“安装未知应用”";
         })
         .catch(() => {});
     </script>
