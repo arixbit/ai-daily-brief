@@ -1,0 +1,390 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T00:00:32.384Z",
+  "title": "2026-12-08 AI 每日简报",
+  "description": "AIHOT 日报，保留原始来源与原文链接。",
+  "items": [
+    {
+      "rank": 1,
+      "category": "model_release",
+      "category_label": "模型发布/更新",
+      "title": "We're open-sourcing Ling-3.2-flash, a native multimodal MoE with 560B total parameters, 25B active per token, and a 1M-token context window.",
+      "title_cn": "蚂蚁开源百灵 Ling-3.2-flash 多模态 MoE 模型",
+      "summary_cn": "蚂蚁百灵开源 Ling-3.2-flash，原生多模态 MoE 模型，总参数 560B，每 token 激活 25B，支持 1M token 上下文窗口。该模型在 Artificial Analysis Intelligence Index v5.0.2 得分 33，较 Ling-3.1-flash-1019 的 30 分提升 3 分。",
+      "why_it_matters_cn": "官方开源原生多模态 MoE 模型，给出参数结构、上下文窗口和基准提升幅度，便于评估端侧与长文本部署选择。",
+      "tags": [
+        "模型发布/更新"
+      ],
+      "source": "X：蚂蚁百灵 (@AntLingAGI)",
+      "url": "https://x.com/AntLingAGI/status/2129983905034100982",
+      "published_at": "2026-12-07T16:58:30.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "z2t73byvtylpl830uom6uk14p",
+      "upstream_url": "https://aihot.news/items/z2t73byvtylpl830uom6uk14p",
+      "upstream_section": "模型发布/更新",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/z2t73byvtylpl830uom6uk14p"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 2,
+      "category": "product_update",
+      "category_label": "产品发布/更新",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "title_cn": "GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一",
+      "summary_cn": "GitHub 宣布 Copilot Fusion 正式可用，面向所有 Copilot 计划开放，提供 Standard、High、Max 三档努力等级。",
+      "why_it_matters_cn": "原文给出多模型路由的三种工作流、缓存成本约束和独立榜单数据，读者可以据此评估这套按轮次选模型的编排方法。",
+      "tags": [
+        "产品发布/更新"
+      ],
+      "source": "GitHub Blog",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "published_at": "2026-12-07T16:54:29.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "hn1zhutmbcpt8d4me3s1155nh",
+      "upstream_url": "https://aihot.news/items/hn1zhutmbcpt8d4me3s1155nh",
+      "upstream_section": "产品发布/更新",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/hn1zhutmbcpt8d4me3s1155nh"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 3,
+      "category": "product_update",
+      "category_label": "产品发布/更新",
+      "title": "Frontier safety monitors for Kimi K3.1 Pro",
+      "title_cn": "Goodfire 为 Kimi K3.1 Pro 发布基于激活探针的前沿级安全监控系统",
+      "summary_cn": "Goodfire Research 发布一套针对 Kimi K3.1 Pro 的安全监控器，基于读取模型内部激活的 activation probes，覆盖 misuse、越权操作、reward hacking、prompt injection 等四类行为，性能对标闭源前沿模型的安全防护。",
+      "why_it_matters_cn": "Goodfire 用激活探针为 Kimi K3.1 Pro 提供接近闭源前沿模型水平的安全监控，并给出红队数据与级联架构等可落地的部署细节。",
+      "tags": [
+        "产品发布/更新"
+      ],
+      "source": "Goodfire Research（网页）",
+      "url": "https://www.goodfire.com/research/kimi-k3-1-monitors",
+      "published_at": "2026-12-06T16:00:00.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "akb92r29d71pr0h6pi4b90j6w",
+      "upstream_url": "https://aihot.news/items/akb92r29d71pr0h6pi4b90j6w",
+      "upstream_section": "产品发布/更新",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/akb92r29d71pr0h6pi4b90j6w"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 4,
+      "category": "industry",
+      "category_label": "行业动态",
+      "title": "AI与密码学危机始末梳理：OpenAI与Anthropic发布联合声明，比特币跌破42000美元",
+      "title_cn": "AI与密码学危机始末梳理：OpenAI与Anthropic发布联合声明，比特币跌破42000美元",
+      "summary_cn": "作者梳理了近期AI与密码学危机的完整时间线。",
+      "why_it_matters_cn": "文章把一周内分散的公告和声明梳理成完整时间线，读者可以借此理解AI对现代密码学安全的长期影响。",
+      "tags": [
+        "行业动态"
+      ],
+      "source": "公众号：数字生命卡兹克",
+      "url": "https://mp.weixin.qq.com/s/u0Ov3dewRsz2dicW7Ts7Dw",
+      "published_at": "2026-12-06T23:56:00.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "wovuxsvxusao5jzlb1zsfb4r5",
+      "upstream_url": "https://aihot.news/items/wovuxsvxusao5jzlb1zsfb4r5",
+      "upstream_section": "行业动态",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/wovuxsvxusao5jzlb1zsfb4r5"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 5,
+      "category": "industry",
+      "category_label": "行业动态",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "title_cn": "Nvidia 与中国监管机构的非公开协议被指帮助中国 AI 实验室追赶",
+      "summary_cn": "TechCrunch 报道，Nvidia CEO 黄仁勋在国会质询时承认与中国政府存在一份非公开协议，该协议因可能涉及出口管制违规而受到新审视。2019 年 Nvidia 以 69 亿美元收购 Mellanox 时，中国反垄断监管方要求其承诺不将关键技术转移到美国。",
+      "why_it_matters_cn": "报道梳理了 Nvidia 与中国监管的条款细节和 DeepSeek 论文证据，读者可借此理解出口限制在网络层面为何被绕开。",
+      "tags": [
+        "行业动态"
+      ],
+      "source": "TechCrunch：AI（RSS）",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "published_at": "2026-12-07T21:23:35.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "t5l043l0vfow119a7gmgd4dcs",
+      "upstream_url": "https://aihot.news/items/t5l043l0vfow119a7gmgd4dcs",
+      "upstream_section": "行业动态",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/t5l043l0vfow119a7gmgd4dcs"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 6,
+      "category": "industry",
+      "category_label": "行业动态",
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "title_cn": "OpenAI 申请驳回 Tumbler Ridge 校园枪击案相关诉讼，法官拒绝封存 ChatGPT 对话记录",
+      "summary_cn": "OpenAI 于周一向联邦法院申请驳回 Tumbler Ridge 校园枪击案引发的诉讼，辩称其没有法律义务向执法部门报告枪手 Van Rootselaar 与 ChatGPT 的互动或其犯罪行为。",
+      "why_it_matters_cn": "OpenAI 申请驳回校园枪击诉讼的动议细节和法官拒绝封存 ChatGPT 对话记录的裁定，指向聊天机器人厂商是否负有注意义务这一行业法律问题。",
+      "tags": [
+        "行业动态"
+      ],
+      "source": "TechCrunch：AI（RSS）",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "published_at": "2026-12-07T15:47:33.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "q9azxqxg4bpkm5w589ez7ow13",
+      "upstream_url": "https://aihot.news/items/q9azxqxg4bpkm5w589ez7ow13",
+      "upstream_section": "行业动态",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/q9azxqxg4bpkm5w589ez7ow13"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 7,
+      "category": "industry",
+      "category_label": "行业动态",
+      "title": "Promoting Human Artistry and a Healthy Music Ecosystem",
+      "title_cn": "Suno 发布 AI 音乐与人类创作变现原则，将推出 Liner Notes 和 human-authored 徽章",
+      "summary_cn": "Suno 公布一套以人类创作为中心的 AI 音乐变现原则，表示认同 YouTube 等流媒体平台将纯 AI 生成曲目排除出变现的计划。具体措施包括推出可选的 Liner Notes 私密只读链接展示歌曲的人类创作投入，对达到最低可验证人类创作量的歌曲提供 human-authored 徽章选项，并继续与 DSP 等平台扩大合作。",
+      "why_it_matters_cn": "",
+      "tags": [
+        "行业动态"
+      ],
+      "source": "Suno：Blog（网页）",
+      "url": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem",
+      "published_at": "2026-12-07T17:18:00.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "hnd22inik5hmn1ydr5uu1bzm5",
+      "upstream_url": "https://aihot.news/items/hnd22inik5hmn1ydr5uu1bzm5",
+      "upstream_section": "行业动态",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/hnd22inik5hmn1ydr5uu1bzm5"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 8,
+      "category": "paper_research",
+      "category_label": "论文研究",
+      "title": "What have we learnt about how AI systems can influence people?",
+      "title_cn": "英国 AISI 总结 AI 系统影响人类能力的研究发现",
+      "summary_cn": "英国 AI Security Institute 的 Human Influence 团队总结两年来的数十项实证研究（超 8 万名参与者），系统梳理 AI 在关系建立、信息推断、心智理论、主动说服和身份隐藏五个方面的能力。",
+      "why_it_matters_cn": "AISI 基于两年、超 8 万参与者的实验汇总 AI 影响力能力的实证证据，读者可以据此了解 persuasion 与身份隐藏等风险的量化结论。",
+      "tags": [
+        "论文研究"
+      ],
+      "source": "英国 AI Security Institute：Blog（网页）",
+      "url": "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people",
+      "published_at": "2026-12-06T23:00:00.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "f24tjrazygquprqcrny55k7ih",
+      "upstream_url": "https://aihot.news/items/f24tjrazygquprqcrny55k7ih",
+      "upstream_section": "论文研究",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/f24tjrazygquprqcrny55k7ih"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 9,
+      "category": "paper_research",
+      "category_label": "论文研究",
+      "title": "Can coding agents accelerate social science?",
+      "title_cn": "Anthropic 随机对照试验：Claude Code 能否加速社会科学研究",
+      "summary_cn": "Anthropic 发布随机对照试验结果，向 400 名未用过编码智能体的定量社会科学家随机提供两个月 Claude Code，随访六个月。",
+      "why_it_matters_cn": "这是首个针对持续 AI 编码智能体使用的随机对照试验，用六个月数据说明它可以提升使用率与立项数，却没有提高论文产出和质量。",
+      "tags": [
+        "论文研究"
+      ],
+      "source": "Anthropic：Research（发表成果 · 网页）",
+      "url": "https://www.anthropic.com/research/social-science-rct",
+      "published_at": "2026-12-06T16:00:00.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "n9ivcfclfbz7ucgt379yy4qzi",
+      "upstream_url": "https://aihot.news/items/n9ivcfclfbz7ucgt379yy4qzi",
+      "upstream_section": "论文研究",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/n9ivcfclfbz7ucgt379yy4qzi"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 10,
+      "category": "tips",
+      "category_label": "技巧与观点",
+      "title": "DeepSeek vs Claude: Price, Quality and Real Usage Compared",
+      "title_cn": "OpenRouter 实测对比 DeepSeek V4.1 Flash 与 Claude 5.5 的编码成本与质量",
+      "summary_cn": "OpenRouter 基于 Claude Code 真实会话和一项账本编码任务对比 DeepSeek 与 Claude。10 到 49 轮会话的中位成本为 DeepSeek V4.1 Flash 1017 $0.027、Claude Haiku 5.5 $0.043、Sonnet 5.5 $0.53、Opus 5.5 $1.33；五个模型均通过全部 10 个隐藏测试。",
+      "why_it_matters_cn": "原文用真实会话成本、基准分数和同一任务实测对比 DeepSeek 与 Claude，并给出按任务难度选型的具体建议。",
+      "tags": [
+        "技巧与观点"
+      ],
+      "source": "OpenRouter：Announcements（RSS）",
+      "url": "https://openrouter.ai/blog/insights/deepseek-vs-claude/",
+      "published_at": "2026-12-07T00:00:00.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "xia13y0ms9jadbm3mq2zyy0rp",
+      "upstream_url": "https://aihot.news/items/xia13y0ms9jadbm3mq2zyy0rp",
+      "upstream_section": "技巧与观点",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/xia13y0ms9jadbm3mq2zyy0rp"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 11,
+      "category": "tips",
+      "category_label": "技巧与观点",
+      "title": "Anthropic 前向部署团队详解企业智能体从想法到生产的五阶段 13 步方法",
+      "title_cn": "Anthropic 前向部署团队详解企业智能体从想法到生产的五阶段 13 步方法",
+      "summary_cn": "Anthropic 的前向部署工程师团队分享企业级智能体从想法到生产的完整方法论，分为五个阶段共 13 步，覆盖用例优先级、发现与设计、构建与评估、上线和持续维护。",
+      "why_it_matters_cn": "Anthropic 前向部署团队基于真实客户交付经验，给出从想法到生产的五阶段 13 步智能体构建流程，可直接迁移到企业内部。",
+      "tags": [
+        "技巧与观点"
+      ],
+      "source": "Claude：Blog（网页）",
+      "url": "https://claude.com/blog/how-anthropics-engineers-turn-ideas-into-ai-agents",
+      "published_at": "2026-12-07T00:00:00.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "txllhzwnsay4lsbmta5mk1f3t",
+      "upstream_url": "https://aihot.news/items/txllhzwnsay4lsbmta5mk1f3t",
+      "upstream_section": "技巧与观点",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/txllhzwnsay4lsbmta5mk1f3t"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 12,
+      "category": "tips",
+      "category_label": "技巧与观点",
+      "title": "here's the last thing i'll say about \"software factory\" - a term that has been so semantically diffused to become a meaningless weasel wo...",
+      "title_cn": "Grok Bot 工程负责人批驳 software factory 一词，给出用 Agent 改进代码库的七大类技术清单",
+      "summary_cn": "Lauren Tan 表示 software factory 一词语义已被稀释成空洞行话，呼吁工程师更具体地讨论能真正改善 Agent 效果的技术。",
+      "why_it_matters_cn": "作者整理了自己 AIE 演讲提炼的七大类具体技术清单，帮助工程师不依赖厂商专有产品、自主提升 Agent 编码效果。",
+      "tags": [
+        "技巧与观点"
+      ],
+      "source": "X：Lauren Tan（SpaceXSI，Grok Bot 工程负责人） (@poteto)",
+      "url": "https://x.com/poteto/status/2130046873268334977",
+      "published_at": "2026-12-07T21:08:43.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "vvv37dul17gqokz1zmxrrymkl",
+      "upstream_url": "https://aihot.news/items/vvv37dul17gqokz1zmxrrymkl",
+      "upstream_section": "技巧与观点",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/vvv37dul17gqokz1zmxrrymkl"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 13,
+      "category": "model_release",
+      "category_label": "模型发布/更新",
+      "title": "Introducing Vernier, our new model that learns how the land shapes surface weather at high resolutions",
+      "title_cn": "Ai2 开源发布 Vernier 模型，将 NOAA 预报降尺度到 100 米分辨率",
+      "summary_cn": "Ai2 开源发布 AI 模型 Vernier，把 NOAA 未来两天预报细化 30 倍至 100 米网格，覆盖美国本土及加拿大、墨西哥部分地区，输出风速、温度和露点地图及置信区间。",
+      "why_it_matters_cn": "原文给出 Vernier 的开放权重、100 米分辨率指标和与 HRRR、WeatherNext3 的对比，读者可评估其在极端天气预警中的实际作用。",
+      "tags": [
+        "快讯",
+        "模型发布/更新"
+      ],
+      "source": "Ai2 / Allen Institute for AI（RSS）",
+      "url": "https://allenai.org/blog/weather-downscaling",
+      "published_at": "2026-12-07T08:00:00.000Z",
+      "selected": false,
+      "edition_kind": "flash",
+      "upstream_id": "eekcf18ngib653b02wbk1r3me",
+      "upstream_url": "https://aihot.news/items/eekcf18ngib653b02wbk1r3me",
+      "upstream_section": "快讯",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/eekcf18ngib653b02wbk1r3me"
+      },
+      "summary_origin": "live_item"
+    },
+    {
+      "rank": 14,
+      "category": "tips",
+      "category_label": "技巧与观点",
+      "title": "You pick the advisor, Claude picks the moment: before choosing an approach, when the same error keeps coming back, before saying \"done\". ...",
+      "title_cn": "Claude Code 推出 advisor 功能，可在关键节点引入另一个模型提供建议",
+      "summary_cn": "Anthropic 的 Ado Kukic 介绍 Claude Code 新的 advisor 功能：用户指定顾问模型，Claude 在选择方案前、同一错误反复出现时、说 done 之前等时机调用它，顾问能看到完整对话和工具调用结果并返回建议；若建议与证据冲突，Claude 会说明而不盲从。",
+      "why_it_matters_cn": "作者以第一手身份介绍 Claude Code 的 advisor 功能，给出了触发时机、缓存细节和具体命令用法，可迁移到日常编码流程。",
+      "tags": [
+        "快讯",
+        "技巧与观点"
+      ],
+      "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+      "url": "https://x.com/adocomplete/status/2129993310014222790",
+      "published_at": "2026-12-07T17:35:53.000Z",
+      "selected": false,
+      "edition_kind": "flash",
+      "upstream_id": "kxef0jx6pfcpc567rswg6ftfh",
+      "upstream_url": "https://aihot.news/items/kxef0jx6pfcpc567rswg6ftfh",
+      "upstream_section": "快讯",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/kxef0jx6pfcpc567rswg6ftfh"
+      },
+      "summary_origin": "live_item"
+    }
+  ],
+  "source_errors": [],
+  "skipped_duplicates": [],
+  "editorial_dropped_items": [],
+  "import_warnings": [
+    "推荐理由缺失：Suno 发布 AI 音乐与人类创作变现原则，将推出 Liner Notes 和 human-authored 徽章",
+    "已跳过缺少摘要的条目：Muse 智能体上线欧盟 27 国"
+  ],
+  "skipped_incomplete_items": [
+    {
+      "title": "Muse 智能体上线欧盟 27 国",
+      "url": "https://x.com/Muse/status/2129940740986098044",
+      "edition_kind": "flash",
+      "reason": "missing_summary"
+    }
+  ],
+  "upstream": {
+    "system": "AIHOT",
+    "report_url": "https://aihot.news/daily/2026-12-08",
+    "generated_at": "2026-12-08T00:00:32.384Z",
+    "window_start": "2026-12-07T00:00:00.000Z",
+    "window_end": "2026-12-08T00:00:00.000Z",
+    "lead": {
+      "title": "英国 AISI 总结 AI 系统影响人类能力的研究发现",
+      "leadParagraph": "英国 AI Security Institute 的 Human Influence 团队总结两年来的数十项实证研究（超 8 万名参与者），系统梳理 AI 在关系建立、信息推断、心智理论、主动说服和身份隐藏五个方面的能力。"
+    },
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/daily/2026-12-08"
+    }
+  }
+}
