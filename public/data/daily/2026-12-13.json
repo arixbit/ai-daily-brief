@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T00:00:00.528Z",
+  "title": "2026-12-13 AI 每日简报",
+  "description": "AIHOT 日报，保留原始来源与原文链接。",
+  "items": [
+    {
+      "rank": 1,
+      "category": "model_release",
+      "category_label": "模型发布/更新",
+      "title": "https://x.com/OpenAI/status/2131466959531442389?a=YeSr2t86SCoYYs1Q-3M&s=20",
+      "title_cn": "https://x.com/OpenAI/status/2131466959531442389?a=YeSr2t86SCoYYs1Q-3M&s=20",
+      "summary_cn": "https://x.com/OpenAI/status/2131466959531442389?a=YeSr2t86SCoYYs1Q-3M&s=20",
+      "why_it_matters_cn": "",
+      "tags": [
+        "模型发布/更新"
+      ],
+      "source": "X：Arena (@arena)",
+      "url": "https://x.com/arena/status/2131844174781845787",
+      "published_at": "2026-12-12T20:10:33.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "ds20e77g90x1qy6extieyq8ek",
+      "upstream_url": "https://aihot.news/items/ds20e77g90x1qy6extieyq8ek",
+      "upstream_section": "模型发布/更新",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/ds20e77g90x1qy6extieyq8ek"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 2,
+      "category": "product_update",
+      "category_label": "产品发布/更新",
+      "title": "You get a \"Learn by Doing\" note with Context, Your Task and Guidance. Claude stops. You write the lines, say you are done, and it replies...",
+      "title_cn": "Anthropic 的 Ado Kukic 演示 Claude Code 新增 Learn by Doing 输出风格",
+      "summary_cn": "Anthropic 开发者关系的 Ado Kukic 演示 Claude Code 的 Learn by Doing 输出风格：Claude 给出含 Context、Your Task 和 Guidance 的提示后暂停，等你写完代码并确认，它会先点评一条见解再继续。开启方式为在 v2.1.269 及以上版本运行 /output-style learning。",
+      "why_it_matters_cn": "原文给出开启 Learn by Doing 模式的具体命令，读者可以了解 Claude Code 如何改为边写边学的交互方式。",
+      "tags": [
+        "产品发布/更新"
+      ],
+      "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+      "url": "https://x.com/adocomplete/status/2131826423690109002",
+      "published_at": "2026-12-12T19:00:01.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "rzr09pozfe2kkttrojcrtdb2s",
+      "upstream_url": "https://aihot.news/items/rzr09pozfe2kkttrojcrtdb2s",
+      "upstream_section": "产品发布/更新",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/rzr09pozfe2kkttrojcrtdb2s"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 3,
+      "category": "industry",
+      "category_label": "行业动态",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "title_cn": "OpenAI 11月营收目标大面积未达成，增长明显放缓",
+      "summary_cn": "据《华尔街日报》报道，OpenAI 11月多数营收目标未达成，企业产品销售额差 42%，企业客户销售环比仅增 1%，消费者业务增 6%，年化营收约 500 亿美元。放缓可能原因是年内降价和 GPT 6.2 反响平平，公司希望刚发布的 6.3 Astra 能扭转局面。",
+      "why_it_matters_cn": "报道汇总了 WSJ 关于 OpenAI 各业务线未达标的具体数字，并给出营收放缓的两个可能原因。",
+      "tags": [
+        "行业动态"
+      ],
+      "source": "TechCrunch：AI（RSS）",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "published_at": "2026-12-12T17:27:55.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "ad7qr5798pxasn5gcbisi2a6z",
+      "upstream_url": "https://aihot.news/items/ad7qr5798pxasn5gcbisi2a6z",
+      "upstream_section": "行业动态",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/ad7qr5798pxasn5gcbisi2a6z"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 4,
+      "category": "industry",
+      "category_label": "行业动态",
+      "title": "PostHog got attacked and what we're doing about it",
+      "title_cn": "PostHog 披露遭链式攻击事件，329 个第三方 AI 提供商密钥泄露",
+      "summary_cn": "PostHog 安全团队披露，12 月 6 日至 8 日攻击者利用 MCP 服务器漏洞、SQL 注入和权限校验缺陷链式入侵其内部系统，目标是 OpenAI、Anthropic、Google 等提供商的 AI 推理密钥，共窃取 329 个密钥并查看 321 名客户的姓名和邮箱，影响不足 0.5% 的使用组织。",
+      "why_it_matters_cn": "PostHog 以完整时间线和数据清单披露了一次针对 AI 密钥的链式攻击，对评估 MCP 服务器与明文密钥风险有直接参考价值。",
+      "tags": [
+        "行业动态"
+      ],
+      "source": "Hacker News：AI 热帖",
+      "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+      "published_at": "2026-12-10T16:00:00.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "f3sc75a437naq0c3l7o6bdwh2",
+      "upstream_url": "https://aihot.news/items/f3sc75a437naq0c3l7o6bdwh2",
+      "upstream_section": "行业动态",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/f3sc75a437naq0c3l7o6bdwh2"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 5,
+      "category": "tips",
+      "category_label": "技巧与观点",
+      "title": "也给GPT-6.3 Astra Persistent Mode（持久模式）手搓了一个新的提示语，主要是要加一个执行过程中自我打分和自我修正的逻辑，还加上了一些土豆姐的逻辑。",
+      "title_cn": "作者为 GPT-6.3 Astra 持久模式手搓自我打分提示语",
+      "summary_cn": "作者为 GPT-6.3 Astra Persistent Mode（持久模式）编写了一个新提示语，加入执行过程中自我打分和自我修正的逻辑。提示词要求模型开工前复述理解并确认红线、及格线和止损线，之后进入自我打回循环，逐项核查未通过就改到通过，最终按成品、自检证据和待人工复核事项三部分交卷。",
+      "why_it_matters_cn": "作者为 GPT-6.3 Astra 持久模式手搓了一份完整提示词，把自我打分、返工止损和红线确认写成可复用的流程。",
+      "tags": [
+        "技巧与观点"
+      ],
+      "source": "X：卡尔的 AI 沃茨 (@aiwarts)",
+      "url": "https://x.com/aiwarts/status/2131591452425912595",
+      "published_at": "2026-12-12T03:26:19.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "l838nwkh4c0nd0x9o15ws8vl4",
+      "upstream_url": "https://aihot.news/items/l838nwkh4c0nd0x9o15ws8vl4",
+      "upstream_section": "技巧与观点",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/l838nwkh4c0nd0x9o15ws8vl4"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 6,
+      "category": "model_release",
+      "category_label": "模型发布/更新",
+      "title": "OpenAI 核心产品与平台负责人：GPT-6.3 Astra 能够根据时间要求调整回答",
+      "title_cn": "OpenAI 高管演示 GPT-6.3 Astra 可按时间要求调整回答节奏",
+      "summary_cn": "OpenAI 核心产品与平台负责人 Thibault Sottiaux 表示，GPT-6.3 Astra 能较好响应用户的时间限制，可用“两分钟内要答案”或“可花 20 分钟、更看重质量”等指令调整响应节奏和输出质量。",
+      "why_it_matters_cn": "OpenAI 高管用具体指令示例展示了如何通过时间约束调节 GPT-6.3 Astra 的响应节奏，读者可以直接照用这类提示词。",
+      "tags": [
+        "快讯",
+        "模型发布/更新"
+      ],
+      "source": "IT之家·人工智能",
+      "url": "https://www.ithome.com/1/040/972.htm",
+      "published_at": "2026-12-12T08:32:33.190Z",
+      "selected": false,
+      "edition_kind": "flash",
+      "upstream_id": "poebb6bm0hcue3hgggn2th2b8",
+      "upstream_url": "https://aihot.news/items/poebb6bm0hcue3hgggn2th2b8",
+      "upstream_section": "快讯",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/poebb6bm0hcue3hgggn2th2b8"
+      },
+      "summary_origin": "live_item"
+    }
+  ],
+  "source_errors": [],
+  "skipped_duplicates": [],
+  "editorial_dropped_items": [],
+  "import_warnings": [
+    "推荐理由缺失：https://x.com/OpenAI/status/2131466959531442389?a=YeSr2t86SCoYYs1Q-3M&s=20"
+  ],
+  "skipped_incomplete_items": [],
+  "upstream": {
+    "system": "AIHOT",
+    "report_url": "https://aihot.news/daily/2026-12-13",
+    "generated_at": "2026-12-13T00:00:00.528Z",
+    "window_start": "2026-12-12T00:00:00.000Z",
+    "window_end": "2026-12-13T00:00:00.000Z",
+    "lead": {
+      "title": "OpenAI 11月营收目标大面积未达成，增长明显放缓",
+      "leadParagraph": "据《华尔街日报》报道，OpenAI 11月多数营收目标未达成，企业产品销售额差 42%，企业客户销售环比仅增 1%，消费者业务增 6%，年化营收约 500 亿美元。放缓可能原因是年内降价和 GPT 6.2 反响平平，公司希望刚发布的 6.3 Astra 能扭转局面。"
+    },
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/daily/2026-12-13"
+    }
+  }
+}
