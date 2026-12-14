@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T00:00:00.523Z",
+  "title": "2026-12-14 AI 每日简报",
+  "description": "AIHOT 日报，保留原始来源与原文链接。",
+  "items": [
+    {
+      "rank": 1,
+      "category": "product_update",
+      "category_label": "产品发布/更新",
+      "title": "Advent of Claude 2026 - Day 13 - Claude Platform - Skills in the API",
+      "title_cn": "Advent of Claude 2026 Day 13：演示在 Claude API 中使用 Agent Skills 生成 .pptx",
+      "summary_cn": "Anthropic 的 Ado Kukic 在 Advent of Claude 2026 第 13 天演示 Claude Platform API 中的 Agent Skills 用法：向 Messages 请求中加入 Skills 并索要幻灯片，可直接返回真实的 .pptx 文件。官方预置的 pptx、xlsx、docx、pdf Skills 以及用户自行上传的 Skills 都能在请求中加载。",
+      "why_it_matters_cn": "Anthropic 开发者关系员工演示在 Messages 请求中加载 Agent Skills，读者可以据此把幻灯片等文档生成接进自己的 API 工作流。",
+      "tags": [
+        "产品发布/更新"
+      ],
+      "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+      "url": "https://x.com/adocomplete/status/2132219006992142626",
+      "published_at": "2026-12-13T21:00:00.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "ow10kqsgafqdww9560hrxw1dj",
+      "upstream_url": "https://aihot.news/items/ow10kqsgafqdww9560hrxw1dj",
+      "upstream_section": "产品发布/更新",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/ow10kqsgafqdww9560hrxw1dj"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 2,
+      "category": "industry",
+      "category_label": "行业动态",
+      "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+      "title_cn": "数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
+      "summary_cn": "OpenAI 发布 12 篇数学论文，其中约 150 页的扩展黎曼猜想证明被数学教授 Abhishek Saha 评价为依赖 AI 生成的另两篇论文、不同于人类数论传统的全新理论。",
+      "why_it_matters_cn": "原文同时呈现了数学家对 OpenAI 证明风格的质疑与 Lean 形式化验证结果，可帮助读者理解 AI 数学证明的可信度争议。",
+      "tags": [
+        "行业动态"
+      ],
+      "source": "The Decoder：AI News（RSS）",
+      "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+      "published_at": "2026-12-13T11:22:52.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "x0elp4jpmq1w5lgk4dchajgeh",
+      "upstream_url": "https://aihot.news/items/x0elp4jpmq1w5lgk4dchajgeh",
+      "upstream_section": "行业动态",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/x0elp4jpmq1w5lgk4dchajgeh"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 3,
+      "category": "model_release",
+      "category_label": "模型发布/更新",
+      "title": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price",
+      "title_cn": "OpenAI 发布 GPT-6.3 Astra：Terminal-Bench 4.1 得 67.3%，价格不变",
+      "summary_cn": "OpenAI 发布旗舰模型 GPT-6.3 Astra，接替 GPT-6.2 Astra，API 价格不变（$8/$40 每 1M tokens），上下文窗口 1,050,000 tokens。",
+      "why_it_matters_cn": "原文汇总了 GPT-6.3 Astra 的基准成绩、价格与部署范围，并注明分数为 OpenAI 自报，读者可据此对比竞品与成本差异。",
+      "tags": [
+        "快讯",
+        "模型发布/更新"
+      ],
+      "source": "MarkTechPost（RSS）",
+      "url": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
+      "published_at": "2026-12-13T03:17:46.000Z",
+      "selected": false,
+      "edition_kind": "flash",
+      "upstream_id": "qmkkrlr6gnhhqguil1f68dxbd",
+      "upstream_url": "https://aihot.news/items/qmkkrlr6gnhhqguil1f68dxbd",
+      "upstream_section": "快讯",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/qmkkrlr6gnhhqguil1f68dxbd"
+      },
+      "summary_origin": "live_item"
+    }
+  ],
+  "source_errors": [],
+  "skipped_duplicates": [],
+  "editorial_dropped_items": [],
+  "import_warnings": [],
+  "skipped_incomplete_items": [],
+  "upstream": {
+    "system": "AIHOT",
+    "report_url": "https://aihot.news/daily/2026-12-14",
+    "generated_at": "2026-12-14T00:00:00.523Z",
+    "window_start": "2026-12-13T00:00:00.000Z",
+    "window_end": "2026-12-14T00:00:00.000Z",
+    "lead": {
+      "title": "数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
+      "leadParagraph": "OpenAI 发布 12 篇数学论文，其中约 150 页的扩展黎曼猜想证明被数学教授 Abhishek Saha 评价为依赖 AI 生成的另两篇论文、不同于人类数论传统的全新理论。"
+    },
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/daily/2026-12-14"
+    }
+  }
+}
