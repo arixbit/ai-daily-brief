@@ -69,6 +69,20 @@
         border-radius: 12px; padding: 10px 14px; font-size: 14px; margin: 10px 0 0;
       }
       @media (max-width: 560px) { .qr-card { display: none; } }
+
+      details.faq {
+        border: 1px solid var(--frame); background: rgba(22, 34, 74, 0.55);
+        border-radius: 13px; margin-bottom: 9px; overflow: hidden;
+      }
+      details.faq summary {
+        padding: 13px 16px; font-size: 15px; font-weight: 600; cursor: pointer;
+        list-style: none; display: flex; justify-content: space-between; align-items: center;
+      }
+      details.faq summary::-webkit-details-marker { display: none; }
+      details.faq summary::after { content: "+"; color: var(--coral); font-size: 19px; font-weight: 400; }
+      details.faq[open] summary::after { content: "–"; }
+      details.faq p { padding: 0 16px 14px; margin: 0; font-size: 14px; }
+      details.faq a { color: #fff; }
       footer { margin-top: 48px; color: var(--dim); font-size: 14px; text-align: center; }
       footer a { color: var(--muted); }
     </style>
@@ -121,12 +135,39 @@
         </div>
       </div>
 
-      <div class="tip">
-        <p>不知道自己的 Mac 是哪种芯片：点左上角苹果图标 → 关于本机，看「芯片」那一行，写 Apple M 开头就是苹果芯片，写 Intel 就是 Intel。</p>
-        <p>Mac 首次打开如果提示无法验证：右键点应用 → 打开；或到「系统设置 → 隐私与安全性」点「仍要打开」。</p>
-        <p>装好之后：在首页粘贴自己的配置地址，导入就能看。</p>
-        <p>第一次用？<a href="/xiaomu/guide/" style="color:#fff;">看新手指南：配置是什么、去哪找、怎么导入</a></p>
-      </div>
+      <h2>常见问题</h2>
+      <details class="faq">
+        <summary>装好了，打开是空的，没有片子？</summary>
+        <p>小幕本身不提供内容，需要导入你自己的片源配置：在首页粘贴配置地址，导入就能看。第一次用看<a href="/xiaomu/guide/">新手指南</a>：配置是什么、去哪找、怎么导入。</p>
+      </details>
+      <details class="faq">
+        <summary>不知道自己的 Mac 是哪种芯片？</summary>
+        <p>点左上角苹果图标 → 关于本机，看「芯片」那一行：写 Apple M 开头就是苹果芯片，写 Intel 就是 Intel 芯片，下载对应的版本。</p>
+      </details>
+      <details class="faq">
+        <summary>Mac 提示「无法验证」或「已损坏」？</summary>
+        <p>右键点应用 → 打开；或到「系统设置 → 隐私与安全性」点「仍要打开」。小幕没做苹果的付费认证，所以有这个提示，软件本身开源可查。</p>
+      </details>
+      <details class="faq">
+        <summary>Windows 提示「已保护你的电脑」？</summary>
+        <p>点「更多信息」→「仍要运行」。小幕没买代码签名证书，SmartScreen 对没签名的软件都会这样提示。</p>
+      </details>
+      <details class="faq">
+        <summary>安卓安装时提示风险 / 未知应用？</summary>
+        <p>在系统设置里允许浏览器「安装未知应用」再装。安装包请从本页下载，别用第三方转发的。</p>
+      </details>
+      <details class="faq">
+        <summary>iOS 能用吗？</summary>
+        <p>能，已在 iPhone / iPad 上验证可用。不上架应用商店，自签安装包准备中，好了会更新在这里。</p>
+      </details>
+      <details class="faq">
+        <summary>收费吗？会上传我的数据吗？</summary>
+        <p>免费开源。播放进度、历史记录、配置都存在你自己设备本地，不联网上报。</p>
+      </details>
+      <details class="faq">
+        <summary>播放卡顿、某个源打不开？</summary>
+        <p>播放时点「换源」换一条线路。片源是第三方提供的，失效了就换个配置，或等源那边更新。</p>
+      </details>
 
       <footer>
         开源项目 · MIT 许可证 ·
