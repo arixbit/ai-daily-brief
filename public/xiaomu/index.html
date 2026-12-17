@@ -90,7 +90,7 @@
   <body>
     <main>
       <h1>小幕 Xiaomu</h1>
-      <p class="dek">开源免费的影视播放器：桌面端 macOS / Windows，手机端 Android 版已出。导入自己的片源配置就能看。</p>
+      <p class="dek">开源免费的影视播放器：桌面端 macOS / Windows，手机端 Android / iOS 版已出。导入自己的片源配置就能看。</p>
       <p>小幕是一款原生桌面播放器：导入自己的 TVBox 配置、IPTV 直播列表，或直接打开视频链接。支持跨站搜索、播放中换源、弹幕、继续观看和追剧更新提醒，播放进度都存在本地。软件本身不提供任何内容，片源由你自己提供。</p>
 
       <h2>Windows 电脑 · x64</h2>
@@ -124,16 +124,20 @@
       <h2 id="android">Android 手机</h2>
       <div class="android-row">
         <div class="android-main">
-          <a class="btn" id="btnAndroid" href="https://github.com/arixbit/xiaomu-mobile/releases/download/v0.1.5/xiaomu-0.1.5.apk">下载 Android 版</a>
-          <p class="file" id="fileAndroid">安装包：xiaomu-0.1.5.apk（63 MB），手机浏览器打开下载，安装时允许“安装未知应用”</p>
+          <a class="btn" id="btnAndroid" href="https://github.com/arixbit/xiaomu-mobile/releases/download/v0.1.8/xiaomu-0.1.8.apk">下载 Android 版</a>
+          <p class="file" id="fileAndroid">安装包：xiaomu-0.1.8.apk（65 MB），手机浏览器打开下载，安装时允许“安装未知应用”</p>
           <p class="wechat-tip" id="wechatTip">微信里下载不了安装包：点右上角「···」，选「在浏览器打开」，再点上面的下载按钮。</p>
-          <p>iOS 版已在 iPhone / iPad 上验证可用，不上架应用商店，自签安装包准备中。</p>
         </div>
         <div class="qr-card">
           <canvas id="qrAndroid" width="280" height="280"></canvas>
           <p>在电脑上打开的？<br />手机扫码下载</p>
         </div>
       </div>
+
+      <h2 id="ios">iOS 手机 · iPhone / iPad</h2>
+      <a class="btn" id="btnIOS" href="https://github.com/arixbit/xiaomu-mobile/releases/download/v0.1.8/xiaomu-0.1.8.ipa">下载 iOS 版（IPA）</a>
+      <p class="file" id="fileIOS">安装包：xiaomu-0.1.8.ipa（25 MB）</p>
+      <p>iOS 版不上架应用商店，下载的是未签名的 IPA，需要你自己签名安装：用 AltStore、SideStore 这类自签工具，配合自己的 Apple ID 签名后装到手机上。免费 Apple ID 签的包 7 天过期，到期重新签一次就行，数据不会丢。</p>
 
       <h2>常见问题</h2>
       <details class="faq">
@@ -158,7 +162,7 @@
       </details>
       <details class="faq">
         <summary>iOS 能用吗？</summary>
-        <p>能，已在 iPhone / iPad 上验证可用。不上架应用商店，自签安装包准备中，好了会更新在这里。</p>
+        <p>能，已在 iPhone / iPad 上验证可用。不上架应用商店，下载本页的 IPA，用 AltStore、SideStore 这类自签工具配合自己的 Apple ID 签名安装；免费签名 7 天过期，到期重新签一次。</p>
       </details>
       <details class="faq">
         <summary>收费吗？会上传我的数据吗？</summary>
@@ -241,10 +245,17 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
           const rel = (rels || [])[0];
           if (!rel) return;
           const apk = (rel.assets || []).find((a) => a.name.endsWith(".apk"));
-          if (!apk) return;
-          document.getElementById("btnAndroid").href = apk.browser_download_url;
-          document.getElementById("fileAndroid").textContent =
-            "安装包：" + apk.name + "（" + Math.round(apk.size / 1048576) + " MB），手机浏览器打开下载，安装时允许“安装未知应用”";
+          if (apk) {
+            document.getElementById("btnAndroid").href = apk.browser_download_url;
+            document.getElementById("fileAndroid").textContent =
+              "安装包：" + apk.name + "（" + Math.round(apk.size / 1048576) + " MB），手机浏览器打开下载，安装时允许“安装未知应用”";
+          }
+          const ipa = (rel.assets || []).find((a) => a.name.endsWith(".ipa"));
+          if (ipa) {
+            document.getElementById("btnIOS").href = ipa.browser_download_url;
+            document.getElementById("fileIOS").textContent =
+              "安装包：" + ipa.name + "（" + Math.round(ipa.size / 1048576) + " MB）";
+          }
         })
         .catch(() => {});
       // Gitee mirror: same latest-release pattern as GitHub, so the mirror
