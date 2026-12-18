@@ -1,0 +1,591 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T00:00:00.540Z",
+  "title": "2026-12-18 AI 每日简报",
+  "description": "AIHOT 日报，保留原始来源与原文链接。",
+  "items": [
+    {
+      "rank": 1,
+      "category": "model_release",
+      "category_label": "模型发布/更新",
+      "title": "Mistral 5. Nano and Flash",
+      "title_cn": "Mistral 发布 Mistral 5 Nano 与 Flash 预览版，与 NVIDIA 合作开源",
+      "summary_cn": "Mistral 宣布 Mistral 5 家族（NemoChonks）预览版：Nano 为 95B 参数（7B 激活），可在单张 NVIDIA Hopper GPU 上运行；Flash 为 422B（24B 激活），AA Intelligence Index 得分 40.4，对标 DeepSeek、GLM 和 Qwen 的最新模型。",
+      "why_it_matters_cn": "官方宣布 Mistral 5 Nano 和 Flash 预览版，给出参数规模、定价、许可和 cyber 安全数据，可对比开源模型效率格局。",
+      "tags": [
+        "模型发布/更新"
+      ],
+      "source": "Mistral AI：News（网页）",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "published_at": "2026-12-17T12:00:06.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "bjcwenk1d25weuy0sk1948562",
+      "upstream_url": "https://aihot.news/items/bjcwenk1d25weuy0sk1948562",
+      "upstream_section": "模型发布/更新",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/bjcwenk1d25weuy0sk1948562"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 2,
+      "category": "model_release",
+      "category_label": "模型发布/更新",
+      "title": "Introducing Muse Realtime Voice",
+      "title_cn": "Meta 发布语音到语音模型 Muse Realtime Voice 并开放开发者使用",
+      "summary_cn": "Meta 发布语音到语音模型 Muse Realtime Voice，用于驱动 AI 智能体的流畅对话，已接入 Muse 并通过 Meta Model API、LiveKit 和 Pipecat 开放给开发者。",
+      "why_it_matters_cn": "原文给出该语音模型在 AA Speech-to-Speech Index 等基准的成绩与每小时成本对比，还列出委托机制和定制选项，便于评估现有语音方案的替代性。",
+      "tags": [
+        "模型发布/更新"
+      ],
+      "source": "Meta AI：Research Blog（网页）",
+      "url": "https://research.meta.ai/blog/muse-realtime-voice",
+      "published_at": "2026-12-17T07:00:00.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "kx01o941ddigcat4ktxoam38c",
+      "upstream_url": "https://aihot.news/items/kx01o941ddigcat4ktxoam38c",
+      "upstream_section": "模型发布/更新",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/kx01o941ddigcat4ktxoam38c"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 3,
+      "category": "model_release",
+      "category_label": "模型发布/更新",
+      "title": "Hy Image3.5 正式版发布",
+      "title_cn": "腾讯混元发布 Hy Image3.5 正式版图像生成与编辑模型",
+      "summary_cn": "腾讯混元发布 Hy Image3.5 正式版，相比 9 月的 preview 版提升了文生图与图生图的可控性、一致性和图像质量，新增视觉指代、透明图生成和组图生成功能，并支持更多小语种。腾讯云 API 生成 2K 图像定价为中国 0.2 元/张、国际 0.032USD/张；官方同时表示该模型在指令遵循和画面美感方面与 GPT-Image 2.6-sunburst-max 仍有差距。",
+      "why_it_matters_cn": "官方公布了正式版相对 preview 的能力变化和定价，也坦承与 GPT-Image 2.6-sunburst-max 的差距，读者可据此评估是否切换工作流。",
+      "tags": [
+        "模型发布/更新"
+      ],
+      "source": "腾讯混元：Research（API）",
+      "url": "https://hunyuan.tencent.com/research/100154?langVersion=zh",
+      "published_at": "2026-12-16T02:03:35.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "pj7w0v8repoo9z0p9d5oa9jw1",
+      "upstream_url": "https://aihot.news/items/pj7w0v8repoo9z0p9d5oa9jw1",
+      "upstream_section": "模型发布/更新",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/pj7w0v8repoo9z0p9d5oa9jw1"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 4,
+      "category": "model_release",
+      "category_label": "模型发布/更新",
+      "title": "Meta's Muse Video 2 ranks #1 on five of the six Artificial Analysis video leaderboards, surpassing the next-best model in Text to Video w...",
+      "title_cn": "Meta Muse Video 2 登顶 Artificial Analysis 六个视频榜单中的五项第一",
+      "summary_cn": "Artificial Analysis 报告 Meta 的 Muse Video 2 在其六个视频榜单中的五个排名第一，Text to Video with audio 超过次优模型 50 Elo 以上。",
+      "why_it_matters_cn": "原文给出 Muse Video 2 在六个视频榜单中五项第一的排名细节和与 PixVerse V7、HappyWan 的价格对比，便于读者横向评估。",
+      "tags": [
+        "模型发布/更新"
+      ],
+      "source": "X：Artificial Analysis (@ArtificialAnlys)",
+      "url": "https://x.com/ArtificialAnlys/status/2133359406905761985",
+      "published_at": "2026-12-17T00:31:33.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "tv5vn7rq37oez6a83ntirjoms",
+      "upstream_url": "https://aihot.news/items/tv5vn7rq37oez6a83ntirjoms",
+      "upstream_section": "模型发布/更新",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/tv5vn7rq37oez6a83ntirjoms"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 5,
+      "category": "product_update",
+      "category_label": "产品发布/更新",
+      "title": "Introducing Inkling Interaction",
+      "title_cn": "Thinking Machines Lab 发布实时交互模型 Inkling Interaction",
+      "summary_cn": "Thinking Machines Lab 开放 Inkling Interaction 供试用，该模型基于 Inkling 2 家族（约 410B 总参数、约 11.6B 激活参数），主打交互本身具备智能与并行输出。",
+      "why_it_matters_cn": "原文给出模型架构、训练方法与开放入口的具体细节，读者可以了解实时交互模型的设计思路并直接试用。",
+      "tags": [
+        "产品发布/更新"
+      ],
+      "source": "Thinking Machines Lab：News（网页）",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "published_at": "2026-12-17T07:00:00.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "r3mkxwa60l7tzy94mmkxcytar",
+      "upstream_url": "https://aihot.news/items/r3mkxwa60l7tzy94mmkxcytar",
+      "upstream_section": "产品发布/更新",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/r3mkxwa60l7tzy94mmkxcytar"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 6,
+      "category": "product_update",
+      "category_label": "产品发布/更新",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1 now available on AI Gateway",
+      "title_cn": "Vercel AI Gateway 上线 Google Gemini Live 1 与 Gemini Live Duplex 1",
+      "summary_cn": "Vercel 宣布 Google 的 Gemini Live 1 和 Gemini Live Duplex 1 已在 AI Gateway 上线，两款均为实时音视频对话模型，支持超过 2,000 个表现力语音、摄像头和屏幕理解、自动隐式上下文缓存、Google Search grounding 和 SynthID 音频水印。",
+      "why_it_matters_cn": "原文给出两款实时音视频模型的接入方式、会话配置和计费细节，开发者可以直接判断如何在自己的语音 Agent 工作流中使用。",
+      "tags": [
+        "产品发布/更新"
+      ],
+      "source": "Vercel AI 动态",
+      "url": "https://vercel.com/changelog/gemini-live-1-and-gemini-live-duplex-1-now-available-on-ai-gateway",
+      "published_at": "2026-12-16T00:00:00.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "dyukb1psc5lgjgcgnhrksafx2",
+      "upstream_url": "https://aihot.news/items/dyukb1psc5lgjgcgnhrksafx2",
+      "upstream_section": "产品发布/更新",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/dyukb1psc5lgjgcgnhrksafx2"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 7,
+      "category": "product_update",
+      "category_label": "产品发布/更新",
+      "title": "Introducing Autoresearch in Factory Workstreams",
+      "title_cn": "Factory 在 Workstreams 中推出自主多智能体研究功能 Autoresearch",
+      "summary_cn": "Factory 在 Workstreams 中推出 Autoresearch，一个面向自主多智能体研究的系统，通过 orchestrator 拆分任务、并行验证假设并管理预算。",
+      "why_it_matters_cn": "原文给出 Autoresearch 的工作机制和两个自有实测案例，读者可据此评估它对自主多智能体研究的适用性。",
+      "tags": [
+        "产品发布/更新"
+      ],
+      "source": "Factory 研究 / 产品（RSS）",
+      "url": "https://factory.com/news/autoresearch",
+      "published_at": "2026-12-17T00:00:00.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "n6v3xarvnu83c2ls1f7fvkutl",
+      "upstream_url": "https://aihot.news/items/n6v3xarvnu83c2ls1f7fvkutl",
+      "upstream_section": "产品发布/更新",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/n6v3xarvnu83c2ls1f7fvkutl"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 8,
+      "category": "industry",
+      "category_label": "行业动态",
+      "title": "In my past career in biology, I was struck by how much more progress we could make if only we were better at spotting patterns in the vas...",
+      "title_cn": "Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想",
+      "summary_cn": "Anthropic 发布 Claude Conjectures 项目，其生命科学团队用 Claude 智能体从 DNA 等数据中挖出数万个候选发现，首批公开数百条猜想，并提供最高 1 亿美元资助和 Claude credits 供科学家独立验证。其中 RNA 引导的 DNA 切割酶家族 FRIDGE 在智能体提出后仅两周即获团队实验验证，所有猜想仍需实验确认。",
+      "why_it_matters_cn": "Anthropic 公开了 Claude 智能体产出的生物学猜想并提供资金验证，读者可以借此了解 AI 生成科研假设这一新工作方式。",
+      "tags": [
+        "行业动态"
+      ],
+      "source": "X：Dario Amodei (@DarioAmodei)",
+      "url": "https://x.com/DarioAmodei/status/2133656852638634030",
+      "published_at": "2026-12-17T20:13:29.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "cuyobrnr0tj0xwvixkqnaupvn",
+      "upstream_url": "https://aihot.news/items/cuyobrnr0tj0xwvixkqnaupvn",
+      "upstream_section": "行业动态",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/cuyobrnr0tj0xwvixkqnaupvn"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 9,
+      "category": "industry",
+      "category_label": "行业动态",
+      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "title_cn": "美国参议院要求 Nvidia 董事会明年 1 月就芯片走私指控公开作证",
+      "summary_cn": "参议院银行委员会两党领导人致信要求 Nvidia 董事长 Harvey Jones 及国家安全委员会成员明年 1 月出席公开听证，就其先进 AI 芯片被走私流入中国的指控作证，若拒绝将发传票强制到庭。",
+      "why_it_matters_cn": "参议院两党要求 Nvidia 董事会就芯片走私传闻公开作证，文章梳理了听证安排与黄仁勋相关争议的细节。",
+      "tags": [
+        "行业动态"
+      ],
+      "source": "TechCrunch：AI（RSS）",
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "published_at": "2026-12-17T17:42:57.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "xwq8fr25f0xg85saouk7kjzzx",
+      "upstream_url": "https://aihot.news/items/xwq8fr25f0xg85saouk7kjzzx",
+      "upstream_section": "行业动态",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/xwq8fr25f0xg85saouk7kjzzx"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 10,
+      "category": "industry",
+      "category_label": "行业动态",
+      "title": "数学家联名谴责：Anthropic 故意混淆证明代码，但 41 个猜想全部通过验证",
+      "title_cn": "Anthropic 数学家 Alpöge 借助 Claude 完成的 41 项猜想证明通过 Lean 独立验证，但因代码混淆遭数学界谴责",
+      "summary_cn": "MIT 数学家 Andrew Sutherland 独立验证了 Anthropic 数学家 Levent Alpöge 及匿名同事借助 Claude 完成的 41 项数学命题证明，涉及 abc 猜想、扩展黎曼猜想、Vojta 猜想等，15 个 Lean 工程共 14577554 行代码，全部通过 Lean 内核及多个独立检查器验证。",
+      "why_it_matters_cn": "原文完整梳理了 41 项 Lean 验证结果与 AGMAI 五项批评，读者可据此评估 AI 辅助数学证明的透明度问题。",
+      "tags": [
+        "行业动态"
+      ],
+      "source": "IT之家·人工智能",
+      "url": "https://www.ithome.com/1/043/583.htm",
+      "published_at": "2026-12-17T09:29:15.180Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "xqoqgfsws929v0tsa08ptujm6",
+      "upstream_url": "https://aihot.news/items/xqoqgfsws929v0tsa08ptujm6",
+      "upstream_section": "行业动态",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/xqoqgfsws929v0tsa08ptujm6"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 11,
+      "category": "industry",
+      "category_label": "行业动态",
+      "title": "Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China",
+      "title_cn": "报告揭露经台湾向中国走私 12 亿美元被禁 Nvidia Blackwell Ultra 芯片的管道",
+      "summary_cn": "据 CBS News 审阅的外交电报，调查人员在 18 个月内记录了至少 12 亿美元芯片经台湾周边网络走私至中国，其中包括被全面禁运的 Nvidia Blackwell Ultra 处理器，交易商使用空壳公司、多层中间商和伪造数据中心货运文件规避管制。",
+      "why_it_matters_cn": "综合官方文件与媒体报道，梳理芯片走私规模、手段及美国商务部监管失效的具体细节，便于理解出口管制的实际缺口。",
+      "tags": [
+        "行业动态"
+      ],
+      "source": "The Decoder：AI News（RSS）",
+      "url": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/",
+      "published_at": "2026-12-17T10:27:01.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "txs8eb9is1enjhuvsg45gpuht",
+      "upstream_url": "https://aihot.news/items/txs8eb9is1enjhuvsg45gpuht",
+      "upstream_section": "行业动态",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/txs8eb9is1enjhuvsg45gpuht"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 12,
+      "category": "paper_research",
+      "category_label": "论文研究",
+      "title": "Introducing Claude Conjectures",
+      "title_cn": "Anthropic 发布 Claude Conjectures：Claude 智能体产出数百条生物学猜想并开放目录",
+      "summary_cn": "Anthropic 发布 Claude Conjectures，其分子生物学团队与数千个 Claude 智能体协作，从公开基因组与蛋白质数据中做出数万个候选发现，并精选数百条猜想开放成目录，供研究者查看证据并开展验证。",
+      "why_it_matters_cn": "Anthropic 公开 Claude 智能体生成的数百条生物学猜想目录和配套实验证据，还附最高 1 亿美元的资助计划，适合关注 AI 与科学结合的读者。",
+      "tags": [
+        "论文研究"
+      ],
+      "source": "Anthropic：Newsroom（网页）",
+      "url": "https://www.anthropic.com/conjectures",
+      "published_at": "2026-12-16T16:00:00.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "jdqlqh03jora0d8chn1na926q",
+      "upstream_url": "https://aihot.news/items/jdqlqh03jora0d8chn1na926q",
+      "upstream_section": "论文研究",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/jdqlqh03jora0d8chn1na926q"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 13,
+      "category": "industry",
+      "category_label": "行业动态",
+      "title": "OpenAI Skydive 刚发就被逆向：自己破解自己，30 分钟搓出“开源平替”",
+      "title_cn": "OpenAI Skydive 发布不到 24 小时被逆向，开源平替 Freefall 与 Opensky 涌现",
+      "summary_cn": "OpenAI 发布电脑操作 Agent Skydive（30 FPS 推流桌面、最快档比旧版快 26 倍、100 美元/月订阅）后不到 24 小时，社区用 Skydive 本身配合抓包工具 REA 逆向。",
+      "why_it_matters_cn": "原文汇总了 Freefall 与 Opensky 的实现思路和实测延迟数据，也给出开源版与 Skydive 真身的具体差距，读者可以据此判断复刻可行性。",
+      "tags": [
+        "快讯",
+        "行业动态"
+      ],
+      "source": "IT之家·人工智能",
+      "url": "https://www.ithome.com/1/043/225.htm",
+      "published_at": "2026-12-17T01:28:39.943Z",
+      "selected": false,
+      "edition_kind": "flash",
+      "upstream_id": "npy88u7u4bjnve9mkw5jipox6",
+      "upstream_url": "https://aihot.news/items/npy88u7u4bjnve9mkw5jipox6",
+      "upstream_section": "快讯",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/npy88u7u4bjnve9mkw5jipox6"
+      },
+      "summary_origin": "live_item"
+    },
+    {
+      "rank": 14,
+      "category": "industry",
+      "category_label": "行业动态",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "title_cn": "前 OpenAI 与 Anthropic 研究员宣誓指称两家公司为竞争放宽安全标准",
+      "summary_cn": "四位州总检察长诉讼新公开的前研究员宣誓证词称，Anthropic 在 Claude Opus 4 发布前八天放宽安全要求，把国家级攻击者移出模型权重防护威胁清单；OpenAI 则由发布团队自批安全案例，并要求安全研究员为 GPT-5.6 Sol 的失准证据和 GPT-6 Astra 的低链式推理可监控性作正面表述。",
+      "why_it_matters_cn": "四州总检察长诉讼中的宣誓证词披露了两家公司在模型发布前的安全决策细节，读者可据此了解内部流程与外部监督之间的张力。",
+      "tags": [
+        "快讯",
+        "行业动态"
+      ],
+      "source": "TechCrunch：AI（RSS）",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "published_at": "2026-12-17T00:21:58.000Z",
+      "selected": false,
+      "edition_kind": "flash",
+      "upstream_id": "q6iqw9d95sqj5aocvmzip0qcp",
+      "upstream_url": "https://aihot.news/items/q6iqw9d95sqj5aocvmzip0qcp",
+      "upstream_section": "快讯",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/q6iqw9d95sqj5aocvmzip0qcp"
+      },
+      "summary_origin": "live_item"
+    },
+    {
+      "rank": 15,
+      "category": "product_update",
+      "category_label": "产品发布/更新",
+      "title": "Dictate with quick write",
+      "title_cn": "Claude Desktop 推出 Quick write 语音听写 beta，可在其他应用中口述输入",
+      "summary_cn": "Anthropic 宣布 Quick write 在 Claude Desktop 上开启 beta 推送，支持在 macOS、Windows 和 Linux (X11) 的其他应用中用 Claude 语音听写，文字直接输入到光标所在位置。",
+      "why_it_matters_cn": "",
+      "tags": [
+        "快讯",
+        "产品发布/更新"
+      ],
+      "source": "Claude 应用发布说明",
+      "url": "https://claude.com/changelog/dictate-with-quick-write",
+      "published_at": "2026-12-17T00:00:00.000Z",
+      "selected": false,
+      "edition_kind": "flash",
+      "upstream_id": "g10zyqs4b3rj1xvzolahr8sbj",
+      "upstream_url": "https://aihot.news/items/g10zyqs4b3rj1xvzolahr8sbj",
+      "upstream_section": "快讯",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/g10zyqs4b3rj1xvzolahr8sbj"
+      },
+      "summary_origin": "live_item"
+    },
+    {
+      "rank": 16,
+      "category": "product_update",
+      "category_label": "产品发布/更新",
+      "title": "How Databricks runs 700+ software factories on Omnigent",
+      "title_cn": "Databricks 介绍 Omnigent 五项新功能如何驱动 700 多个软件工厂",
+      "summary_cn": "Databricks 介绍其软件工厂体系如何运行在开源 meta-harness Omnigent 上：已建 700 多个工厂，上个月合并 46,000 个 PR，其中可靠性工厂十天合并超 650 个 PR、92% 无人额外迭代，支持工厂自主解决 58% 的升级工单。",
+      "why_it_matters_cn": "文章给出 Databricks 700 多个软件工厂的真实运行数据和五种新功能的落地方式，读者可以对照自己的团队评估多智能体工作流。",
+      "tags": [
+        "快讯",
+        "产品发布/更新"
+      ],
+      "source": "Databricks：Blog（RSS）",
+      "url": "https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent",
+      "published_at": "2026-12-17T06:25:14.000Z",
+      "selected": false,
+      "edition_kind": "flash",
+      "upstream_id": "lozwftsrl31exd2s09yafklc1",
+      "upstream_url": "https://aihot.news/items/lozwftsrl31exd2s09yafklc1",
+      "upstream_section": "快讯",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/lozwftsrl31exd2s09yafklc1"
+      },
+      "summary_origin": "live_item"
+    },
+    {
+      "rank": 17,
+      "category": "product_update",
+      "category_label": "产品发布/更新",
+      "title": "Talk instead of type with Claude in more apps and languages",
+      "title_cn": "Claude 桌面端推出 quick write 语音输入 beta，并新增实时翻译和更多语音语言",
+      "summary_cn": "Anthropic 在 Claude 桌面应用推出 beta 版 quick write，用户按住快捷键即可在电脑上几乎所有应用或网站中说话代替打字，由 Claude 生成或编辑文字，支持 Free、Pro、Max 和 Ultra 套餐，暂不覆盖 Team 和 Enterprise。",
+      "why_it_matters_cn": "原文给出 quick write 等语音新功能的适用计划、平台和隐私细节，便于读者判断是否适用自己的工作流。",
+      "tags": [
+        "快讯",
+        "产品发布/更新"
+      ],
+      "source": "Claude：Blog（网页）",
+      "url": "https://claude.com/blog/talk-instead-of-type",
+      "published_at": "2026-12-17T00:00:00.000Z",
+      "selected": false,
+      "edition_kind": "flash",
+      "upstream_id": "buzblxh3jw3608st729ylly7u",
+      "upstream_url": "https://aihot.news/items/buzblxh3jw3608st729ylly7u",
+      "upstream_section": "快讯",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/buzblxh3jw3608st729ylly7u"
+      },
+      "summary_origin": "live_item"
+    },
+    {
+      "rank": 18,
+      "category": "product_update",
+      "category_label": "产品发布/更新",
+      "title": "Start a Spin: a new way to create on Suno",
+      "title_cn": "Suno 发布 Spin 实时改歌功能，iOS 与 Android 端已可用",
+      "summary_cn": "Suno 发布新创作方式 Spin，用户可从预设情绪、流派或自己已有的歌曲出发，实时更换人声、节奏、歌词，像加配料一样叠加流派和乐器并调节强度，生成下一首歌曲。Spin 现已在 iOS 和 Android 应用上线，每个套餐每月包含独立的 Spin 配额，与歌曲 credits 分开计算。",
+      "why_it_matters_cn": "Suno 官方介绍了 Spin 的实时改歌玩法和各套餐每月独立配额，读者可以据此判断它是否值得更新体验。",
+      "tags": [
+        "快讯",
+        "产品发布/更新"
+      ],
+      "source": "Suno：Blog（网页）",
+      "url": "https://suno.com/blog/start-a-spin-a-new-way-to-create-on-suno",
+      "published_at": "2026-12-17T21:05:00.000Z",
+      "selected": false,
+      "edition_kind": "flash",
+      "upstream_id": "g6swewpgw7ej4hu4jhsbmwccm",
+      "upstream_url": "https://aihot.news/items/g6swewpgw7ej4hu4jhsbmwccm",
+      "upstream_section": "快讯",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/g6swewpgw7ej4hu4jhsbmwccm"
+      },
+      "summary_origin": "live_item"
+    },
+    {
+      "rank": 19,
+      "category": "model_release",
+      "category_label": "模型发布/更新",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "title_cn": "Google DeepMind 发布开源多模态嵌入模型 EmbeddingGemma for Biomedicine",
+      "summary_cn": "Google DeepMind 发布开源轻量多模态嵌入模型 EmbeddingGemma for Biomedicine，面向医疗 AI 开发者，将医学影像、临床文本和单细胞数据映射到统一嵌入空间，支持私有离线搜索、分类、聚类和 RAG。",
+      "why_it_matters_cn": "原文给出参数规模、上下文窗口和基准对比等具体细节，读者可以据此评估它在本地医疗检索场景的适配性。",
+      "tags": [
+        "快讯",
+        "模型发布/更新"
+      ],
+      "source": "Google Blog：AI（RSS）",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "published_at": "2026-12-16T17:00:00.000Z",
+      "selected": false,
+      "edition_kind": "flash",
+      "upstream_id": "dfawksxjc0ywzao3smt4awwu5",
+      "upstream_url": "https://aihot.news/items/dfawksxjc0ywzao3smt4awwu5",
+      "upstream_section": "快讯",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/dfawksxjc0ywzao3smt4awwu5"
+      },
+      "summary_origin": "live_item"
+    },
+    {
+      "rank": 20,
+      "category": "tips",
+      "category_label": "技巧与观点",
+      "title": "How to evaluate new models: four best practices from six teams",
+      "title_cn": "Anthropic 总结六家团队评测新模型的四个最佳实践",
+      "summary_cn": "Anthropic 从交易公司、对冲基金、咨询公司和软件公司六家团队的实践中总结评测新模型的四个最佳实践：用真实工作构建评测、每个新模型都重测所有 effort 档位、评分不止通过率、持续检查评测本身。",
+      "why_it_matters_cn": "原文汇集六家团队的真实模型评测实践，给出从真实工作构建 eval、全 effort 档位测试和持续维护评测的具体做法，可迁移到自己的模型选型。",
+      "tags": [
+        "快讯",
+        "技巧与观点"
+      ],
+      "source": "Claude：Blog（网页）",
+      "url": "https://claude.com/blog/how-teams-evaluate-new-models",
+      "published_at": "2026-12-17T00:00:00.000Z",
+      "selected": false,
+      "edition_kind": "flash",
+      "upstream_id": "pvf38dd8yh9rcon0193snydvz",
+      "upstream_url": "https://aihot.news/items/pvf38dd8yh9rcon0193snydvz",
+      "upstream_section": "快讯",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/pvf38dd8yh9rcon0193snydvz"
+      },
+      "summary_origin": "live_item"
+    },
+    {
+      "rank": 21,
+      "category": "model_release",
+      "category_label": "模型发布/更新",
+      "title": "Perplexity CLI ties GitHub Copilot Fusion to lead the Artificial Analysis Coding Agent Index",
+      "title_cn": "Perplexity CLI 以 60 分并列 Artificial Analysis 编码智能体指数榜首",
+      "summary_cn": "Artificial Analysis 公布 Perplexity CLI 在 Coding Agent Index 上得分 60，与 GitHub Copilot Fusion（max）并列第一。",
+      "why_it_matters_cn": "",
+      "tags": [
+        "快讯",
+        "模型发布/更新"
+      ],
+      "source": "Artificial Analysis 完整文章（网页）",
+      "url": "https://artificialanalysis.ai/articles/perplexity-cli-ties-github-copilot-fusion-to-lead-the-coding-agent-index",
+      "published_at": "2026-12-16T16:00:00.000Z",
+      "selected": false,
+      "edition_kind": "flash",
+      "upstream_id": "eedbs71zy8jiz683bs0xg27uo",
+      "upstream_url": "https://aihot.news/items/eedbs71zy8jiz683bs0xg27uo",
+      "upstream_section": "快讯",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/eedbs71zy8jiz683bs0xg27uo"
+      },
+      "summary_origin": "live_item"
+    },
+    {
+      "rank": 22,
+      "category": "paper_research",
+      "category_label": "论文研究",
+      "title": "Most Americans Who Use AI Chatbots Say They're Benefiting",
+      "title_cn": "斯坦福研究调查1853名美国聊天机器人用户 发现收益与代价并存",
+      "summary_cn": "斯坦福主导的团队基于2026年11月对1853名ChatGPT、Claude、Gemini等聊天机器人用户的全国调查发布研究，估计超过5000万美国人省了钱、1亿人省了时间。",
+      "why_it_matters_cn": "这项基于1853名美国用户的调查把收益与代价同时量化，读者可以据此理解普通人的实际受益面与心理健康场景的复杂性。",
+      "tags": [
+        "快讯",
+        "论文研究"
+      ],
+      "source": "Stanford HAI News（网页）",
+      "url": "https://hai.stanford.edu/news/most-americans-who-use-ai-chatbots-say-theyre-benefiting",
+      "published_at": "2026-12-16T16:00:00.000Z",
+      "selected": false,
+      "edition_kind": "flash",
+      "upstream_id": "izveg77efjs6f5eczqyl6i12w",
+      "upstream_url": "https://aihot.news/items/izveg77efjs6f5eczqyl6i12w",
+      "upstream_section": "快讯",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/izveg77efjs6f5eczqyl6i12w"
+      },
+      "summary_origin": "live_item"
+    }
+  ],
+  "source_errors": [],
+  "skipped_duplicates": [],
+  "editorial_dropped_items": [],
+  "import_warnings": [
+    "推荐理由缺失：Claude Desktop 推出 Quick write 语音听写 beta，可在其他应用中口述输入",
+    "推荐理由缺失：Perplexity CLI 以 60 分并列 Artificial Analysis 编码智能体指数榜首"
+  ],
+  "skipped_incomplete_items": [],
+  "upstream": {
+    "system": "AIHOT",
+    "report_url": "https://aihot.news/daily/2026-12-18",
+    "generated_at": "2026-12-18T00:00:00.540Z",
+    "window_start": "2026-12-17T00:00:00.000Z",
+    "window_end": "2026-12-18T00:00:00.000Z",
+    "lead": {
+      "title": "Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想",
+      "leadParagraph": "Anthropic 发布 Claude Conjectures 项目，其生命科学团队用 Claude 智能体从 DNA 等数据中挖出数万个候选发现，首批公开数百条猜想，并提供最高 1 亿美元资助和 Claude credits 供科学家独立验证。其中 RNA 引导的 DNA 切割酶家族 FRIDGE 在智能体提出后仅两周即获团队实验验证，所有猜想仍需实验确认。"
+    },
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/daily/2026-12-18"
+    }
+  }
+}
