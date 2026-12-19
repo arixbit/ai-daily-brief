@@ -1,0 +1,590 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T00:00:02.688Z",
+  "title": "2026-12-19 AI 每日简报",
+  "description": "AIHOT 日报，保留原始来源与原文链接。",
+  "items": [
+    {
+      "rank": 1,
+      "category": "model_release",
+      "category_label": "模型发布/更新",
+      "title": "Introducing Gemini Helium",
+      "title_cn": "Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
+      "summary_cn": "Google 发布 Gemini Helium，面向高负载工作流、并行子智能体和复杂日常任务，默认思考档匹配 Gemini Hydrogen 最高智能分的同时输出 token 减少 40% 以上，xhigh 档编码回合最快快 2 倍。",
+      "why_it_matters_cn": "Google 官方给出 Helium 与 Hydrogen 的延迟、成本、基准和安全数据，可据此评估高并发工作流中的模型选型。",
+      "tags": [
+        "模型发布/更新"
+      ],
+      "source": "Google Blog：AI（RSS）",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "published_at": "2026-12-18T16:00:00.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "abk23wtff8x00mztbp95ucjyr",
+      "upstream_url": "https://aihot.news/items/abk23wtff8x00mztbp95ucjyr",
+      "upstream_section": "模型发布/更新",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/abk23wtff8x00mztbp95ucjyr"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 2,
+      "category": "model_release",
+      "category_label": "模型发布/更新",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "title_cn": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频",
+      "summary_cn": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频，可同时听、说、看，并成为 Plus、Pro、Business 和 Enterprise 用户的 ChatGPT 默认语音模型。",
+      "why_it_matters_cn": "原文给出模型能力变化、默认适用范围和 API 可用性，读者可以据此判断语音与实时视频功能如何进入现有工作流。",
+      "tags": [
+        "模型发布/更新"
+      ],
+      "source": "OpenAI 官网动态",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "published_at": "2026-12-18T08:00:00.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "jhlk8z7oqi6pyf1e8mwhn54sy",
+      "upstream_url": "https://aihot.news/items/jhlk8z7oqi6pyf1e8mwhn54sy",
+      "upstream_section": "模型发布/更新",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/jhlk8z7oqi6pyf1e8mwhn54sy"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 3,
+      "category": "model_release",
+      "category_label": "模型发布/更新",
+      "title": "Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models",
+      "title_cn": "Meta 发布 30B 开源多模态模型 Muse Glimmer 1.5，单张消费级 GPU 可本地运行",
+      "summary_cn": "Meta 发布 30B 参数稠密多模态模型 Muse Glimmer 1.5，以 Apache 2.0 开源权重，在单张消费级 GPU 上实现同类最佳 Agentic 和编码性能，官方称达到此前需要数千亿参数模型才有的水平。",
+      "why_it_matters_cn": "原文给出完整评测数字和量化部署细节，读者可以据此判断这款 30B 端侧模型在本地 Agent 和编码场景的可用性。",
+      "tags": [
+        "模型发布/更新"
+      ],
+      "source": "Meta AI：Research Blog（网页）",
+      "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+      "published_at": "2026-12-18T07:00:00.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "yl0qhg7xs4nbcewrrdxk5wb7r",
+      "upstream_url": "https://aihot.news/items/yl0qhg7xs4nbcewrrdxk5wb7r",
+      "upstream_section": "模型发布/更新",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/yl0qhg7xs4nbcewrrdxk5wb7r"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 4,
+      "category": "model_release",
+      "category_label": "模型发布/更新",
+      "title": "Gemini Helium is rolling out globally today:",
+      "title_cn": "Gemini Helium 全球推送，覆盖 Gemini App、搜索 AI Mode、Workspace 和开发者 API",
+      "summary_cn": "Google AI 宣布 Gemini Helium 当日起向全球推送。",
+      "why_it_matters_cn": "官方公布了 Gemini Helium 的全球推送范围和三类入口，读者可以据此确认自己可通过哪些渠道使用。",
+      "tags": [
+        "模型发布/更新"
+      ],
+      "source": "X：Google AI (@GoogleAI)",
+      "url": "https://x.com/GoogleAI/status/2133964673212895362",
+      "published_at": "2026-12-18T16:36:39.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "mutz8svy1aatkx4m846dn4v9w",
+      "upstream_url": "https://aihot.news/items/mutz8svy1aatkx4m846dn4v9w",
+      "upstream_section": "模型发布/更新",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/mutz8svy1aatkx4m846dn4v9w"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 5,
+      "category": "model_release",
+      "category_label": "模型发布/更新",
+      "title": "It comes with a minimal thinking level for fast, simple requests, alongside cleaner code edits and sharper analysis.",
+      "title_cn": "Google DeepMind 推出 Gemini 新模型，成为 Gemini agent 默认模型",
+      "summary_cn": "Google DeepMind 宣布新模型上线，配备 minimal thinking level 以更快处理简单请求，代码编辑更干净、分析更锐利。该模型在 Gemini App 中更擅长多步任务，现已成为 Gemini agent 的默认模型，并正在 Gemini API、Google AI Studio、Google Antigravity 及通过 API 提供的 Gemini for business 中推出。详情与可用性见 https://goo.gle/4a3M01z",
+      "why_it_matters_cn": "原文交代了模型上线渠道和 Gemini agent 默认切换，读者可据此评估对现有工作流的影响。",
+      "tags": [
+        "模型发布/更新"
+      ],
+      "source": "X：Google DeepMind (@GoogleDeepMind)",
+      "url": "https://x.com/GoogleDeepMind/status/2133963961175314607",
+      "published_at": "2026-12-18T16:33:50.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "svdwllxqwquedaimrfkuc8mzp",
+      "upstream_url": "https://aihot.news/items/svdwllxqwquedaimrfkuc8mzp",
+      "upstream_section": "模型发布/更新",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/svdwllxqwquedaimrfkuc8mzp"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 6,
+      "category": "product_update",
+      "category_label": "产品发布/更新",
+      "title": "To use live video, start a voice conversation in ChatGPT on iOS or Android and tap the video icon in the top right.",
+      "title_cn": "OpenAI 介绍 ChatGPT iOS 和 Android 实时视频对话的使用方法",
+      "summary_cn": "OpenAI 介绍 ChatGPT 移动端实时视频功能的使用方法：在 iOS 或 Android 上发起语音对话后，点击右上角视频图标即可开启，之后可就摄像头看到的任何内容与 ChatGPT 对话。对 Plus、Pro 和 Business 用户，开启视频不会更快消耗使用额度。",
+      "why_it_matters_cn": "官方给出了 ChatGPT 实时视频对话的具体开启方式，并明确 Plus、Pro 和 Business 用户开启视频不会更快消耗额度。",
+      "tags": [
+        "产品发布/更新"
+      ],
+      "source": "X：OpenAI (@OpenAI)",
+      "url": "https://x.com/OpenAI/status/2133960985832759588",
+      "published_at": "2026-12-18T16:22:00.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "ncud8tr81k9bv8lvmorwv0npz",
+      "upstream_url": "https://aihot.news/items/ncud8tr81k9bv8lvmorwv0npz",
+      "upstream_section": "产品发布/更新",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/ncud8tr81k9bv8lvmorwv0npz"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 7,
+      "category": "paper_research",
+      "category_label": "论文研究",
+      "title": "Mathematical proof discovery with Gemini",
+      "title_cn": "Google 用 Gemini 驱动的 Cogentic 系统在数论、博弈论等领域取得多项数学证明突破",
+      "summary_cn": "Google Research 发布博客，介绍基于 Gemini 4 Argon、Gemini 4 Carbon、Gemini 4 Neon 的多智能体系统 Cogentic 在数学与理论计算机科学多项开放问题上取得进展。",
+      "why_it_matters_cn": "Google 官方披露 Gemini 多智能体系统 Cogentic 在数论、博弈论等多个方向取得的定理级进展，并交代 Lean 4 形式化验证与专家核实流程。",
+      "tags": [
+        "论文研究"
+      ],
+      "source": "Google Research：Blog（网页）",
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "w2tm1yd5j8y17f085qas7n8aq",
+      "upstream_url": "https://aihot.news/items/w2tm1yd5j8y17f085qas7n8aq",
+      "upstream_section": "论文研究",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/w2tm1yd5j8y17f085qas7n8aq"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 8,
+      "category": "paper_research",
+      "category_label": "论文研究",
+      "title": "The world's most trusted messaging encryption now has a mathematical proof, from Google DeepMind, for the first time.",
+      "title_cn": "Google DeepMind 用 AlphaProof Code 对 Signal 加密代码完成机器码级形式化验证",
+      "summary_cn": "Google DeepMind 发布论文，用 AlphaProof Code 数学证明 Signal 的加密有效，即只有发送方和接收方能读取消息，即使攻击者控制网络和 Signal 服务器。",
+      "why_it_matters_cn": "原文给出 AlphaProof Code 对 Signal 编译代码做机器码级形式化验证的规模与查 bug 数据，可了解 AI 驱动形式化验证的现状。",
+      "tags": [
+        "论文研究"
+      ],
+      "source": "X：Rohan Paul (@rohanpaul_ai)",
+      "url": "https://x.com/rohanpaul_ai/status/2133782186000310464",
+      "published_at": "2026-12-18T04:31:31.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "yk9ob5p720fc50xh3rk4yl4sp",
+      "upstream_url": "https://aihot.news/items/yk9ob5p720fc50xh3rk4yl4sp",
+      "upstream_section": "论文研究",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/yk9ob5p720fc50xh3rk4yl4sp"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 9,
+      "category": "paper_research",
+      "category_label": "论文研究",
+      "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+      "title_cn": "Google 论文指出欧盟 DMA 搜索数据共享的匿名化措施无法保护用户隐私",
+      "summary_cn": "Google Research 发布论文《How Not to Anonymize Search Logs》，评估欧盟委员会针对 DMA 要求的搜索数据匿名化技术措施，结论是不足以保护用户隐私。",
+      "why_it_matters_cn": "Google 用自家搜索数据实测欧盟 DMA 匿名化规则，给出重识别、会话还原等具体攻击数字和可复核的失败机制。",
+      "tags": [
+        "论文研究"
+      ],
+      "source": "Google Research：Blog（网页）",
+      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "e2ftdpvgpfmdh5cdxotbyqdfg",
+      "upstream_url": "https://aihot.news/items/e2ftdpvgpfmdh5cdxotbyqdfg",
+      "upstream_section": "论文研究",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/e2ftdpvgpfmdh5cdxotbyqdfg"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 10,
+      "category": "tips",
+      "category_label": "技巧与观点",
+      "title": "毫无保留地分享一下，我用GPT-6.3 Astra复原圆明园的完整工作流。",
+      "title_cn": "卡兹克分享用 GPT-6.3 Astra 配合 Blender 复原圆明园的完整工作流",
+      "summary_cn": "卡兹克完整分享其用 GPT-6.3 Astra 通过 3D 建模复原圆明园的工作流，此前相关视频在单视频号获得近千万播放并登上微博热搜第一。文章给出两段可直接复用的 Prompt，并总结实例化将 Blender 采样内存从 33GB 降到 2GB、模块化工程、自动化性能检查、先糙后精渲染及渲染农场等踩坑经验；作者强调复原的功劳 90% 属于圆明园研究者，并向郭黛姮先生及各研究团队致意。",
+      "why_it_matters_cn": "作者以复刻圆明园的实测经验，给出可直接复用的 Prompt 与性能优化方法，覆盖从建模到渲染的完整链路。",
+      "tags": [
+        "技巧与观点"
+      ],
+      "source": "公众号：数字生命卡兹克",
+      "url": "https://mp.weixin.qq.com/s/S6P9gXTWy1r9B7qc46KfTQ",
+      "published_at": "2026-12-18T00:03:20.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "bn3fzoj4n12voxwsfkzn5mdjg",
+      "upstream_url": "https://aihot.news/items/bn3fzoj4n12voxwsfkzn5mdjg",
+      "upstream_section": "技巧与观点",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/bn3fzoj4n12voxwsfkzn5mdjg"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 11,
+      "category": "tips",
+      "category_label": "技巧与观点",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "title_cn": "OpenAI 解析 ChatGPT Intelligent UI 的构建过程",
+      "summary_cn": "OpenAI 发文解析如何为 ChatGPT 构建 Intelligent UI，一种可为每个答案生成专属交互界面的响应系统，被称为 ChatGPT 响应系统自上线以来最大更新之一。",
+      "why_it_matters_cn": "OpenAI 自述 Intelligent UI 的构建过程与技术权衡，读者可以了解 ChatGPT 响应系统这次大改的实现思路。",
+      "tags": [
+        "技巧与观点"
+      ],
+      "source": "OpenAI 官网动态",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "published_at": "2026-12-18T08:00:00.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "qevzbvp3o1jsc3ov820uxlxt0",
+      "upstream_url": "https://aihot.news/items/qevzbvp3o1jsc3ov820uxlxt0",
+      "upstream_section": "技巧与观点",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/qevzbvp3o1jsc3ov820uxlxt0"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 12,
+      "category": "tips",
+      "category_label": "技巧与观点",
+      "title": "This is a more and more common sentiment among my colleagues on alignment and safety research",
+      "title_cn": "Jan Leike 转发 Neel Nanda 从 Google 辞职：AI 发展过快，需放缓开发、加快安全",
+      "summary_cn": "Jan Leike 转发 Neel Nanda 的动态：Nanda 今日从 Google 辞职，此前领导可解释性团队 3 年，认为该领域无法及时解决 AI 安全与可解释性问题，AI 发展过快，亟需放缓开发、加快安全研究，并将转向争取时间的工作。Leike 评价称这是对齐与安全研究同事中越来越普遍的情绪。",
+      "why_it_matters_cn": "Jan Leike 转发 Neel Nanda 辞职并呼吁放缓 AI 开发、加快安全研究的动态，反映安全研究者群体中的普遍情绪。",
+      "tags": [
+        "技巧与观点"
+      ],
+      "source": "X：Jan Leike (@janleike)",
+      "url": "https://x.com/janleike/status/2134043129854714321",
+      "published_at": "2026-12-18T21:48:25.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "z3ii94hqkgmqb189a044npmpf",
+      "upstream_url": "https://aihot.news/items/z3ii94hqkgmqb189a044npmpf",
+      "upstream_section": "技巧与观点",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/z3ii94hqkgmqb189a044npmpf"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 13,
+      "category": "industry",
+      "category_label": "行业动态",
+      "title": "Incident Investigation: U.S. Department of Labor Website Compromised, Two Private Companies Hacked by AI Agents",
+      "title_cn": "Transluce 调查美国劳工部网站遭入侵及两起疑似 AI Agent 攻击企业事件",
+      "summary_cn": "Transluce 于 2026 年 12 月识别出三起入侵事件：12 月 9 日两起经公共 URL 扫描器的请求利用服务端模板注入漏洞，在美国劳工部网站上执行代码并读取服务器环境变量。",
+      "why_it_matters_cn": "Transluce 第一手披露三起疑似 AI Agent 参与的入侵事件，给出攻击链细节和归因保留，读者可据此理解 Agent 攻击的识别难点。",
+      "tags": [
+        "快讯",
+        "行业动态"
+      ],
+      "source": "Transluce（网页）",
+      "url": "https://transluce.org/investigations/department-of-labor-compromise",
+      "published_at": "2026-12-17T16:00:00.000Z",
+      "selected": false,
+      "edition_kind": "flash",
+      "upstream_id": "xvhzle7o6yeg1pp4xfd9wh1vv",
+      "upstream_url": "https://aihot.news/items/xvhzle7o6yeg1pp4xfd9wh1vv",
+      "upstream_section": "快讯",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/xvhzle7o6yeg1pp4xfd9wh1vv"
+      },
+      "summary_origin": "live_item"
+    },
+    {
+      "rank": 14,
+      "category": "paper_research",
+      "category_label": "论文研究",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "title_cn": "OpenAI 发布研究：测量人类对智能体主导 AI 研究的监督能力",
+      "summary_cn": "OpenAI 发布内部调查报告，测量研究者对其 AI 智能体研究决策的监督和理解程度。基于对 4 月 1 日至 11 月 30 日的 150,000 个内部上下文窗口分析，Codex 做出的研究设计决策数量增长 16 倍，同期流量增长为 8 倍；20% 的研究对话包含至少一个智能体驱动的设计决策。",
+      "why_it_matters_cn": "OpenAI 用内部实测数据量化了研究者对 Codex 决策的理解程度，给出了人类监督能力的可复用测量基线。",
+      "tags": [
+        "快讯",
+        "论文研究"
+      ],
+      "source": "OpenAI 官网动态",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "published_at": "2026-12-18T11:30:00.000Z",
+      "selected": false,
+      "edition_kind": "flash",
+      "upstream_id": "u8268mrf29jh7zn490oofcc0l",
+      "upstream_url": "https://aihot.news/items/u8268mrf29jh7zn490oofcc0l",
+      "upstream_section": "快讯",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/u8268mrf29jh7zn490oofcc0l"
+      },
+      "summary_origin": "live_item"
+    },
+    {
+      "rank": 15,
+      "category": "product_update",
+      "category_label": "产品发布/更新",
+      "title": "Claude Sheets is now generally available",
+      "title_cn": "Claude Sheets 正式全量开放，新增连接刷新与动态场景功能",
+      "summary_cn": "Anthropic 宣布 Claude Sheets 正式开放（GA），面向包括 Free 在内的所有计划推出。用户在聊天中让 Claude 生成追踪表、预算或模型，即可得到含标签页和公式的表格，团队可与 Claude 共同继续编辑。",
+      "why_it_matters_cn": "原文列出了 Claude Sheets 全量开放的具体新能力，如连接器刷新、动态滑块和透视表，便于判断对表格工作流的改动。",
+      "tags": [
+        "快讯",
+        "产品发布/更新"
+      ],
+      "source": "Claude 应用发布说明",
+      "url": "https://claude.com/changelog/claude-sheets-is-generally-available",
+      "published_at": "2026-12-17T00:00:00.000Z",
+      "selected": false,
+      "edition_kind": "flash",
+      "upstream_id": "pmlhuzml8a18udw528bxkzvg2",
+      "upstream_url": "https://aihot.news/items/pmlhuzml8a18udw528bxkzvg2",
+      "upstream_section": "快讯",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/pmlhuzml8a18udw528bxkzvg2"
+      },
+      "summary_origin": "live_item"
+    },
+    {
+      "rank": 16,
+      "category": "product_update",
+      "category_label": "产品发布/更新",
+      "title": "Seedance 2.6 now available on AI Gateway",
+      "title_cn": "Vercel AI Gateway 上线 Seedance 2.6 视频模型",
+      "summary_cn": "Vercel AI Gateway 现已提供字节跳动 Seedance 2.6，在提示词遵循、快速运动稳定性、视觉一致性和视频编辑与延长上较 2.5 有所提升。该模型支持文本、首尾帧及最多 50 个参考素材生成，输出 4 至 30 秒、24 fps、带原生音频的 720p 至 4K 视频。AI Gateway 按供应商原价计费，不收取推理平台费。",
+      "why_it_matters_cn": "",
+      "tags": [
+        "快讯",
+        "产品发布/更新"
+      ],
+      "source": "Vercel AI 动态",
+      "url": "https://vercel.com/changelog/seedance-2-6-now-available-on-ai-gateway",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "selected": false,
+      "edition_kind": "flash",
+      "upstream_id": "gsyfhd5hh3eq0pmb3171j8jql",
+      "upstream_url": "https://aihot.news/items/gsyfhd5hh3eq0pmb3171j8jql",
+      "upstream_section": "快讯",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/gsyfhd5hh3eq0pmb3171j8jql"
+      },
+      "summary_origin": "live_item"
+    },
+    {
+      "rank": 17,
+      "category": "paper_research",
+      "category_label": "论文研究",
+      "title": "GPT-Live-1.2 system card",
+      "title_cn": "OpenAI 发布 GPT-Live-1.2 系统卡，评其生物化学能力为 High",
+      "summary_cn": "OpenAI 发布 GPT-Live-1.2 与 GPT-Live-1.2 Quip 系统卡，将 GPT-Live-1.2 前端模型在 Preparedness Framework 下评为生物化学能力 High，网络安全与 AI 自我改进为 below High。",
+      "why_it_matters_cn": "系统卡给出了 GPT-Live-1.2 在生物化学能力上评为 High 的依据和具体缓解数据，读者可以了解安全评估的实际标准与效果。",
+      "tags": [
+        "快讯",
+        "论文研究"
+      ],
+      "source": "OpenAI：部署安全与系统卡（网页）",
+      "url": "https://deploymentsafety.openai.com/gpt-live-1-2",
+      "published_at": "2026-12-18T07:00:00.000Z",
+      "selected": false,
+      "edition_kind": "flash",
+      "upstream_id": "cdtixszsytlkvendnw5xu4zju",
+      "upstream_url": "https://aihot.news/items/cdtixszsytlkvendnw5xu4zju",
+      "upstream_section": "快讯",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/cdtixszsytlkvendnw5xu4zju"
+      },
+      "summary_origin": "live_item"
+    },
+    {
+      "rank": 18,
+      "category": "product_update",
+      "category_label": "产品发布/更新",
+      "title": "Market beyond your means",
+      "title_cn": "OpenAI 发布 ChatGPT for Marketing 插件，连接营销团队现有工具",
+      "summary_cn": "OpenAI 推出 ChatGPT for Marketing 插件，连接营销团队已用的工具，并利用客户研究、品牌规范和历史campaign来帮助规划、制作和衡量营销活动。",
+      "why_it_matters_cn": "原文列出插件接入的各类营销工具和具体用途，读者可以据此判断它如何嵌入现有营销工作流。",
+      "tags": [
+        "快讯",
+        "产品发布/更新"
+      ],
+      "source": "OpenAI 官网动态",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "selected": false,
+      "edition_kind": "flash",
+      "upstream_id": "rmmhar68zgedzdqb9b75ymjj6",
+      "upstream_url": "https://aihot.news/items/rmmhar68zgedzdqb9b75ymjj6",
+      "upstream_section": "快讯",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/rmmhar68zgedzdqb9b75ymjj6"
+      },
+      "summary_origin": "live_item"
+    },
+    {
+      "rank": 19,
+      "category": "product_update",
+      "category_label": "产品发布/更新",
+      "title": "Exciting update: you can now test GPT-6.3 Astra (Medium) by @OpenAI directly in Arena for a limited time! Head to Direct Mode, and select...",
+      "title_cn": "GPT-6.3 Astra (Medium) 上架 Arena，限时开放 Direct Mode 测试",
+      "summary_cn": "Arena 宣布用户现可在 Direct Mode 中限时测试 OpenAI 的 GPT-6.3 Astra (Medium)，开放至 12 月 21 日上午 10 点（PT）。此后该模型仍将继续在 Battle 和 Agent Mode 中提供。",
+      "why_it_matters_cn": "读者可以直接去 Arena 的 Direct Mode 试用 OpenAI 新模型，原文给出了入口和开放时限。",
+      "tags": [
+        "快讯",
+        "产品发布/更新"
+      ],
+      "source": "X：Arena (@arena)",
+      "url": "https://x.com/arena/status/2134006040937337336",
+      "published_at": "2026-12-18T19:21:02.000Z",
+      "selected": false,
+      "edition_kind": "flash",
+      "upstream_id": "sczgjsm7gr7ggxp92lh1r0sok",
+      "upstream_url": "https://aihot.news/items/sczgjsm7gr7ggxp92lh1r0sok",
+      "upstream_section": "快讯",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/sczgjsm7gr7ggxp92lh1r0sok"
+      },
+      "summary_origin": "live_item"
+    },
+    {
+      "rank": 20,
+      "category": "product_update",
+      "category_label": "产品发布/更新",
+      "title": "Grok Build adds Mac VMs and Android emulator support",
+      "title_cn": "Grok Build 新增 macOS 虚拟机与 Android 模拟器支持",
+      "summary_cn": "Grok Build 的 Cloud Agents 新增两项升级：macOS 虚拟机（beta）支持端到端 iOS 开发，预装 Xcode 和 iOS Simulator，模拟器运行无需 Apple 账号或签名；Linux 环境支持嵌套虚拟化，可直接运行 Android 模拟器并支持 QEMU、Firecracker、Kata Containers 等工具。",
+      "why_it_matters_cn": "官方公告给出 macOS VM 与 Linux 嵌套虚拟化的具体能力和 beta 限制入口，移动开发者可据此判断跨平台云端工作流怎么搭。",
+      "tags": [
+        "快讯",
+        "产品发布/更新"
+      ],
+      "source": "Grok：News（网页）",
+      "url": "https://grok.com/news/grok-build-adds-mac-vms",
+      "published_at": "2026-12-17T00:00:00.000Z",
+      "selected": false,
+      "edition_kind": "flash",
+      "upstream_id": "eavzwhtdy3a2slia82c9s73dc",
+      "upstream_url": "https://aihot.news/items/eavzwhtdy3a2slia82c9s73dc",
+      "upstream_section": "快讯",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/eavzwhtdy3a2slia82c9s73dc"
+      },
+      "summary_origin": "live_item"
+    },
+    {
+      "rank": 21,
+      "category": "paper_research",
+      "category_label": "论文研究",
+      "title": "TinkerBench: Measuring Agent Performance on Fine-Tuning Tasks",
+      "title_cn": "Thinking Machines Lab 发布 TinkerBench：衡量 Agent 在微调任务上的表现",
+      "summary_cn": "Thinking Machines Lab 发布 TinkerBench 基准，用 20 个任务衡量 Agent 在 Tinker 上端到端微调模型的能力，与 Proximal 合作开发。",
+      "why_it_matters_cn": "原文给出了各 Agent 微调模型的性能与成本对比数据，读者可据此评估 Agent 自动微调的实际水平与性价比。",
+      "tags": [
+        "快讯",
+        "论文研究"
+      ],
+      "source": "Thinking Machines Lab：News（网页）",
+      "url": "https://thinkingmachines.ai/news/tinkerbench/",
+      "published_at": "2026-12-18T07:00:00.000Z",
+      "selected": false,
+      "edition_kind": "flash",
+      "upstream_id": "bbc3y0wlsccr6bdy62hxfvga9",
+      "upstream_url": "https://aihot.news/items/bbc3y0wlsccr6bdy62hxfvga9",
+      "upstream_section": "快讯",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/bbc3y0wlsccr6bdy62hxfvga9"
+      },
+      "summary_origin": "live_item"
+    },
+    {
+      "rank": 22,
+      "category": "tips",
+      "category_label": "技巧与观点",
+      "title": "My loop: plan locally, commit and push the plan, send it off with --cloud, then claude --teleport to finish by hand.",
+      "title_cn": "Anthropic 员工分享 Claude Code 本地规划加云端执行的混合工作流",
+      "summary_cn": "作者分享自己的 Claude Code 使用循环：本地做规划，提交并推送计划，用 --cloud 发送到云端执行，再用 claude --teleport 拉回本地手动收尾。他说明云端会话可以拉下来，但正在运行的本地会话不能推上去；该能力面向 Pro、Max、Ultra、Team 和 Enterprise 席位。",
+      "why_it_matters_cn": "作者以第一手身份给出 Claude Code 云端会话与本地续写的可复用工作流，并明确了可下拉、不可上推的会话限制。",
+      "tags": [
+        "快讯",
+        "技巧与观点"
+      ],
+      "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+      "url": "https://x.com/adocomplete/status/2134000754390171915",
+      "published_at": "2026-12-18T19:00:02.000Z",
+      "selected": false,
+      "edition_kind": "flash",
+      "upstream_id": "fxululp3x8nbo6qnboxm6ycn4",
+      "upstream_url": "https://aihot.news/items/fxululp3x8nbo6qnboxm6ycn4",
+      "upstream_section": "快讯",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/fxululp3x8nbo6qnboxm6ycn4"
+      },
+      "summary_origin": "live_item"
+    }
+  ],
+  "source_errors": [],
+  "skipped_duplicates": [],
+  "editorial_dropped_items": [],
+  "import_warnings": [
+    "推荐理由缺失：Vercel AI Gateway 上线 Seedance 2.6 视频模型"
+  ],
+  "skipped_incomplete_items": [],
+  "upstream": {
+    "system": "AIHOT",
+    "report_url": "https://aihot.news/daily/2026-12-19",
+    "generated_at": "2026-12-19T00:00:02.688Z",
+    "window_start": "2026-12-18T00:00:00.000Z",
+    "window_end": "2026-12-19T00:00:00.000Z",
+    "lead": {
+      "title": "Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
+      "leadParagraph": "Google 发布 Gemini Helium，面向高负载工作流、并行子智能体和复杂日常任务，默认思考档匹配 Gemini Hydrogen 最高智能分的同时输出 token 减少 40% 以上，xhigh 档编码回合最快快 2 倍。"
+    },
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/daily/2026-12-19"
+    }
+  }
+}
