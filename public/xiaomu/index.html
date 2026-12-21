@@ -228,24 +228,25 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
       })();
     </script>
     <script>
-      // Desktop downloads use the unified manifest on dl.arixbit.me with strict
-      // version, 12-asset whitelist, and origin checks; on timeout or error the
+      // Desktop downloads prefer dl.arixbit.me and fall back to the same path
+      // on xiaomu.arixbit.me when dl fails/times out/is invalid; if both fail,
       // buttons keep their default GitHub Releases latest fallback links.
       (function () {
         if (typeof fetch !== "function" || typeof URL !== "function") return;
-        var MANIFEST_URL = "https://dl.arixbit.me/desktop/stable/downloads.json";
-        var DL_ORIGIN = "https://dl.arixbit.me";
+        var PRIMARY_ORIGIN = "https://dl.arixbit.me";
+        var FALLBACK_ORIGIN = "https://xiaomu.arixbit.me";
+        var MANIFEST_PATH = "/desktop/stable/downloads.json";
         var GITHUB_RELEASE_TAG_BASE = "https://github.com/arixbit/xiaomu-desktop/releases/tag/v";
         var TIMEOUT_MS = 6000;
         var VERSION_RE = /^(?:0|[1-9][0-9]*)\.(?:0|[1-9][0-9]*)\.(?:0|[1-9][0-9]*)$/;
 
-        function isSafeUrl(urlStr, expectedUrl, expectedPath) {
+        function isSafeManifestUrl(urlStr, expectedUrl, expectedPath) {
           if (urlStr !== expectedUrl) return false;
           try {
             var u = new URL(urlStr);
             return (
               u.protocol === "https:" &&
-              u.origin === DL_ORIGIN &&
+              u.origin === PRIMARY_ORIGIN &&
               u.pathname === expectedPath &&
               u.search === "" &&
               u.hash === "" &&
@@ -274,92 +275,123 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
           ];
         }
 
-        var controller = typeof AbortController === "function" ? new AbortController() : null;
-        var timer = null;
-        function clearTimer() {
-          if (timer !== null) {
-            clearTimeout(timer);
-            timer = null;
-          }
-        }
-
-        var opts = { method: "GET", cache: "no-cache", credentials: "omit", mode: "cors" };
-        if (controller) {
-          opts.signal = controller.signal;
-          timer = setTimeout(function () {
-            controller.abort();
-          }, TIMEOUT_MS);
-        }
-
-        var req = fetch(MANIFEST_URL, opts).then(function (r) {
-          if (!r.ok) throw new Error("manifest http " + r.status);
-          return r.json();
-        });
-        if (!controller) {
-          req = Promise.race([
-            req,
-            new Promise(function (_, reject) {
-              timer = setTimeout(function () {
-                reject(new Error("manifest timeout"));
-              }, TIMEOUT_MS);
-            })
-          ]);
-        }
-
-        req.then(function (data) {
-          clearTimer();
-          if (!data || typeof data !== "object" || Array.isArray(data)) return;
+        function validateManifest(data, selectedOrigin) {
+          if (selectedOrigin !== PRIMARY_ORIGIN && selectedOrigin !== FALLBACK_ORIGIN) return null;
+          if (!data || typeof data !== "object" || Array.isArray(data)) return null;
           var ver = data.version;
-          if (typeof ver !== "string" || !VERSION_RE.test(ver)) return;
+          if (typeof ver !== "string" || !VERSION_RE.test(ver)) return null;
           var names = expectedAssetNames(ver);
-          if (!Array.isArray(data.assets) || data.assets.length !== names.length) return;
+          if (!Array.isArray(data.assets) || data.assets.length !== names.length) return null;
 
           var allowed = Object.create(null);
           for (var k = 0; k < names.length; k += 1) allowed[names[k]] = true;
 
-          var verified = Object.create(null);
+          var paths = Object.create(null);
           var verifiedCount = 0;
           var basePath = "/desktop/v" + ver + "/";
           for (var i = 0; i < data.assets.length; i += 1) {
             var a = data.assets[i];
-            if (!a || typeof a !== "object") return;
-            if (typeof a.name !== "string" || typeof a.url !== "string") return;
-            if (!allowed[a.name] || verified[a.name]) return;
+            if (!a || typeof a !== "object") return null;
+            if (typeof a.name !== "string" || typeof a.url !== "string") return null;
+            if (!allowed[a.name] || paths[a.name]) return null;
             var expectedPath = basePath + a.name;
-            var expectedUrl = DL_ORIGIN + expectedPath;
-            if (!isSafeUrl(a.url, expectedUrl, expectedPath)) return;
-            verified[a.name] = expectedUrl;
+            var expectedUrl = PRIMARY_ORIGIN + expectedPath;
+            if (!isSafeManifestUrl(a.url, expectedUrl, expectedPath)) return null;
+            paths[a.name] = expectedPath;
             verifiedCount += 1;
           }
-          if (verifiedCount !== names.length) return;
+          if (verifiedCount !== names.length) return null;
+          return { version: ver, origin: selectedOrigin, paths: paths };
+        }
 
-          var bindings = [
-            { name: "xiaomu-setup-" + ver + "-amd64.exe", btnId: "btnWin", fileId: "fileWin", suffix: "，双击安装" },
-            { name: "xiaomu-setup-" + ver + "-arm64.exe", btnId: "btnWinArm", fileId: "fileWinArm", suffix: "，双击安装" },
-            { name: "xiaomu-" + ver + "-arm64.dmg", btnId: "btnMacArm", fileId: "fileMacArm", suffix: "" },
-            { name: "xiaomu-" + ver + "-amd64.dmg", btnId: "btnMacIntel", fileId: "fileMacIntel", suffix: "" }
-          ];
-          for (var j = 0; j < bindings.length; j += 1) {
-            var b = bindings[j];
-            var btn = document.getElementById(b.btnId);
-            var fileEl = document.getElementById(b.fileId);
-            if (btn) {
-              btn.setAttribute("href", verified[b.name]);
-              btn.setAttribute("rel", "noopener noreferrer");
-            }
-            if (fileEl) {
-              fileEl.textContent = "安装包：" + b.name + b.suffix;
+        function fetchManifestFromOrigin(origin) {
+          var controller = typeof AbortController === "function" ? new AbortController() : null;
+          var timer = null;
+          function clearTimer() {
+            if (timer !== null) {
+              clearTimeout(timer);
+              timer = null;
             }
           }
 
-          var tagUrl = GITHUB_RELEASE_TAG_BASE + ver;
-          var fallbacks = document.querySelectorAll("[data-desktop-fallback]");
-          for (var f = 0; f < fallbacks.length; f += 1) {
-            fallbacks[f].setAttribute("href", tagUrl);
+          var opts = { method: "GET", cache: "no-cache", credentials: "omit", mode: "cors", redirect: "error" };
+          if (controller) {
+            opts.signal = controller.signal;
+            timer = setTimeout(function () {
+              controller.abort();
+            }, TIMEOUT_MS);
           }
-        }).catch(function () {
-          clearTimer();
-        });
+
+          var req = fetch(origin + MANIFEST_PATH, opts).then(function (r) {
+            if (r.status !== 200) throw new Error("manifest http " + r.status);
+            return r.json();
+          });
+          if (!controller) {
+            req = Promise.race([
+              req,
+              new Promise(function (_, reject) {
+                timer = setTimeout(function () {
+                  reject(new Error("manifest timeout"));
+                }, TIMEOUT_MS);
+              })
+            ]);
+          }
+
+          return req.then(
+            function (data) {
+              clearTimer();
+              var result = validateManifest(data, origin);
+              if (!result) throw new Error("manifest invalid");
+              return result;
+            },
+            function (err) {
+              clearTimer();
+              throw err;
+            }
+          );
+        }
+
+        fetchManifestFromOrigin(PRIMARY_ORIGIN)
+          .catch(function () {
+            return fetchManifestFromOrigin(FALLBACK_ORIGIN);
+          })
+          .then(function (manifest) {
+            var ver = manifest.version;
+            var bindings = [
+              { name: "xiaomu-setup-" + ver + "-amd64.exe", btnId: "btnWin", fileId: "fileWin", suffix: "，双击安装" },
+              { name: "xiaomu-setup-" + ver + "-arm64.exe", btnId: "btnWinArm", fileId: "fileWinArm", suffix: "，双击安装" },
+              { name: "xiaomu-" + ver + "-arm64.dmg", btnId: "btnMacArm", fileId: "fileMacArm", suffix: "" },
+              { name: "xiaomu-" + ver + "-amd64.dmg", btnId: "btnMacIntel", fileId: "fileMacIntel", suffix: "" }
+            ];
+            for (var j = 0; j < bindings.length; j += 1) {
+              var b = bindings[j];
+              var assetPath = manifest.paths[b.name];
+              var btn = document.getElementById(b.btnId);
+              var fileEl = document.getElementById(b.fileId);
+              if (btn) {
+                btn.setAttribute("href", manifest.origin + assetPath);
+                btn.setAttribute("rel", "noopener noreferrer");
+              }
+              if (fileEl) {
+                fileEl.textContent = "安装包：" + b.name + b.suffix;
+                if (manifest.origin === PRIMARY_ORIGIN) {
+                  fileEl.appendChild(document.createTextNode(" · "));
+                  var alt = document.createElement("a");
+                  alt.setAttribute("href", FALLBACK_ORIGIN + assetPath);
+                  alt.setAttribute("rel", "noopener noreferrer");
+                  alt.textContent = "官网备用下载";
+                  fileEl.appendChild(alt);
+                }
+              }
+            }
+
+            var tagUrl = GITHUB_RELEASE_TAG_BASE + ver;
+            var fallbacks = document.querySelectorAll("[data-desktop-fallback]");
+            for (var f = 0; f < fallbacks.length; f += 1) {
+              fallbacks[f].setAttribute("href", tagUrl);
+            }
+          })
+          .catch(function () {});
       })();
     </script>
     <script>
