@@ -263,24 +263,29 @@ class FetchTests(unittest.TestCase):
                 now=lambda: clock[0],
             )
 
-    def test_fetch_live_items_pages_until_found(self):
-        pages = [
-            {"items": [live_item("x1", "别的")],
-             "page": {"hasMore": True, "nextCursor": "c2"}},
-            {"items": [live_item("a1", "主报一")],
-             "page": {"hasMore": True, "nextCursor": "c3"}},
-        ]
+    def test_fetch_live_items_selected_page_then_title_search(self):
         calls = []
 
         def fake_fetch(url):
             calls.append(url)
-            return pages[len(calls) - 1]
+            if "mode=selected" in url:
+                return {"items": [live_item("a1", "主报一")],
+                        "page": {"hasMore": True, "nextCursor": "c2"}}
+            return {"items": [live_item("b1", "快讯一")],
+                    "page": {"hasMore": False, "nextCursor": None}}
 
-        found = ia.fetch_live_items({"a1"}, fetch=fake_fetch)
-        self.assertEqual(list(found), ["a1"])
-        self.assertEqual(len(calls), 2)
-        self.assertIn("cursor=c2", calls[1])
+        found = ia.fetch_live_items(
+            {"a1": "主报一", "b1": "快讯一"}, fetch=fake_fetch)
+        self.assertEqual(sorted(found), ["a1", "b1"])
+        self.assertEqual(len(calls), 2)  # no cursor paging
+        self.assertIn("q=", calls[1])
 
+    def test_fetch_live_items_enrichment_failure_is_not_fatal(self):
+        def fake_fetch(url):
+            raise ia.HttpStatusError(522, url)
+
+        found = ia.fetch_live_items({"a1": "主报一"}, fetch=fake_fetch)
+        self.assertEqual(found, {})
 
 class RunImportTests(unittest.TestCase):
     def test_run_import_writes_daily_and_merged_manifest(self):

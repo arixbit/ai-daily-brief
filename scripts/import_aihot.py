@@ -165,48 +165,48 @@ def fetch_report(
 
 
 def fetch_live_items(
-    wanted_ids: set[str],
+    wanted: dict[str, str],
     *,
-    max_pages: int = 10,
     fetch: Callable[[str], Any] = fetch_json,
 ) -> dict[str, dict[str, Any]]:
-    """Page /api/v1/items (7-day window) until every wanted id is found.
+    """Best-effort enrichment lookup: id -> live item, wanted maps id->title.
 
     Enrichment fields (originalTitle, reason, publishedAt, category) only
-    exist on live items, not in the daily report. Ids older than the 7-day
-    window simply will not be found; the caller records a warning per item.
-
-    Selected mode first: a daily issue's items are nearly all selected, so
-    one selected page usually covers the issue. The all-mode listing is
-    several heavy pages and AIHOT's origin intermittently 522s on it from
-    GitHub Actions runners (2026-12-23 dry-runs), so only fall back to it
-    for ids the selected listing missed.
+    exist on live items, not in the daily report. Every /items request is
+    heavy (~6s origin time) and AIHOT's edge intermittently 522s on it from
+    GitHub Actions runners (three dry-runs on 2026-12-23), so keep the
+    request count minimal and never let enrichment failure kill the issue:
+    one selected-mode page (a daily issue's items are nearly all selected),
+    then a title search per missing id. Anything still missing is returned
+    absent; the caller records a per-item warning and publishes degraded
+    fields rather than no issue at all.
     """
     found: dict[str, dict[str, Any]] = {}
-    if not wanted_ids:
+    if not wanted:
         return found
-    for mode in ("selected", "all"):
-        cursor: Optional[str] = None
-        for _ in range(max_pages):
-            if wanted_ids <= found.keys():
-                return found
-            params = {"mode": mode, "window": "7d", "limit": "100"}
-            if cursor:
-                params["cursor"] = cursor
-            url = f"{API_BASE}/items?{urllib.parse.urlencode(params)}"
-            payload = fetch(url)
-            items = payload.get("items") if isinstance(payload, dict) else None
-            if not isinstance(items, list):
-                raise AihotError(f"unexpected /items payload shape from {url}")
-            for item in items:
-                if isinstance(item, dict) and item.get("id") in wanted_ids:
-                    found[item["id"]] = item
-            page = payload.get("page") or {}
-            cursor = page.get("nextCursor")
-            if not page.get("hasMore") or not cursor:
-                break
-    return found
 
+    def collect(payload: Any) -> None:
+        items = payload.get("items") if isinstance(payload, dict) else None
+        if isinstance(items, list):
+            for item in items:
+                if isinstance(item, dict) and item.get("id") in wanted:
+                    found[item["id"]] = item
+
+    try:
+        params = {"mode": "selected", "window": "7d", "limit": "100"}
+        collect(fetch(f"{API_BASE}/items?{urllib.parse.urlencode(params)}"))
+    except AihotError:
+        pass  # fall through to per-title searches below
+
+    for item_id, title in wanted.items():
+        if item_id in found or not title:
+            continue
+        try:
+            params = {"mode": "all", "window": "7d", "limit": "5", "q": title}
+            collect(fetch(f"{API_BASE}/items?{urllib.parse.urlencode(params)}"))
+        except AihotError:
+            continue
+    return found
 
 def _clean(value: Any) -> str:
     return value.strip() if isinstance(value, str) else ""
@@ -424,11 +424,14 @@ def run_import(
         target_date, wait_seconds=wait_seconds, poll_seconds=poll_seconds, fetch=fetch
     )
     wanted = {
-        _clean(item.get("id"))
+        _clean(item.get("id")): _clean(item.get("title"))
         for section in report.get("sections") or []
         for item in section.get("items") or []
-    } | {_clean(item.get("id")) for item in report.get("flashes") or []}
-    wanted.discard("")
+    } | {
+        _clean(item.get("id")): _clean(item.get("title"))
+        for item in report.get("flashes") or []
+    }
+    wanted.pop("", None)
     live_by_id = fetch_live_items(wanted, fetch=fetch)
     payload = build_payload(report, live_by_id)
 
