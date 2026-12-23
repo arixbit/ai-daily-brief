@@ -1,0 +1,81 @@
+# Daily AI brief import from AIHOT.
+# Schedule: 00:03 UTC = 08:03 Asia/Singapore, just after AIHOT publishes
+# at 08:00 +08:00. The import script itself waits/retries for upstream.
+name: Daily AI brief
+
+on:
+  schedule:
+    - cron: "3 0 * * *"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Report date YYYY-MM-DD (empty = today Asia/Singapore)"
+        required: false
+        type: string
+      dry_run:
+        description: "Dry run: generate and diff, do not commit"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-brief
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run importer tests
+        run: python3 -m unittest tests.test_import_aihot
+
+      - name: Import AIHOT daily
+        id: import
+        env:
+          INPUT_DATE: ${{ inputs.date }}
+          INPUT_DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          set -euo pipefail
+          DATE="${INPUT_DATE:-$(TZ=Asia/Singapore date +%F)}"
+          echo "date=${DATE}" >> "$GITHUB_OUTPUT"
+          if [ "${INPUT_DRY_RUN}" = "true" ]; then
+            python3 scripts/import_aihot.py --date "${DATE}" --dry-run \
+              --output-dir "${RUNNER_TEMP}/ai-daily-dry-run"
+            echo "--- dry-run diff vs committed data ---"
+            diff -u "public/data/daily/${DATE}.json" \
+              "${RUNNER_TEMP}/ai-daily-dry-run/daily/${DATE}.json" || true
+            diff -u public/data/manifest.json \
+              "${RUNNER_TEMP}/ai-daily-dry-run/manifest.json" || true
+          else
+            python3 scripts/import_aihot.py --date "${DATE}"
+          fi
+
+      - name: Commit data changes
+        if: ${{ inputs.dry_run != true }}
+        env:
+          BRIEF_DATE: ${{ steps.import.outputs.date }}
+        run: |
+          set -euo pipefail
+          git add public/data/manifest.json "public/data/daily/${BRIEF_DATE}.json"
+          if git diff --cached --quiet; then
+            echo "No data changes for ${BRIEF_DATE}; nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update AI brief ${BRIEF_DATE}"
+          git push
