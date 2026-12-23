@@ -88,12 +88,12 @@ def fetch_json(
     url: str,
     *,
     timeout: float = 30.0,
-    max_attempts: int = 4,
+    max_attempts: int = 6,
     sleep: Callable[[float], None] = time.sleep,
     opener: Callable[..., Any] = urllib.request.urlopen,
 ) -> Any:
     """GET JSON with gzip, retrying 429/5xx and network errors with backoff."""
-    delay = 5.0
+    delay = 10.0
     last_error: Optional[BaseException] = None
     for attempt in range(1, max_attempts + 1):
         request = urllib.request.Request(
@@ -175,29 +175,36 @@ def fetch_live_items(
     Enrichment fields (originalTitle, reason, publishedAt, category) only
     exist on live items, not in the daily report. Ids older than the 7-day
     window simply will not be found; the caller records a warning per item.
+
+    Selected mode first: a daily issue's items are nearly all selected, so
+    one selected page usually covers the issue. The all-mode listing is
+    several heavy pages and AIHOT's origin intermittently 522s on it from
+    GitHub Actions runners (2026-12-23 dry-runs), so only fall back to it
+    for ids the selected listing missed.
     """
     found: dict[str, dict[str, Any]] = {}
     if not wanted_ids:
         return found
-    cursor: Optional[str] = None
-    for _ in range(max_pages):
-        params = {"mode": "all", "window": "7d", "limit": "100"}
-        if cursor:
-            params["cursor"] = cursor
-        url = f"{API_BASE}/items?{urllib.parse.urlencode(params)}"
-        payload = fetch(url)
-        items = payload.get("items") if isinstance(payload, dict) else None
-        if not isinstance(items, list):
-            raise AihotError(f"unexpected /items payload shape from {url}")
-        for item in items:
-            if isinstance(item, dict) and item.get("id") in wanted_ids:
-                found[item["id"]] = item
-        if wanted_ids <= found.keys():
-            break
-        page = payload.get("page") or {}
-        cursor = page.get("nextCursor")
-        if not page.get("hasMore") or not cursor:
-            break
+    for mode in ("selected", "all"):
+        cursor: Optional[str] = None
+        for _ in range(max_pages):
+            if wanted_ids <= found.keys():
+                return found
+            params = {"mode": mode, "window": "7d", "limit": "100"}
+            if cursor:
+                params["cursor"] = cursor
+            url = f"{API_BASE}/items?{urllib.parse.urlencode(params)}"
+            payload = fetch(url)
+            items = payload.get("items") if isinstance(payload, dict) else None
+            if not isinstance(items, list):
+                raise AihotError(f"unexpected /items payload shape from {url}")
+            for item in items:
+                if isinstance(item, dict) and item.get("id") in wanted_ids:
+                    found[item["id"]] = item
+            page = payload.get("page") or {}
+            cursor = page.get("nextCursor")
+            if not page.get("hasMore") or not cursor:
+                break
     return found
 
 
