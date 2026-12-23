@@ -6,7 +6,7 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DEFAULT_OUTPUT_DIR = path.join(ROOT, "xhs-drafts");
-const DEFAULT_PROFILE_DIR = path.join(os.homedir(), ".hermes", "xhs-chrome-profile");
+const DEFAULT_PROFILE_DIR = path.join(os.homedir(), ".local", "share", "ai-daily-brief", "xhs-chrome-profile");
 const PUBLISH_URL = "https://creator.xiaohongshu.com/publish/publish?source=official&from=menu&target=image";
 const NOTE_MANAGER_URL = "https://creator.xiaohongshu.com/new/note-manager";
 const XHS_FALLBACK_TITLE = "AI 日报";
@@ -20,7 +20,7 @@ function usage() {
     "Options:",
     "  --date YYYY-MM-DD       Daily brief date to publish.",
     "  --output-dir PATH       Draft output root. Defaults to xhs-drafts.",
-    "  --profile-dir PATH      Chrome profile dir. Defaults to ~/.hermes/xhs-chrome-profile.",
+    "  --profile-dir PATH      Chrome profile dir. Defaults to ~/.local/share/ai-daily-brief/xhs-chrome-profile.",
     "  --dry-run               Upload and fill the note, but do not click publish.",
     "  --headless              Run Chrome headless. Not recommended for first login.",
     "  --login-wait SECONDS    Wait for manual login before failing. Defaults to 0.",

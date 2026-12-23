@@ -6,7 +6,7 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DEFAULT_OUTPUT_DIR = path.join(ROOT, "x-drafts");
-const DEFAULT_TOKEN_PATH = path.join(os.homedir(), ".hermes", "x-api-token.json");
+const DEFAULT_TOKEN_PATH = path.join(os.homedir(), ".local", "share", "ai-daily-brief", "x-api-token.json");
 
 function usage() {
   return [
@@ -15,7 +15,7 @@ function usage() {
     "Options:",
     "  --date YYYY-MM-DD       Daily brief date to publish.",
     "  --output-dir PATH       Draft output root. Defaults to x-drafts.",
-    "  --token-path PATH       X API token path. Defaults to ~/.hermes/x-api-token.json.",
+    "  --token-path PATH       X API token path. Defaults to ~/.local/share/ai-daily-brief/x-api-token.json.",
     "  --dry-run               Validate credentials and files, but do not upload or post.",
     "  --help                  Show this help.",
   ].join("\n");

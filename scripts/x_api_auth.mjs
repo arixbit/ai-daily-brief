@@ -9,7 +9,7 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DEFAULT_REDIRECT_URI = "http://127.0.0.1:8787/callback";
-const DEFAULT_TOKEN_PATH = path.join(os.homedir(), ".hermes", "x-api-token.json");
+const DEFAULT_TOKEN_PATH = path.join(os.homedir(), ".local", "share", "ai-daily-brief", "x-api-token.json");
 const SCOPES = ["tweet.read", "tweet.write", "users.read", "media.write", "offline.access"];
 
 function usage() {
@@ -18,7 +18,7 @@ function usage() {
     "",
     "Options:",
     "  --redirect-uri URL      OAuth callback URL. Defaults to http://127.0.0.1:8787/callback.",
-    "  --token-path PATH       Token output path. Defaults to ~/.hermes/x-api-token.json.",
+    "  --token-path PATH       Token output path. Defaults to ~/.local/share/ai-daily-brief/x-api-token.json.",
     "  --no-open               Print the auth URL without opening a browser.",
     "  --help                  Show this help.",
   ].join("\n");

@@ -7,7 +7,7 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DEFAULT_OUTPUT_DIR = path.join(ROOT, "x-drafts");
-const DEFAULT_PROFILE_DIR = path.join(os.homedir(), ".hermes", "x-chrome-profile");
+const DEFAULT_PROFILE_DIR = path.join(os.homedir(), ".local", "share", "ai-daily-brief", "x-chrome-profile");
 const COMPOSE_URL = "https://x.com/compose/post";
 const HOME_URL = "https://x.com/home";
 const DEFAULT_CDP_PORT = "9222";
@@ -19,7 +19,7 @@ function usage() {
     "Options:",
     "  --date YYYY-MM-DD       Daily brief date to publish.",
     "  --output-dir PATH       Draft output root. Defaults to x-drafts.",
-    "  --profile-dir PATH      Chrome profile dir. Defaults to ~/.hermes/x-chrome-profile.",
+    "  --profile-dir PATH      Chrome profile dir. Defaults to ~/.local/share/ai-daily-brief/x-chrome-profile.",
     "  --dry-run               Upload and fill the post, but do not click Post.",
     "  --headless              Run Chrome headless.",
     "  --login-wait SECONDS    Wait for manual login before failing. Defaults to 0.",

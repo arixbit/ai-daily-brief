@@ -79,4 +79,4 @@ and before that `scripts/generate_daily.py` fetched the RSS sources in
 model at `http://127.0.0.1:12345/v1` (`scripts/run_daily.sh` committed and
 pushed the result). That code is kept for reference only; do not schedule
 it. The Xiaohongshu/X publishing scripts are also local-only and depend on
-login state under `~/.hermes/`.
+login state under `~/.local/share/ai-daily-brief/`.

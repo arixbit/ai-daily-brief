@@ -40,7 +40,7 @@ are the old pipeline (RSS sources + a local OpenAI-compatible model at
 kept for reference and is **not** part of the daily flow anymore.
 
 Xiaohongshu/X publishing below is separate from the daily import and still
-depends on local login state under `~/.hermes/`; it is not run by the
+depends on local login state under `~/.local/share/ai-daily-brief/`; it is not run by the
 scheduled workflow.
 
 Xiaohongshu assets and publishing:
@@ -53,7 +53,7 @@ scripts/run_xhs_publish.sh --date 2026-05-26 --login-wait 300
 
 The XHS flow renders 15 Kami-style PNG cards, fills title/body/settings, and
 publishes directly. It uses a dedicated Chrome profile at
-`~/.hermes/xhs-chrome-profile`; run once with `--login-wait 300` to log in.
+`~/.local/share/ai-daily-brief/xhs-chrome-profile`; run once with `--login-wait 300` to log in.
 
 X assets and publishing:
 
@@ -67,7 +67,7 @@ scripts/run_x_publish.sh --date 2026-05-26
 The X flow renders 4 Kami-style PNG cards for the first 12 news items and
 publishes one post with 4 images through the X API. Configure `X_CLIENT_ID`
 in `.env`, run `node scripts/x_api_auth.mjs` once, and the refresh token is
-stored at `~/.hermes/x-api-token.json`.
+stored at `~/.local/share/ai-daily-brief/x-api-token.json`.
 
 If the API is unavailable, the old browser fallback can still be used with:
 
