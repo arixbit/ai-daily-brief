@@ -57,7 +57,10 @@ LIVE_CATEGORY = {
     "opinion": ("技巧与观点", "tips"),
 }
 
-RETRYABLE_STATUS = {429, 500, 502, 503, 504}
+def _is_retryable_status(status: int) -> bool:
+    # 429 plus every 5xx, including Cloudflare origin errors (520-524)
+    # that AIHOT's edge returns when its origin times out.
+    return status == 429 or 500 <= status < 600
 
 
 class AihotError(RuntimeError):
@@ -112,7 +115,7 @@ def fetch_json(
                 exc.headers.get("Retry-After") if exc.headers else None
             )
             last_error = HttpStatusError(exc.code, url, retry_after)
-            if exc.code not in RETRYABLE_STATUS or attempt == max_attempts:
+            if not _is_retryable_status(exc.code) or attempt == max_attempts:
                 raise last_error from exc
             wait = min(retry_after if retry_after is not None else delay, 300.0)
         except (urllib.error.URLError, TimeoutError, ConnectionError) as exc:

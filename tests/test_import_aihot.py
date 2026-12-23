@@ -5,6 +5,7 @@ import json
 import sys
 import tempfile
 import unittest
+import urllib.error
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -316,6 +317,51 @@ class RunImportTests(unittest.TestCase):
             self.assertEqual(daily["items"][0]["upstream_id"], "a1")
             self.assertEqual([d["date"] for d in manifest["days"]],
                              ["2026-12-23", "2026-12-22"])
+
+
+class FetchJsonRetryTest(unittest.TestCase):
+    def test_cloudflare_522_is_retried(self):
+        # Regression: Actions dry-run 2026-12-23 got HTTP 522 from AIHOT's
+        # edge on /items and the importer gave up without retrying.
+        calls = []
+
+        class FakeResponse:
+            headers = {}
+
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *exc):
+                return False
+
+            def read(self):
+                return b'{"ok": true}'
+
+        def opener(request, timeout=None):
+            calls.append(request.full_url)
+            if len(calls) < 3:
+                raise urllib.error.HTTPError(
+                    request.full_url, 522, "origin timeout", {}, None)
+            return FakeResponse()
+
+        result = ia.fetch_json(
+            "https://aihot.news/api/v1/items",
+            opener=opener, sleep=lambda _: None)
+        self.assertEqual(result, {"ok": True})
+        self.assertEqual(len(calls), 3)
+
+    def test_404_is_not_retried(self):
+        calls = []
+
+        def opener(request, timeout=None):
+            calls.append(request.full_url)
+            raise urllib.error.HTTPError(
+                request.full_url, 404, "not found", {}, None)
+
+        with self.assertRaises(ia.HttpStatusError):
+            ia.fetch_json("https://aihot.news/api/v1/items",
+                          opener=opener, sleep=lambda _: None)
+        self.assertEqual(len(calls), 1)
 
 
 if __name__ == "__main__":
