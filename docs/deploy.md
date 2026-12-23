@@ -1,38 +1,35 @@
 # Deploy ai-daily-brief
 
-This project is designed for a local Hermes/Mac workflow:
+Current pipeline (no local machine involved):
 
-1. Hermes or a local scheduler runs `scripts/run_daily.sh`.
-2. The script fetches news, calls the local OpenAI-compatible model, and writes JSON under `public/data`.
-3. The script commits and pushes the changed data.
+1. AIHOT publishes the daily report at 08:00 Asia/Shanghai
+   (https://aihot.news/daily, open API at `/api/v1/dailies/{date}`).
+2. GitHub Actions runs `scripts/import_aihot.py` at 08:03 Asia/Singapore
+   (00:03 UTC). The script waits/retries if upstream is late, validates the
+   report date, enriches items from `/api/v1/items`, and writes
+   `public/data/daily/YYYY-MM-DD.json` plus an updated
+   `public/data/manifest.json`.
+3. The workflow commits only those data files
+   (`Update AI brief YYYY-MM-DD`) and pushes to `main`; no change, no commit.
 4. Cloudflare Pages deploys the static site from GitHub.
-5. `ai.arixbit.me` points to the Cloudflare Pages project.
+5. `ai.arixbit.me` points to the Cloudflare Pages project. The Xiaomu
+   download page under `/xiaomu/` is part of the same `public/` deploy.
 
-## Local setup
+## One-time setup
 
-```bash
-cd /Users/arix/.hermes/ai-daily-brief
-cp .env.example .env
-python3 scripts/generate_daily.py --skip-llm
-```
+The workflow file must exist at `.github/workflows/daily-brief.yml` in the
+repo. It schedules `3 0 * * *` (UTC), also supports manual
+`workflow_dispatch` runs with optional `date` and `dry_run` inputs, needs
+`permissions: contents: write`, and uses a concurrency group so runs never
+overlap. Dry-run mode generates into a temp directory and diffs against the
+committed data without committing — use it to verify a change before the
+first scheduled run.
 
-Remove `--skip-llm` after confirming your local model is available at:
-
-```text
-http://127.0.0.1:12345/v1
-```
-
-## GitHub repository
-
-Create a GitHub repository named `ai-daily-brief`, then set the remote:
+Local check (pure standard-library Python 3, no key, no `.env`):
 
 ```bash
-git init
-git branch -M main
-git remote add origin git@github.com-arix:arixbit/ai-daily-brief.git
-git add .
-git commit -m "Initial AI daily brief site"
-git push -u origin main
+python3 scripts/import_aihot.py --dry-run
+python3 -m unittest discover -s tests
 ```
 
 ## Cloudflare Pages
@@ -57,15 +54,29 @@ configure DNS manually, create a `CNAME` record:
 ai -> <your-cloudflare-pages-project>.pages.dev
 ```
 
-## Daily schedule
+## Failure behaviour
 
-The simplest reliable local schedule on macOS is a LaunchAgent or Hermes cron
-entry that runs:
+- Upstream late or briefly unavailable: the importer polls for the target
+  date for up to 10 minutes and backs off on 429/5xx, honouring
+  `Retry-After`. Request volume is a handful per run, far below AIHOT's
+  per-IP limits.
+- Single items missing a summary or publish time are skipped and recorded
+  in `skipped_incomplete_items` / `import_warnings`; the rest of the issue
+  still publishes. A missing recommendation reason only adds a warning.
+- Re-running the same date is idempotent: identical output, no commit.
+- Backfilling a date older than the 7-day `/api/v1/items` window keeps the
+  report items but cannot enrich them; each such item gets a
+  `富化信息缺失` warning and empty enrichment fields.
+- If the workflow itself fails, GitHub emails the repo owner and the run
+  log shows which step failed; re-run it manually with `workflow_dispatch`
+  (optionally with an explicit `date`) once upstream recovers.
 
-```bash
-/Users/arix/.hermes/ai-daily-brief/scripts/run_daily.sh
-```
+## Legacy local pipeline
 
-Keep the Mac awake and ensure the local model server is running before the job
-time. If the model is down, the generator still writes a fallback brief, but the
-summary quality will be lower.
+Before the Actions import, a Hermes task on a local Mac ran the daily job,
+and before that `scripts/generate_daily.py` fetched the RSS sources in
+`config/sources.json` and summarised them with a local OpenAI-compatible
+model at `http://127.0.0.1:12345/v1` (`scripts/run_daily.sh` committed and
+pushed the result). That code is kept for reference only; do not schedule
+it. The Xiaohongshu/X publishing scripts are also local-only and depend on
+login state under `~/.hermes/`.
