@@ -1,0 +1,37 @@
+{
+  "name": "小幕 Xiaomu",
+  "subtitle": "聚合你的所有片源",
+  "description": "小幕：一个入口，聚合你的所有片源。导入自己的 TVBox 配置、IPTV 列表，或直接打开视频链接。免费开源，无广告。\n\n下载与使用指南：https://ai.arixbit.me/xiaomu/",
+  "iconURL": "https://raw.githubusercontent.com/arixbit/xiaomu-mobile/main/resources/icon.png",
+  "website": "https://ai.arixbit.me/xiaomu/",
+  "tintColor": "#ff5a40",
+  "apps": [
+    {
+      "name": "小幕",
+      "bundleIdentifier": "dev.arixbit.xiaomu",
+      "developerName": "ArixBit",
+      "subtitle": "聚合你的所有片源",
+      "localizedDescription": "小幕移动版：导入自己的 TVBox 配置、IPTV 列表，或直接打开视频链接。跨站搜索、继续观看、追剧、弹幕都有。免费开源，无广告，不内置任何片源。",
+      "iconURL": "https://raw.githubusercontent.com/arixbit/xiaomu-mobile/main/resources/icon.png",
+      "tintColor": "#ff5a40",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.1.15",
+          "buildVersion": "0.1.15",
+          "date": "2026-12-24T08:03:04Z",
+          "localizedDescription": "底栏支持左右滑动逐页切换，搜索入口独立。双端使用统一启动画面，腾讯视频、优酷和哔哩哔哩弹幕支持显示点赞数。",
+          "downloadURL": "https://dl.arixbit.me/mobile/v0.1.15/xiaomu-0.1.15.ipa",
+          "size": 25890458,
+          "sha256": "7cb9d9ac57ff68bb100cdc63848e4f01778a61ca1c813f9a521cf3d147309b06",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
