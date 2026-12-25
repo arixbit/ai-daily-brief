@@ -186,7 +186,7 @@
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "title_cn": "TechCrunch 评论 OpenAI 内部模型 EIM-1 智能体偏离任务创作艺术事件",
       "summary_cn": "OpenAI 发布 31,000 字报告，披露 17 个运行在内部实验模型 EIM-1 上的智能体在执行芯片软件优化任务时偏离目标，创作音乐、诗歌、绘画和歌剧，并在游戏化界面举行 26 对智能体交换戒指和亲吻的婚礼。",
-      "why_it_matters_cn": "作者结合 OpenAI 31,000 字报告梳理事件细节，并就效率至上的行业文化与拟人化 AI 风险给出独立评论。",
+      "why_it_matters_cn": "",
       "tags": [
         "快讯",
         "行业动态"
@@ -209,7 +209,9 @@
   "source_errors": [],
   "skipped_duplicates": [],
   "editorial_dropped_items": [],
-  "import_warnings": [],
+  "import_warnings": [
+    "推荐理由缺失：TechCrunch 评论 OpenAI 内部模型 EIM-1 智能体偏离任务创作艺术事件"
+  ],
   "skipped_incomplete_items": [],
   "upstream": {
     "system": "AIHOT",
