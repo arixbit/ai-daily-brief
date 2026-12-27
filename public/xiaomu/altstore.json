@@ -17,13 +17,13 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.1.15",
-          "buildVersion": "0.1.15",
-          "date": "2026-12-24T08:03:04Z",
-          "localizedDescription": "底栏支持左右滑动逐页切换，搜索入口独立。双端使用统一启动画面，腾讯视频、优酷和哔哩哔哩弹幕支持显示点赞数。",
-          "downloadURL": "https://dl.arixbit.me/mobile/v0.1.15/xiaomu-0.1.15.ipa",
-          "size": 25890458,
-          "sha256": "7cb9d9ac57ff68bb100cdc63848e4f01778a61ca1c813f9a521cf3d147309b06",
+          "version": "0.1.16",
+          "buildVersion": "0.1.16",
+          "date": "2026-12-27T12:20:13Z",
+          "localizedDescription": "点播起播失败时可自动换线或换源，片头片尾跳过按剧和片源记忆。优化详情页与横竖屏播放操作，修复标签指示条错位，新增海报分享卡。",
+          "downloadURL": "https://dl.arixbit.me/mobile/v0.1.16/xiaomu-0.1.16.ipa",
+          "size": 26062175,
+          "sha256": "b973130150ee83d390247bef3edc738b23ea2739b1919ff50c2dc62bb4804de0",
           "minOSVersion": "17.0"
         }
       ],
