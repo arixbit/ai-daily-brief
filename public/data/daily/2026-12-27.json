@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T00:00:00.301Z",
+  "title": "2026-12-27 AI 每日简报",
+  "description": "AIHOT 日报，保留原始来源与原文链接。",
+  "items": [
+    {
+      "rank": 1,
+      "category": "model_release",
+      "category_label": "模型发布/更新",
+      "title": "Ling-3.3-flash 正式开源，以更高智效比完成复杂智能体任务",
+      "title_cn": "蚂蚁百灵开源 Ling-3.3-flash：1M Token 上下文，智能指数从 30 提升至 41",
+      "summary_cn": "蚂蚁百灵正式发布并开源多模态模型 Ling-3.3-flash，支持原生 1M Token 上下文，总参数约 560B、激活参数约 25B。",
+      "why_it_matters_cn": "蚂蚁百灵官方发布开源模型，给出多份基准分数和架构改动细节，读者可据此评估其在智能体任务上的成本与效果。",
+      "tags": [
+        "模型发布/更新"
+      ],
+      "source": "蚂蚁百灵：Developer Blog（网页）",
+      "url": "https://developer.ant-ling.com/zh-CN/blogs/ling-3.3-flash",
+      "published_at": "2026-12-25T16:00:00.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "qcsp74eyqq8qx2fomz2ixaruq",
+      "upstream_url": "https://aihot.news/items/qcsp74eyqq8qx2fomz2ixaruq",
+      "upstream_section": "模型发布/更新",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/qcsp74eyqq8qx2fomz2ixaruq"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 2,
+      "category": "tips",
+      "category_label": "技巧与观点",
+      "title": "How to hand Claude Code bigger work",
+      "title_cn": "Addy Osmani 分享让 Claude Code 承接更大任务的 12 条技巧",
+      "summary_cn": "Addy Osmani 撰写长文，给出 12 条把更大任务交给 Claude Code 的技巧，并附可直接复制的提示词片段，面向桌面端和云端使用场景。核心建议包括教会 Claude 启动和测试应用并写成 skill、把\"修一个 bug\"升级为完整目标、让 Claude 在动手前先向你提问、用第二个独立子智能体反驳结论、以及完成前先让 Claude 说明哪些改动最难回滚。",
+      "why_it_matters_cn": "作者基于自己使用 Claude Code 的经验整理了 12 条可复用的提示词和技巧，覆盖自我验证、任务授权、双智能体互查等，可直接搬到自己的工作流。",
+      "tags": [
+        "技巧与观点"
+      ],
+      "source": "X：Addy Osmani (@addyosmani)",
+      "url": "https://x.com/addyosmani/status/2136723307953262903",
+      "published_at": "2026-12-26T07:18:29.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "nczv80kvj37s3kd3smmzp4cq9",
+      "upstream_url": "https://aihot.news/items/nczv80kvj37s3kd3smmzp4cq9",
+      "upstream_section": "技巧与观点",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/nczv80kvj37s3kd3smmzp4cq9"
+      },
+      "summary_origin": "report"
+    }
+  ],
+  "source_errors": [],
+  "skipped_duplicates": [],
+  "editorial_dropped_items": [],
+  "import_warnings": [],
+  "skipped_incomplete_items": [],
+  "upstream": {
+    "system": "AIHOT",
+    "report_url": "https://aihot.news/daily/2026-12-27",
+    "generated_at": "2026-12-27T00:00:00.301Z",
+    "window_start": "2026-12-26T00:00:00.000Z",
+    "window_end": "2026-12-27T00:00:00.000Z",
+    "lead": {
+      "title": "蚂蚁百灵开源 Ling-3.3-flash：1M Token 上下文，智能指数从 30 提升至 41",
+      "leadParagraph": "蚂蚁百灵正式发布并开源多模态模型 Ling-3.3-flash，支持原生 1M Token 上下文，总参数约 560B、激活参数约 25B。"
+    },
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/daily/2026-12-27"
+    }
+  }
+}
