@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T00:00:00.373Z",
+  "title": "2026-12-28 AI 每日简报",
+  "description": "AIHOT 日报，保留原始来源与原文链接。",
+  "items": [
+    {
+      "rank": 1,
+      "category": "industry",
+      "category_label": "行业动态",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "title_cn": "Google DeepMind 为 Gemini 上线密码分析防护",
+      "summary_cn": "Google DeepMind 更新生成式 AI 禁止使用政策，明确禁止用模型削弱广泛使用的密码学安全性，并已在最新 Gemini 模型（Carbon 与 Neon）上开始上线防护措施。防护旨在阻止 Gemini 破解常用密码方案或削弱密码学难度假设，但网络安全防御者仍可用其迁移至后量子密码、加固软件，学术研究与数学证明辅助也不受影响。",
+      "why_it_matters_cn": "",
+      "tags": [
+        "行业动态"
+      ],
+      "source": "Google DeepMind：Blog（RSS）",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "published_at": "2026-12-27T14:50:31.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "ik7fiy5fvsmmbswgnp4yo40tn",
+      "upstream_url": "https://aihot.news/items/ik7fiy5fvsmmbswgnp4yo40tn",
+      "upstream_section": "行业动态",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/ik7fiy5fvsmmbswgnp4yo40tn"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 2,
+      "category": "paper_research",
+      "category_label": "论文研究",
+      "title": "再攻数论核心难题：OpenAI 宣称证明强 BSD 猜想，距发布弱形式证明仅隔 6 天",
+      "title_cn": "OpenAI 在 GitHub 推送预印本宣称证明强 BSD 猜想，距弱形式证明仅 6 天",
+      "summary_cn": "OpenAI 于 12 月 25 日在官方 GitHub 数学仓库上传多篇预印本，宣称证明了强 BSD 猜想以及数域上阿贝尔簇版本的 BSD 猜想，附 Lean 形式化证明文件。",
+      "why_it_matters_cn": "转载梳理了 OpenAI 强 BSD 猜想证明的论文构成与验证现状，可对照弱形式进展和同行评审差距判断其可信度。",
+      "tags": [
+        "论文研究"
+      ],
+      "source": "IT之家·人工智能",
+      "url": "https://www.ithome.com/1/048/260.htm",
+      "published_at": "2026-12-27T14:42:08.430Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "lmcb6x48m8lrai4qgt41srvh8",
+      "upstream_url": "https://aihot.news/items/lmcb6x48m8lrai4qgt41srvh8",
+      "upstream_section": "论文研究",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/lmcb6x48m8lrai4qgt41srvh8"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 3,
+      "category": "paper_research",
+      "category_label": "论文研究",
+      "title": "proof of the full Birch and Swinnerton-Dyer conjecture, including some related theory development:",
+      "title_cn": "Greg Brockman 转引 OpenAI math 仓库更新：给出完整 Birch and Swinnerton-Dyer 猜想的证明",
+      "summary_cn": "Greg Brockman 转引 @danintheory 的消息，称 math 仓库于 2026 年 12 月 25 日做了更新，内容包括完整 Birch and Swinnerton-Dyer 猜想的证明以及一些相关理论发展。详情见 GitHub 仓库 openai/math 的 history.md。",
+      "why_it_matters_cn": "原文给出 OpenAI math 仓库的更新链接，读者可前往 history.md 查看这一猜想证明及相关理论进展的细节。",
+      "tags": [
+        "论文研究"
+      ],
+      "source": "X：Greg Brockman (@gdb)",
+      "url": "https://x.com/gdb/status/2137109245749575957",
+      "published_at": "2026-12-27T08:52:04.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "f8vjtnt0nj67d65oi8j1wfk7q",
+      "upstream_url": "https://aihot.news/items/f8vjtnt0nj67d65oi8j1wfk7q",
+      "upstream_section": "论文研究",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/f8vjtnt0nj67d65oi8j1wfk7q"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 4,
+      "category": "tips",
+      "category_label": "技巧与观点",
+      "title": "When you notice yourself catching an agent error, ask it to shift left.",
+      "title_cn": "Addy Osmani 分享让智能体 shift left 修正出错流程的方法与提示词",
+      "summary_cn": "Addy Osmani 提出，发现智能体出错时让它 shift left，把检查尽量前移到错误最早可被捕获的环节。例如智能体漏写权限检查时，让它写一个对缺少权限检查的 endpoint 必然失败的测试并接入 CI，下次智能体会在 review 前自行修复；类型或 lint 规则比测试更早暴露问题，复杂并发可用 TLA+ 在写代码前检查设计。",
+      "why_it_matters_cn": "作者给出了 shift left 的完整方法、检查手段排序和可复用提示词，读者可直接用于纠正智能体重复出错的工作流。",
+      "tags": [
+        "技巧与观点"
+      ],
+      "source": "X：Addy Osmani (@addyosmani)",
+      "url": "https://x.com/addyosmani/status/2137071457217786299",
+      "published_at": "2026-12-27T06:21:54.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "jpn8ed6cf833qc6c9c329g4a9",
+      "upstream_url": "https://aihot.news/items/jpn8ed6cf833qc6c9c329g4a9",
+      "upstream_section": "技巧与观点",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/jpn8ed6cf833qc6c9c329g4a9"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 5,
+      "category": "tips",
+      "category_label": "技巧与观点",
+      "title": "A fun prompt to try on large brownfield codebases",
+      "title_cn": "Boris Cherny 分享在大型旧代码库试用 Claude Code 的提示词：从历史 bug 反推 CI 检查",
+      "summary_cn": "Boris Cherny 分享一条适合大型存量代码库的提示词：让 Claude 查看每一个历史 bug 和回归，实现能防止它们的 CI 检查，优先使用类型和 lint 规则等简单检查，并迭代优化直到找到可防止约 90% 历史故障的护栏。作者称 Claude 难以达到 90%，但在 Claude Code 代码库上工作一夜后轻松达到了约 30-40%。",
+      "why_it_matters_cn": "提供一条针对大型旧代码库的提示词思路，作者还给出在 Claude Code 代码库上约 30-40% 的实测效果，方法可直接复用。",
+      "tags": [
+        "技巧与观点"
+      ],
+      "source": "X：Boris Cherny (@bcherny)",
+      "url": "https://x.com/bcherny/status/2136982002243101156",
+      "published_at": "2026-12-27T00:26:27.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "w9m0euhjf1378mz2wduqduhak",
+      "upstream_url": "https://aihot.news/items/w9m0euhjf1378mz2wduqduhak",
+      "upstream_section": "技巧与观点",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/w9m0euhjf1378mz2wduqduhak"
+      },
+      "summary_origin": "report"
+    }
+  ],
+  "source_errors": [],
+  "skipped_duplicates": [],
+  "editorial_dropped_items": [],
+  "import_warnings": [
+    "推荐理由缺失：Google DeepMind 为 Gemini 上线密码分析防护"
+  ],
+  "skipped_incomplete_items": [],
+  "upstream": {
+    "system": "AIHOT",
+    "report_url": "https://aihot.news/daily/2026-12-28",
+    "generated_at": "2026-12-28T00:00:00.373Z",
+    "window_start": "2026-12-27T00:00:00.000Z",
+    "window_end": "2026-12-28T00:00:00.000Z",
+    "lead": {
+      "title": "OpenAI 在 GitHub 推送预印本宣称证明强 BSD 猜想，距弱形式证明仅 6 天",
+      "leadParagraph": "OpenAI 于 12 月 25 日在官方 GitHub 数学仓库上传多篇预印本，宣称证明了强 BSD 猜想以及数域上阿贝尔簇版本的 BSD 猜想，附 Lean 形式化证明文件。"
+    },
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/daily/2026-12-28"
+    }
+  }
+}
