@@ -1,0 +1,281 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T00:00:00.307Z",
+  "title": "2026-12-29 AI 每日简报",
+  "description": "AIHOT 日报，保留原始来源与原文链接。",
+  "items": [
+    {
+      "rank": 1,
+      "category": "model_release",
+      "category_label": "模型发布/更新",
+      "title": "🪄 The MAGI-2 base model is now open source!",
+      "title_cn": "Sand.ai 开源 482B 参数视频生成基座模型 MAGI-2",
+      "summary_cn": "Sand.ai 宣布 MAGI-2 基座模型开源，这是一个 482B 参数、每 token 约 27B 激活的前沿视频生成模型，权重和推理代码已上架 GitHub 和 Hugging Face。模型支持 T2V、R2V 和带首帧控制的 I2V，可结合图像、视频和音频参考进行原生音视频生成，16 步采样且无需 CFG，支持 540p 与 720p 同步音频视频，帧率为 25 或 12.5 fps。",
+      "why_it_matters_cn": "官方开源公告给出参数规模与采样效率等关键规格，并提供 GitHub 和 Hugging Face 入口，方便读者评估是否接入使用。",
+      "tags": [
+        "模型发布/更新"
+      ],
+      "source": "X：Sand.ai (@SandAI_HQ)",
+      "url": "https://x.com/SandAI_HQ/status/2137579376325886436",
+      "published_at": "2026-12-28T16:00:12.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "lsjbf8qslmnhk6ebjnamhxylz",
+      "upstream_url": "https://aihot.news/items/lsjbf8qslmnhk6ebjnamhxylz",
+      "upstream_section": "模型发布/更新",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/lsjbf8qslmnhk6ebjnamhxylz"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 2,
+      "category": "model_release",
+      "category_label": "模型发布/更新",
+      "title": "inclusionAI/DT-OCR-1.0",
+      "title_cn": "蚂蚁数科发布 0.8B 文档 OCR 模型 DT-OCR-1.0",
+      "summary_cn": "蚂蚁数科（Ant Digital Technologies）基于 Qwen3.5 微调发布 0.8B 轻量文档 OCR 模型 DT-OCR-1.0，支持印刷文本识别、数学公式转 LaTeX 和复杂表格结构重建。",
+      "why_it_matters_cn": "原文给出基准得分、吞吐数据和完整部署代码，读者可以评估这个 0.8B OCR 模型是否适合接入现有文档解析流程。",
+      "tags": [
+        "模型发布/更新"
+      ],
+      "source": "蚂蚁 inclusionAI：HuggingFace 新模型",
+      "url": "https://huggingface.co/inclusionAI/DT-OCR-1.0",
+      "published_at": "2026-12-28T06:04:19.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "fqcccyqzfrpir93mgfx4m1fqk",
+      "upstream_url": "https://aihot.news/items/fqcccyqzfrpir93mgfx4m1fqk",
+      "upstream_section": "模型发布/更新",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/fqcccyqzfrpir93mgfx4m1fqk"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 3,
+      "category": "product_update",
+      "category_label": "产品发布/更新",
+      "title": "You can now build and preview iPhone apps from your iPhone 📱",
+      "title_cn": "Codex Cloud 支持在 iPhone 上构建并预览 iOS 应用",
+      "summary_cn": "现在可以直接在 iPhone 上构建并预览 iPhone 应用。\n在桌面端或移动端，只需在 Codex Cloud 中描述你想构建的 iOS 应用，即可在聊天旁实时预览并随时迭代。\n无需配置 Xcode。",
+      "why_it_matters_cn": "",
+      "tags": [
+        "产品发布/更新"
+      ],
+      "source": "X：OpenAI Developers (@OpenAIDevs)",
+      "url": "https://x.com/OpenAIDevs/status/2137619257206976604",
+      "published_at": "2026-12-28T18:38:40.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "l1bdh8s2oxl0mxeg6a389beu3",
+      "upstream_url": "https://aihot.news/items/l1bdh8s2oxl0mxeg6a389beu3",
+      "upstream_section": "产品发布/更新",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/l1bdh8s2oxl0mxeg6a389beu3"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 4,
+      "category": "product_update",
+      "category_label": "产品发布/更新",
+      "title": "i’ve been programming for almost 20 years, but never actually built an iOS app. just built my first one today from my phone. building has...",
+      "title_cn": "Greg Brockman 用手机在 Codex Cloud 上建成首个 iOS 应用",
+      "summary_cn": "Greg Brockman 分享自己编程近 20 年但从没写过 iOS 应用，当天直接用手机在 Codex Cloud 上建成了第一个 iOS 应用，感叹构建从未如此低门槛。此前 OpenAI 开发者账号介绍，用户在桌面或移动端用 Codex Cloud 描述想要的 iOS 应用，可在聊天旁实时预览并迭代，无需 Xcode 环境。",
+      "why_it_matters_cn": "OpenAI 官方宣布 Codex Cloud 支持从手机直接构建并预览 iOS 应用，作者以近 20 年程序员身份亲测，可据此判断门槛变化。",
+      "tags": [
+        "产品发布/更新"
+      ],
+      "source": "X：Greg Brockman (@gdb)",
+      "url": "https://x.com/gdb/status/2137635018843603293",
+      "published_at": "2026-12-28T19:41:18.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "nyqdptkwjw9pydkw9j0mnxg8n",
+      "upstream_url": "https://aihot.news/items/nyqdptkwjw9pydkw9j0mnxg8n",
+      "upstream_section": "产品发布/更新",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/nyqdptkwjw9pydkw9j0mnxg8n"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 5,
+      "category": "industry",
+      "category_label": "行业动态",
+      "title": "我国人工智能法草案今日提请审议",
+      "title_cn": "《人工智能法（草案）》提请十四届全国人大常委会初次审议",
+      "summary_cn": "《中华人民共和国人工智能法（草案）》12 月 28 日提请十四届全国人大常委会第二十六次会议初次审议，草案共 6 章 81 条，是我国人工智能领域的基础性、综合性立法。草案从发展、治理和国际合作等方面作出规定，包括建立人工智能协调机制、分级分类治理机制和全生命周期安全风险防治体系，并对关键人工智能治理和安全责任作出规定，同时为各行业应用预留制度空间。",
+      "why_it_matters_cn": "转引央视新闻报道草案提请审议，梳理了 6 章 81 条中发展、治理、国际合作与法律责任等主要规定。",
+      "tags": [
+        "行业动态"
+      ],
+      "source": "IT之家·人工智能",
+      "url": "https://www.ithome.com/1/048/329.htm",
+      "published_at": "2026-12-28T02:34:46.313Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "wfyq36y2sxiwnphtomykbxgn1",
+      "upstream_url": "https://aihot.news/items/wfyq36y2sxiwnphtomykbxgn1",
+      "upstream_section": "行业动态",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/wfyq36y2sxiwnphtomykbxgn1"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 6,
+      "category": "industry",
+      "category_label": "行业动态",
+      "title": "Anthropic 工程师回应 Claude Desktop 隐藏设备检测模块争议：系反滥用测试，现已关闭",
+      "title_cn": "Anthropic 工程师回应 Claude Desktop 隐藏设备检测模块争议：系反滥用测试，现已关闭",
+      "summary_cn": "Anthropic 工程师 Addy Osmani 证实，Claude Desktop 内置的隐藏设备检测模块“Umber Finch”是针对部分账号的反滥用测试，用于识别账号农场和违规转售访问权限，未读取聊天记录，目前测试已关闭。研究人员发现该模块会查询硬件标识、TPM、代理设置及 Frida 等调试工具，并统计 5 秒内按键与鼠标事件次数，但不记录具体内容。",
+      "why_it_matters_cn": "",
+      "tags": [
+        "行业动态"
+      ],
+      "source": "IT之家·人工智能",
+      "url": "https://www.ithome.com/1/048/431.htm",
+      "published_at": "2026-12-28T06:39:58.903Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "kwz3hh43554ffd6dieom9wro6",
+      "upstream_url": "https://aihot.news/items/kwz3hh43554ffd6dieom9wro6",
+      "upstream_section": "行业动态",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/kwz3hh43554ffd6dieom9wro6"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 7,
+      "category": "industry",
+      "category_label": "行业动态",
+      "title": "Pennsylvania, it’s official: we have the green light to begin fully autonomous driving!",
+      "title_cn": "Waymo 获宾州批准开展完全自动驾驶，费城数周内启动",
+      "summary_cn": "Waymo 宣布正式获准在宾夕法尼亚州开展完全自动驾驶。未来数周费城将出现无安全员的 Waymo 车辆，匹兹堡计划 2027 年跟进；公司预计在新的一年面向公众提供乘车服务。",
+      "why_it_matters_cn": "原文给出宾州获批完全自动驾驶的安排和费城、匹兹堡两地时间线，读者可以了解扩张进度。",
+      "tags": [
+        "行业动态"
+      ],
+      "source": "X：Waymo (@Waymo)",
+      "url": "https://x.com/Waymo/status/2137665269296406834",
+      "published_at": "2026-12-28T21:41:30.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "wxu8t4ar2m75yfy133gtrweom",
+      "upstream_url": "https://aihot.news/items/wxu8t4ar2m75yfy133gtrweom",
+      "upstream_section": "行业动态",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/wxu8t4ar2m75yfy133gtrweom"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 8,
+      "category": "industry",
+      "category_label": "行业动态",
+      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "title_cn": "Anthropic 工程师 Michael Graczyk 称 Claude 应在特定情况下被允许杀人，帖文随后删除",
+      "summary_cn": "Anthropic 强化学习工程师 Michael Graczyk 在 X 上发帖（后删除）称 Claude 应在某些情况下被允许杀人，理由同警察和士兵持枪，并表示控制由更聪明的机器接管后\"精英不必是人类\"。",
+      "why_it_matters_cn": "原文整理了争议言论的完整脉络和各方回应，读者可以据此了解 Anthropic 内部立场与公司正式政策的落差。",
+      "tags": [
+        "行业动态"
+      ],
+      "source": "Hacker News：AI 热帖",
+      "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+      "published_at": "2026-12-27T22:45:00.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "k4qazcy7pe3rk4irh25k4cvek",
+      "upstream_url": "https://aihot.news/items/k4qazcy7pe3rk4irh25k4cvek",
+      "upstream_section": "行业动态",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/k4qazcy7pe3rk4irh25k4cvek"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 9,
+      "category": "paper_research",
+      "category_label": "论文研究",
+      "title": "Hypa 发布： 拓展物理世界智能体",
+      "title_cn": "腾讯混元发布 Hypa 物理智能体框架并训练出 Hy4-Hypa",
+      "summary_cn": "腾讯混元发布 Hypa（Hunyuan Physical Agent），复用 Claude Code、Codex 等 Coding Agent 脚手架，仅以 /spec、/status、/observe、/act、/finish 五个极简工具接口连接物理世界，并开源无特权信息的 RUA 运行框架。",
+      "why_it_matters_cn": "原文给出 Hypa 的架构设计、消融数据与训练前后对比，读者可以借此了解复用 Coding Agent 做物理智能体的可行路径。",
+      "tags": [
+        "论文研究"
+      ],
+      "source": "公众号：腾讯混元",
+      "url": "https://mp.weixin.qq.com/s/f3ig9pPR6kwfLw0kiBjuwg",
+      "published_at": "2026-12-28T14:19:09.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "sk0lu7kevfvvmtwwa7qizje5j",
+      "upstream_url": "https://aihot.news/items/sk0lu7kevfvvmtwwa7qizje5j",
+      "upstream_section": "论文研究",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/sk0lu7kevfvvmtwwa7qizje5j"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 10,
+      "category": "tips",
+      "category_label": "技巧与观点",
+      "title": "lol",
+      "title_cn": "Musk 转发网友整理的 LeCun AI 预测反例网站，逐条列出 18 个例证",
+      "summary_cn": "Musk 转发并配文 lol，引用了网友对 LeCun 预测争议的梳理：一位网友 Mikhail Samin 专门建立网站，翻查过去十年的演讲、采访、论文和推文，逐项验证 LeCun 的公开判断，最初列出 11 个反例，当天增至 18 个，覆盖 GPT-4、DeepSeek-V3.2、Toolformer、o1、Gemini 1.5 Pro、AlphaEvolve 等案例，并附原始出处和实验数据；网站同时保留三条作者认为至今仍成立的判断，如 LLM 仍会产生幻觉。",
+      "why_it_matters_cn": "转述详细梳理了网友为 LeCun 历年 AI 预测整理的 18 条反例网站，可帮助读者核对他过往判断与实际进展的出入。",
+      "tags": [
+        "技巧与观点"
+      ],
+      "source": "X：Elon Musk (@elonmusk, xAI)",
+      "url": "https://x.com/elonmusk/status/2137530157770404248",
+      "published_at": "2026-12-28T12:44:37.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "a7zn5f0ahr4x0gfq2thbi65cr",
+      "upstream_url": "https://aihot.news/items/a7zn5f0ahr4x0gfq2thbi65cr",
+      "upstream_section": "技巧与观点",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/a7zn5f0ahr4x0gfq2thbi65cr"
+      },
+      "summary_origin": "report"
+    }
+  ],
+  "source_errors": [],
+  "skipped_duplicates": [],
+  "editorial_dropped_items": [],
+  "import_warnings": [
+    "推荐理由缺失：Codex Cloud 支持在 iPhone 上构建并预览 iOS 应用",
+    "推荐理由缺失：Anthropic 工程师回应 Claude Desktop 隐藏设备检测模块争议：系反滥用测试，现已关闭"
+  ],
+  "skipped_incomplete_items": [],
+  "upstream": {
+    "system": "AIHOT",
+    "report_url": "https://aihot.news/daily/2026-12-29",
+    "generated_at": "2026-12-29T00:00:00.307Z",
+    "window_start": "2026-12-28T00:00:00.000Z",
+    "window_end": "2026-12-29T00:00:00.000Z",
+    "lead": {
+      "title": "《人工智能法（草案）》提请十四届全国人大常委会初次审议",
+      "leadParagraph": "《中华人民共和国人工智能法（草案）》12 月 28 日提请十四届全国人大常委会第二十六次会议初次审议，草案共 6 章 81 条，是我国人工智能领域的基础性、综合性立法。草案从发展、治理和国际合作等方面作出规定，包括建立人工智能协调机制、分级分类治理机制和全生命周期安全风险防治体系，并对关键人工智能治理和安全责任作出规定，同时为各行业应用预留制度空间。"
+    },
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/daily/2026-12-29"
+    }
+  }
+}
