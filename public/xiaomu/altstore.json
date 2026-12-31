@@ -17,13 +17,13 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.1.16",
-          "buildVersion": "0.1.16",
-          "date": "2026-12-27T12:20:13Z",
-          "localizedDescription": "点播起播失败时可自动换线或换源，片头片尾跳过按剧和片源记忆。优化详情页与横竖屏播放操作，修复标签指示条错位，新增海报分享卡。",
-          "downloadURL": "https://dl.arixbit.me/mobile/v0.1.16/xiaomu-0.1.16.ipa",
-          "size": 26062175,
-          "sha256": "b973130150ee83d390247bef3edc738b23ea2739b1919ff50c2dc62bb4804de0",
+          "version": "0.1.17",
+          "buildVersion": "0.1.17",
+          "date": "2026-12-30T16:00:00Z",
+          "localizedDescription": "影视源显示主机名和路径，连续切换以最后一次选择为准，关闭窗口可取消网址导入。修复竖屏片头片尾进度同步和设置保存问题，改善长按快退定位，扩大按钮点击区域，提高文字对比度。iOS 版已通过 iPhone 真机安装、启动、播放及检查更新测试。",
+          "downloadURL": "https://dl.arixbit.me/mobile/v0.1.17/xiaomu-0.1.17.ipa",
+          "size": 26077863,
+          "sha256": "5338bc756b6e4a77fbb7d9d934859e81c528d63ecf93b0be17f70bb74d3a99cb",
           "minOSVersion": "17.0"
         }
       ],
