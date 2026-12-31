@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T00:00:00.277Z",
+  "title": "2026-12-31 AI 每日简报",
+  "description": "AIHOT 日报，保留原始来源与原文链接。",
+  "items": [
+    {
+      "rank": 1,
+      "category": "model_release",
+      "category_label": "模型发布/更新",
+      "title": "Qwen-Image-3.5: From Generation to the 100th Edit",
+      "title_cn": "阿里 Qwen 发布 Qwen-Image-3.5 图像生成与编辑模型",
+      "summary_cn": "阿里巴巴 Qwen 团队发布图像生成与编辑模型 Qwen-Image-3.5，支持文生图、图生图和多轮编辑。相比前代生成更快、指令遵循更准、细节保留更好，可承受超过一百轮编辑仍保持像素级一致（演示中最高达 500 次换装编辑），单次请求支持最多 10 张参考图，原生生成带 alpha 通道的 RGBA 透明图像，并原生渲染数十种语言的文字以适配不同市场的排版设计。",
+      "why_it_matters_cn": "官方博客详细列出能力升级与可试用入口，读者可以据此判断它在图像编辑和多参考图场景中的适用性。",
+      "tags": [
+        "模型发布/更新"
+      ],
+      "source": "Qwen 官方博客",
+      "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+      "published_at": "2026-12-30T08:00:00.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "z8lm7o7bg4mrtkf71o04uf91n",
+      "upstream_url": "https://aihot.news/items/z8lm7o7bg4mrtkf71o04uf91n",
+      "upstream_section": "模型发布/更新",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/z8lm7o7bg4mrtkf71o04uf91n"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 2,
+      "category": "model_release",
+      "category_label": "模型发布/更新",
+      "title": "感知世界，行动其中：首个原生全双工全模态智能体模型 MiniCPM-o 5.5 发布并开源",
+      "title_cn": "面壁智能发布并开源全双工全模态智能体模型 MiniCPM-o 5.5",
+      "summary_cn": "面壁智能发布并开源 MiniCPM-o 5.5，称其为首个原生全双工全模态智能体模型，采用 35B-A3B MoE 架构，将实时视听流、语音表达、深度思考与工具调用统一在同一时间线上，刷新开源全双工全模态 SOTA，为 100B 参数以下最强全模态模型。",
+      "why_it_matters_cn": "原文给出多项基准对比分数与技术架构细节，读者可据此判断该模型在全双工全模态方向上的实际水平。",
+      "tags": [
+        "模型发布/更新"
+      ],
+      "source": "公众号：面壁智能（MiniCPM）",
+      "url": "https://mp.weixin.qq.com/s/x-itVUgK63lHckFGfgbkSw",
+      "published_at": "2026-12-30T08:43:41.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "tvbzozjbetq1x5qccrsou9myx",
+      "upstream_url": "https://aihot.news/items/tvbzozjbetq1x5qccrsou9myx",
+      "upstream_section": "模型发布/更新",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/tvbzozjbetq1x5qccrsou9myx"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 3,
+      "category": "model_release",
+      "category_label": "模型发布/更新",
+      "title": "inclusionAI/LLaDA3.0-Air-Preview",
+      "title_cn": "蚂蚁 inclusionAI 发布 LLaDA3.0-Air-Preview 千亿参数视觉语言模型",
+      "summary_cn": "蚂蚁 inclusionAI 在 HuggingFace 发布 LLaDA3.0-Air-Preview，一个超过 1000 亿参数的视觉语言模型，采用 Self-Spec 自投机解码：用块扩散并行起草 token，再用单次自回归验证，无需独立草稿模型。",
+      "why_it_matters_cn": "官方模型卡给出完整的架构说明、19 项基准分数和 Self-Spec 加速数据，便于评估该扩散加自回归混合解码的实际收益。",
+      "tags": [
+        "模型发布/更新"
+      ],
+      "source": "蚂蚁 inclusionAI：HuggingFace 新模型",
+      "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+      "published_at": "2026-12-30T08:16:34.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "mzti8kcgslisw4ahi68natth8",
+      "upstream_url": "https://aihot.news/items/mzti8kcgslisw4ahi68natth8",
+      "upstream_section": "模型发布/更新",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/mzti8kcgslisw4ahi68natth8"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 4,
+      "category": "model_release",
+      "category_label": "模型发布/更新",
+      "title": "Kimi K3.2 Flash on Fireworks: Moonshot AI’s first Flash model for professional work",
+      "title_cn": "Kimi K3.2 Flash 上线 Fireworks：在 Harvey LAB: Contracts 排名第一",
+      "summary_cn": "Moonshot AI 的 Kimi K3.2 Flash 上线 Fireworks serverless，支持 1M-token 上下文、图文输入和工具调用。",
+      "why_it_matters_cn": "Fireworks 用自家跑分的成本前沿数据介绍新模型，读者可以对比多个基准上的分数与单价来判断适用场景。",
+      "tags": [
+        "模型发布/更新"
+      ],
+      "source": "Fireworks AI（网页）",
+      "url": "https://fireworks.ai/blog/kimi-k3-2-flash-fireworks/",
+      "published_at": "2026-12-29T16:00:00.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "m4i6sdwo9kool7dr5cmnz7uim",
+      "upstream_url": "https://aihot.news/items/m4i6sdwo9kool7dr5cmnz7uim",
+      "upstream_section": "模型发布/更新",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/m4i6sdwo9kool7dr5cmnz7uim"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 5,
+      "category": "industry",
+      "category_label": "行业动态",
+      "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+      "title_cn": "纽约时报报道 SpaceX 用 Claude 回答训练 Grok，Anthropic 封禁后双方仍保持算力合作",
+      "summary_cn": "据纽约时报采访十余名现职和前 SpaceX 员工并查阅内部备忘录的报道，SpaceX 团队花超过一年对比 Grok 与 Anthropic 模型的回答，有时直接把 Claude 的回复用作 Grok 的训练数据，违反 Anthropic 服务条款；被封后员工改用个人账号和第三方提供商，Anthropic 高管投诉后 SpaceX 切断访问并关停涉及数百人的训练项目。",
+      "why_it_matters_cn": "报道引用纽约时报对多名员工的采访和内部备忘录，梳理了 SpaceX 用 Claude 输出训练 Grok 的经过及 Anthropic 的应对。",
+      "tags": [
+        "行业动态"
+      ],
+      "source": "The Decoder：AI News（RSS）",
+      "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+      "published_at": "2026-12-30T17:35:15.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "dg6k2mbxim94urdp4dbep230k",
+      "upstream_url": "https://aihot.news/items/dg6k2mbxim94urdp4dbep230k",
+      "upstream_section": "行业动态",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/dg6k2mbxim94urdp4dbep230k"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 6,
+      "category": "tips",
+      "category_label": "技巧与观点",
+      "title": "Redwood Research 分析 AI 训练知识产权泄露对前沿模型追赶时间的影响",
+      "title_cn": "Redwood Research 分析 AI 训练知识产权泄露对前沿模型追赶时间的影响",
+      "summary_cn": "Redwood Research 发布分析文章，讨论在模型权重安全的前提下，代码、数据管线和算法洞察等训练相关知识产权若发生泄露，对前沿模型追赶时间与稳态差距的影响。文章估计美国前沿训练约需 3e26 FLOPs，中国开发者合计算力约为最富算力美国开发者的 40%；在高严重度情景下追赶时间仅需数月且几乎无稳态滞后，仅靠口头泄露时追赶增加约三个月、稳态滞后约一个月。",
+      "why_it_matters_cn": "作者以自家分析框架估算知识产权泄露后的追赶时间与稳态差距，并给出算力与安全成本的具体推理。",
+      "tags": [
+        "技巧与观点"
+      ],
+      "source": "Redwood Research：Blog（RSS）",
+      "url": "https://blog.redwoodresearch.org/p/could-chinese-ip-theft-destroy-the",
+      "published_at": "2026-12-30T01:59:35.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "zlwrepw8293fqyoxp0jnn5ywr",
+      "upstream_url": "https://aihot.news/items/zlwrepw8293fqyoxp0jnn5ywr",
+      "upstream_section": "技巧与观点",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/zlwrepw8293fqyoxp0jnn5ywr"
+      },
+      "summary_origin": "report"
+    }
+  ],
+  "source_errors": [],
+  "skipped_duplicates": [],
+  "editorial_dropped_items": [],
+  "import_warnings": [],
+  "skipped_incomplete_items": [],
+  "upstream": {
+    "system": "AIHOT",
+    "report_url": "https://aihot.news/daily/2026-12-31",
+    "generated_at": "2026-12-31T00:00:00.277Z",
+    "window_start": "2026-12-30T00:00:00.000Z",
+    "window_end": "2026-12-31T00:00:00.000Z",
+    "lead": {
+      "title": "阿里 Qwen 发布 Qwen-Image-3.5 图像生成与编辑模型",
+      "leadParagraph": "阿里巴巴 Qwen 团队发布图像生成与编辑模型 Qwen-Image-3.5，支持文生图、图生图和多轮编辑。相比前代生成更快、指令遵循更准、细节保留更好，可承受超过一百轮编辑仍保持像素级一致（演示中最高达 500 次换装编辑），单次请求支持最多 10 张参考图，原生生成带 alpha 通道的 RGBA 透明图像，并原生渲染数十种语言的文字以适配不同市场的排版设计。"
+    },
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/daily/2026-12-31"
+    }
+  }
+}
