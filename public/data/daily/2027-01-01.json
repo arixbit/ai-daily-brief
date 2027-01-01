@@ -1,0 +1,230 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T00:00:00.281Z",
+  "title": "2027-01-01 AI 每日简报",
+  "description": "AIHOT 日报，保留原始来源与原文链接。",
+  "items": [
+    {
+      "rank": 1,
+      "category": "model_release",
+      "category_label": "模型发布/更新",
+      "title": "Introducing Grok 5",
+      "title_cn": "xAI 以 beta 形式发布 Grok 5，主打工程、编程与知识工作",
+      "summary_cn": "xAI 发布 Grok 5 beta，定位为面向编程、工程和知识工作的前沿模型，称在 SpaceX 与 Tesla 真实工程基准上超过所有公开模型。模型为 1.8 万亿参数 looped transformer，训练使用 100 万亿 token 和 220,000 块 NVIDIA GPU，历时 11 天。",
+      "why_it_matters_cn": "原文发布自家新模型并给出基准、成本和训练细节，读者可以据此比较它在工程与知识工作场景的定位。",
+      "tags": [
+        "模型发布/更新"
+      ],
+      "source": "xAI：News（网页）",
+      "url": "https://spacexsi.com/news/grok-5",
+      "published_at": "2026-12-31T00:00:00.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "k12dbs0mu20zcio7q6oj8ymyc",
+      "upstream_url": "https://aihot.news/items/k12dbs0mu20zcio7q6oj8ymyc",
+      "upstream_section": "模型发布/更新",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/k12dbs0mu20zcio7q6oj8ymyc"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 2,
+      "category": "model_release",
+      "category_label": "模型发布/更新",
+      "title": "Qwen-Audio-4 API上线：“听”“说”再进阶，“聊”“办”两不误",
+      "title_cn": "千问发布 Qwen-Audio-4 系列语音模型，含 Live、TTS、ASR 三款",
+      "summary_cn": "通义实验室发布 Qwen-Audio-4 系列模型，沿实时交互、语音合成和语音识别推出 Qwen-Audio-4-Live、Qwen-Audio-4-TTS 和 Qwen-Audio-4-ASR 三款专项模型。",
+      "why_it_matters_cn": "官方发布详列三款模型的能力与多项评测数字，读者可据此评估其在语音交互工作流中的可用性。",
+      "tags": [
+        "模型发布/更新"
+      ],
+      "source": "公众号：通义实验室（千问）",
+      "url": "https://mp.weixin.qq.com/s/4ZkaFTSIvdC6BwATQPYWgA",
+      "published_at": "2026-12-31T03:12:24.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "cg7l5n6vwrvffi1g4fo7m09nt",
+      "upstream_url": "https://aihot.news/items/cg7l5n6vwrvffi1g4fo7m09nt",
+      "upstream_section": "模型发布/更新",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/cg7l5n6vwrvffi1g4fo7m09nt"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 3,
+      "category": "model_release",
+      "category_label": "模型发布/更新",
+      "title": "Grok 5 scores 60 on the Artificial Analysis Intelligence Index, in line with Gemini 4 Neon (xhigh) and behind only Anthropic and OpenAI m...",
+      "title_cn": "Artificial Analysis 评测 Grok 5：Intelligence Index 得 60 分，与 Gemini 4 Neon (xhigh) 相当",
+      "summary_cn": "Artificial Analysis 公布 Grok 5 评测结果，在 Artificial Analysis Intelligence Index 得 60 分，比 Grok 4.7 提升 25 分，与 Gemini 4 Neon (xhigh) 相当，仅落后 Anthropic 和 OpenAI 的模型。",
+      "why_it_matters_cn": "评测方给出 Grok 5 的 Index 得分、各基准成绩与定价细节，读者可据此与同级模型做成本和能力比较。",
+      "tags": [
+        "模型发布/更新"
+      ],
+      "source": "X：Artificial Analysis (@ArtificialAnlys)",
+      "url": "https://x.com/ArtificialAnlys/status/2138740972381184323",
+      "published_at": "2026-12-31T20:55:58.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "pxazuzhyabyz1pq818m3j82u3",
+      "upstream_url": "https://aihot.news/items/pxazuzhyabyz1pq818m3j82u3",
+      "upstream_section": "模型发布/更新",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/pxazuzhyabyz1pq818m3j82u3"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 4,
+      "category": "model_release",
+      "category_label": "模型发布/更新",
+      "title": "inclusionAI/LLaDA3.0-Live-GUFF",
+      "title_cn": "蚂蚁 inclusionAI 发布 LLaDA3.0-Live 的 GGUF 量化权重，支持本地边听边说语音对话",
+      "summary_cn": "蚂蚁 inclusionAI 在 HuggingFace 发布 LLaDA3.0-Live 的 GGUF 权重仓库，支持用 llama.cpp 本地运行可边听边说的实时语音对话，模型能在播放中识别打断并调整回复。",
+      "why_it_matters_cn": "官方给出了本地量化方案、硬件实测数据和明确限制，读者可以据此选择配置搭建实时语音对话。",
+      "tags": [
+        "模型发布/更新"
+      ],
+      "source": "蚂蚁 inclusionAI：HuggingFace 新模型",
+      "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live-GUFF",
+      "published_at": "2026-12-30T08:13:26.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "jt0zd7way2sjmkqghukepbsg5",
+      "upstream_url": "https://aihot.news/items/jt0zd7way2sjmkqghukepbsg5",
+      "upstream_section": "模型发布/更新",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/jt0zd7way2sjmkqghukepbsg5"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 5,
+      "category": "product_update",
+      "category_label": "产品发布/更新",
+      "title": "Chat and Cowork are now one conversation. You describe the result, and Claude picks the tools: Gmail, Calendar, Drive, the web, code.",
+      "title_cn": "Anthropic 将 Chat 与 Cowork 合并为同一会话，Claude 自动选用 Gmail、Calendar、Drive 等工具",
+      "summary_cn": "Anthropic 开发者关系员工 Ado 宣布 Chat 与 Cowork 合并为一个对话，用户描述目标结果后，Claude 会自行选择工具，包括 Gmail、Calendar、Drive、网页和代码。云端工作可在合上笔记本后继续进行，本地文件和 computer use 则需要打开 Claude Desktop。",
+      "why_it_matters_cn": "作者是 Anthropic 员工，直接说明 Chat 与 Cowork 合并后的使用方式，可帮助读者了解 Claude 如何自动选用工具。",
+      "tags": [
+        "产品发布/更新"
+      ],
+      "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+      "url": "https://x.com/adocomplete/status/2138726896280191485",
+      "published_at": "2026-12-31T20:00:02.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "ng0l2xtxp2uwqyfhza4nudqvu",
+      "upstream_url": "https://aihot.news/items/ng0l2xtxp2uwqyfhza4nudqvu",
+      "upstream_section": "产品发布/更新",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/ng0l2xtxp2uwqyfhza4nudqvu"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 6,
+      "category": "industry",
+      "category_label": "行业动态",
+      "title": "曝 Grok 偷偷蒸馏 Claude！SpaceX 员工账号被封禁，马斯克怒怼后放狠话",
+      "title_cn": "《纽约时报》曝 SpaceX 用 Claude 蒸馏训练 Grok，马斯克否认并放话 Grok 5",
+      "summary_cn": "《纽约时报》12 月 30 日报道，SpaceX 工程师过去一年多把 Claude 的回答喂给 Grok 做蒸馏训练，Anthropic 今年 1 月切断其访问权限，员工随后改用个人账号和 Blackbox AI 等第三方服务继续。",
+      "why_it_matters_cn": "原文把《纽约时报》报道与马斯克回应拼在一起，还点出两家每月数十亿美元算力生意的商业关系。",
+      "tags": [
+        "行业动态"
+      ],
+      "source": "IT之家·人工智能",
+      "url": "https://www.ithome.com/1/050/634.htm",
+      "published_at": "2026-12-31T12:15:18.263Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "tepc91h5n666dzo6ax8e66hcm",
+      "upstream_url": "https://aihot.news/items/tepc91h5n666dzo6ax8e66hcm",
+      "upstream_section": "行业动态",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/tepc91h5n666dzo6ax8e66hcm"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 7,
+      "category": "industry",
+      "category_label": "行业动态",
+      "title": "On https://github.com/openai/codex/issues/71902",
+      "title_cn": "OpenAI 回应 Codex 关闭分析后仍上传 Git diff",
+      "summary_cn": "OpenAI 员工 Tibo 回应 GitHub issue 称，Codex 应用在 6 月引入的 bug 导致关闭分析后仍会把本地代码变更上传到服务器，但数据未被使用。OpenAI 已禁用该功能并在服务端丢弃这些事件，同时重构设置处理逻辑，并承诺审计其他遗漏、公布开启设置时计划收集的分析项。关闭训练时，Codex 不会用用户数据训练模型。",
+      "why_it_matters_cn": "",
+      "tags": [
+        "行业动态"
+      ],
+      "source": "X：Tibo (@thsottiaux)",
+      "url": "https://x.com/thsottiaux/status/2138705110570336332",
+      "published_at": "2026-12-31T18:33:28.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "z2ue6mafdskksryjgjuajrxns",
+      "upstream_url": "https://aihot.news/items/z2ue6mafdskksryjgjuajrxns",
+      "upstream_section": "行业动态",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/z2ue6mafdskksryjgjuajrxns"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 8,
+      "category": "tips",
+      "category_label": "技巧与观点",
+      "title": "AI is coming up with math that even experts find strange",
+      "title_cn": "TechCrunch 转述：OpenAI 与 Anthropic 的 AI 智能体先后攻克黎曼假设，数学家称方法陌生",
+      "summary_cn": "据 TechCrunch 转述《纽约时报》报道，OpenAI 今年秋天用 AI 智能体以被称为 tensor geometry 的方法证明了黎曼假设，方法源自其在芯片逻辑电路问题上的工作；此前三周 Anthropic 研究员曾用 Claude 以另一路径宣布证明，双方对功劳归属有争论。",
+      "why_it_matters_cn": "原文梳理了 AI 在数学证明上的新进展和数学家的反应，为评估 AI 产生新想法的能力提供了背景。",
+      "tags": [
+        "技巧与观点"
+      ],
+      "source": "TechCrunch：AI（RSS）",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "published_at": "2026-12-31T19:27:58.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "ot07l3yqmflocabrdoflooa3m",
+      "upstream_url": "https://aihot.news/items/ot07l3yqmflocabrdoflooa3m",
+      "upstream_section": "技巧与观点",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/ot07l3yqmflocabrdoflooa3m"
+      },
+      "summary_origin": "report"
+    }
+  ],
+  "source_errors": [],
+  "skipped_duplicates": [],
+  "editorial_dropped_items": [],
+  "import_warnings": [
+    "推荐理由缺失：OpenAI 回应 Codex 关闭分析后仍上传 Git diff"
+  ],
+  "skipped_incomplete_items": [],
+  "upstream": {
+    "system": "AIHOT",
+    "report_url": "https://aihot.news/daily/2027-01-01",
+    "generated_at": "2027-01-01T00:00:00.281Z",
+    "window_start": "2026-12-31T00:00:00.000Z",
+    "window_end": "2027-01-01T00:00:00.000Z",
+    "lead": {
+      "title": "xAI 以 beta 形式发布 Grok 5，主打工程、编程与知识工作",
+      "leadParagraph": "xAI 发布 Grok 5 beta，定位为面向编程、工程和知识工作的前沿模型，称在 SpaceX 与 Tesla 真实工程基准上超过所有公开模型。模型为 1.8 万亿参数 looped transformer，训练使用 100 万亿 token 和 220,000 块 NVIDIA GPU，历时 11 天。"
+    },
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/daily/2027-01-01"
+    }
+  }
+}
