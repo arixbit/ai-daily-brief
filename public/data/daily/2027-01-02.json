@@ -1,0 +1,131 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T00:00:02.728Z",
+  "title": "2027-01-02 AI 每日简报",
+  "description": "AIHOT 日报，保留原始来源与原文链接。",
+  "items": [
+    {
+      "rank": 1,
+      "category": "model_release",
+      "category_label": "模型发布/更新",
+      "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+      "title_cn": "SpaceXSI 开启 Grok 5 测试，缩小与 OpenAI 和 Anthropic 的差距",
+      "summary_cn": "SpaceXSI 推出旗舰模型 Grok 5 并开放 beta 申请。在 Artificial Analysis Intelligence Index 上比 Grok 4.7 提升 25 分至 60 分，仅次于 GPT-6.3 Astra 和 Claude Opus 5.6；Terminal-Bench 4.1 任务解决率从 25% 升至 68%。",
+      "why_it_matters_cn": "原文汇总了 Artificial Analysis 等多方测试数据，读者可据此比较 Grok 5 与竞品在编码、推理和成本上的差距。",
+      "tags": [
+        "模型发布/更新"
+      ],
+      "source": "The Decoder：AI News（RSS）",
+      "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+      "published_at": "2027-01-01T13:23:51.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "rfgqxc0b8pavu6osn6e8mbupt",
+      "upstream_url": "https://aihot.news/items/rfgqxc0b8pavu6osn6e8mbupt",
+      "upstream_section": "模型发布/更新",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/rfgqxc0b8pavu6osn6e8mbupt"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 2,
+      "category": "industry",
+      "category_label": "行业动态",
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "title_cn": "用户实测发现 Codex Desktop 在 analytics 关闭时仍上传原始 Git diff",
+      "summary_cn": "作者在隔离的 Debian 13 Docker 环境中独立复现，Codex Desktop Linux ARM64 版本 26.1218.102019（附带 Codex CLI 0.180.0-alpha.5.1）在 analytics.enabled = false 且本地关闭模型训练开关后。",
+      "why_it_matters_cn": "作者在隔离环境中实测验证了 Codex Desktop 在 analytics 关闭时仍发送原始 Git diff，并给出可复核的复现步骤与证据边界。",
+      "tags": [
+        "行业动态"
+      ],
+      "source": "Codex：GitHub Releases（RSS）",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "published_at": "2026-12-31T08:33:54.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "cshggicmbgwxt8lwuzqv3v6s5",
+      "upstream_url": "https://aihot.news/items/cshggicmbgwxt8lwuzqv3v6s5",
+      "upstream_section": "行业动态",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/cshggicmbgwxt8lwuzqv3v6s5"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 3,
+      "category": "industry",
+      "category_label": "行业动态",
+      "title": "两年半才发现：Anthropic 承认长期错误向合作方共享聊天标题、位置等用户信息",
+      "title_cn": "Anthropic 承认长期错误向 Sift 共享聊天标题、位置等用户信息",
+      "summary_cn": "Anthropic 承认错误地向欺诈防控服务商 Sift 共享了聊天标题、网页地址和位置等本无必要提供的用户信息，最早可追溯至 2024 年 6 月。Anthropic 正为所有用户修复该问题，移动端需更新至 1.260709 或更高版本，网页版与 Claude Desktop 需刷新标签页并重启。Sift 正迅速删除相关数据，并承诺不会用标题数据训练模型。",
+      "why_it_matters_cn": "",
+      "tags": [
+        "行业动态"
+      ],
+      "source": "IT之家·人工智能",
+      "url": "https://www.ithome.com/1/050/742.htm",
+      "published_at": "2027-01-01T05:17:07.130Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "uqnaztlrwaaygen9qwjxo7sbc",
+      "upstream_url": "https://aihot.news/items/uqnaztlrwaaygen9qwjxo7sbc",
+      "upstream_section": "行业动态",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/uqnaztlrwaaygen9qwjxo7sbc"
+      },
+      "summary_origin": "report"
+    },
+    {
+      "rank": 4,
+      "category": "industry",
+      "category_label": "行业动态",
+      "title": "Hi, I am Rahul Patil and I lead engineering here at Anthropic. I’ve been going deep with the team on all the questions around user privac...",
+      "title_cn": "Anthropic 工程负责人就隐私事件致歉",
+      "summary_cn": "Anthropic 工程负责人 Rahul Patil 就过去一周披露的两起隐私事件致歉，承认公司在用户隐私与反欺诈系统上犯了错误，且对外沟通过慢。他表示接下来将发布用户隐私运营原则、审计所有供应商关系与自身数据收集实践，并增加该领域的人员与基础设施投入。",
+      "why_it_matters_cn": "",
+      "tags": [
+        "行业动态"
+      ],
+      "source": "X：Anthropic (@AnthropicAI)",
+      "url": "https://x.com/AnthropicAI/status/2138823724597948788",
+      "published_at": "2027-01-01T02:24:48.000Z",
+      "selected": true,
+      "edition_kind": "main",
+      "upstream_id": "th0gh5mso7daz27hdl1hs9fve",
+      "upstream_url": "https://aihot.news/items/th0gh5mso7daz27hdl1hs9fve",
+      "upstream_section": "行业动态",
+      "upstream_attribution": {
+        "name": "AIHOT",
+        "url": "https://aihot.news/items/th0gh5mso7daz27hdl1hs9fve"
+      },
+      "summary_origin": "report"
+    }
+  ],
+  "source_errors": [],
+  "skipped_duplicates": [],
+  "editorial_dropped_items": [],
+  "import_warnings": [
+    "推荐理由缺失：Anthropic 承认长期错误向 Sift 共享聊天标题、位置等用户信息",
+    "推荐理由缺失：Anthropic 工程负责人就隐私事件致歉"
+  ],
+  "skipped_incomplete_items": [],
+  "upstream": {
+    "system": "AIHOT",
+    "report_url": "https://aihot.news/daily/2027-01-02",
+    "generated_at": "2027-01-02T00:00:02.728Z",
+    "window_start": "2027-01-01T00:00:00.000Z",
+    "window_end": "2027-01-02T00:00:00.000Z",
+    "lead": {
+      "title": "用户实测发现 Codex Desktop 在 analytics 关闭时仍上传原始 Git diff",
+      "leadParagraph": "作者在隔离的 Debian 13 Docker 环境中独立复现，Codex Desktop Linux ARM64 版本 26.1218.102019（附带 Codex CLI 0.180.0-alpha.5.1）在 analytics.enabled = false 且本地关闭模型训练开关后。"
+    },
+    "attribution": {
+      "name": "AIHOT",
+      "url": "https://aihot.news/daily/2027-01-02"
+    }
+  }
+}
